@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "w-ai2-001",
+  "cat": "AI",
+  "q": "A driver with a manual transmission floors the accelerator in fourth gear. Engine RPM climbs quickly, but the car barely gains speed. What is the most likely problem?",
+  "qt": "คนขับรถเกียร์ธรรมดาเหยียบคันเร่งจมในเกียร์ 4 รอบเครื่องยนต์ขึ้นเร็ว แต่รถแทบไม่เร็วขึ้น ปัญหาที่เป็นไปได้มากที่สุดคืออะไร",
+  "c": [
+   "A seized universal joint",
+   "A worn, slipping clutch disc",
+   "A dragging parking brake cable",
+   "A stuck-open thermostat"
+  ],
+  "ct": [
+   "ยอยกากบาท (U-joint) ติดตาย",
+   "แผ่นคลัตช์ (clutch disc) สึกและลื่น",
+   "สายเบรกมือค้าง",
+   "วาล์วน้ำ (thermostat) ค้างเปิด"
+  ],
+  "a": 1,
+  "e": "รอบเครื่องขึ้นแต่ความเร็วรถไม่ขึ้นตาม แปลว่ากำลังส่งไม่ถึงเกียร์ครบ คืออาการคลัตช์ลื่น (clutch slipping) จากแผ่นคลัตช์สึก ส่วนเบรกมือค้างจะทำให้รถอืดและรอบเครื่องขึ้นช้า ไม่ใช่รอบพุ่งขึ้นเอง"
+ },
+ {
+  "id": "w-ai2-002",
+  "cat": "AI",
+  "q": "In a clutch assembly, which part uses spring force to clamp the clutch disc against the flywheel?",
+  "qt": "ในชุดคลัตช์ ชิ้นส่วนใดใช้แรงสปริงกดแผ่นคลัตช์ให้แนบกับล้อช่วยแรง (flywheel)",
+  "c": [
+   "Release fork",
+   "Pilot bearing",
+   "Slave cylinder",
+   "Pressure plate"
+  ],
+  "ct": [
+   "ก้ามปูคลัตช์ (release fork)",
+   "ลูกปืนปลายเพลา (pilot bearing)",
+   "ปั๊มคลัตช์ล่าง (slave cylinder)",
+   "หวีคลัตช์/จานกดคลัตช์ (pressure plate)"
+  ],
+  "a": 3,
+  "e": "หวีคลัตช์ (pressure plate) มีสปริงกดแผ่นคลัตช์ให้ประกบกับฟลายวีล กำลังจึงส่งผ่านได้ ส่วนก้ามปูและปั๊มคลัตช์ล่างเป็นตัวดันให้คลัตช์ \"จาก\" ไม่ใช่ตัวกดให้จับ"
+ },
+ {
+  "id": "w-ai2-003",
+  "cat": "AI",
+  "q": "A growling noise is heard only while the clutch pedal is held down and disappears when the pedal is released. Which part is the most likely source?",
+  "qt": "มีเสียงหอนดังเฉพาะตอนเหยียบคลัตช์ค้างไว้ และหายไปเมื่อปล่อยคลัตช์ ชิ้นส่วนใดน่าจะเป็นต้นเหตุมากที่สุด",
+  "c": [
+   "Release (throw-out) bearing",
+   "Differential ring gear",
+   "Wheel bearing",
+   "Driveshaft center support"
+  ],
+  "ct": [
+   "ลูกปืนคลัตช์ (release/throw-out bearing)",
+   "เฟืองบายศรีในเฟืองท้าย (ring gear)",
+   "ลูกปืนล้อ",
+   "ตุ๊กตาเพลากลาง"
+  ],
+  "a": 0,
+  "e": "ลูกปืนคลัตช์จะหมุนรับภาระเฉพาะตอนเหยียบคลัตช์ จึงดังเฉพาะตอนเหยียบ ส่วนลูกปืนล้อหรือเฟืองท้ายจะดังตามความเร็วรถ ไม่เกี่ยวกับการเหยียบคลัตช์"
+ },
+ {
+  "id": "w-ai2-004",
+  "cat": "AI",
+  "q": "What is the job of the synchronizers in a manual transmission?",
+  "qt": "ซิงโครไนเซอร์ (synchronizer) ในเกียร์ธรรมดาทำหน้าที่อะไร",
+  "c": [
+   "They lubricate the gears under pressure",
+   "They lock the transmission when the car is parked",
+   "They bring two parts to the same speed so gears engage without clashing",
+   "They multiply engine torque in every gear"
+  ],
+  "ct": [
+   "ฉีดน้ำมันหล่อลื่นเฟืองด้วยแรงดัน",
+   "ล็อกเกียร์เมื่อจอดรถ",
+   "ปรับความเร็วของชิ้นส่วนสองตัวให้เท่ากันเพื่อให้เข้าเกียร์ได้โดยเฟืองไม่ครูด",
+   "เพิ่มแรงบิดเครื่องยนต์ในทุกเกียร์"
+  ],
+  "a": 2,
+  "e": "ซิงโครไนเซอร์ใช้แรงเสียดทานปรับความเร็วของปลอกเลื่อนกับเฟืองให้เท่ากันก่อนขบกัน จึงเข้าเกียร์นุ่มไม่มีเสียงครูด ส่วนการเพิ่มแรงบิดเป็นผลจากอัตราทดของเฟือง ไม่ใช่หน้าที่ของซิงโครไนเซอร์"
+ },
+ {
+  "id": "w-ai2-005",
+  "cat": "AI",
+  "q": "A drive gear with 15 teeth turns a driven gear with 45 teeth. What is the gear ratio?",
+  "qt": "เฟืองขับมี 15 ฟัน หมุนเฟืองตามที่มี 45 ฟัน อัตราทดเกียร์ (gear ratio) เป็นเท่าใด",
+  "c": [
+   "1:3",
+   "3:1",
+   "30:1",
+   "60:1"
+  ],
+  "ct": [
+   "1:3",
+   "3:1",
+   "30:1",
+   "60:1"
+  ],
+  "a": 1,
+  "e": "อัตราทด = ฟันเฟืองตาม ÷ ฟันเฟืองขับ = 45 ÷ 15 = 3 จึงเป็น 3:1 คือเฟืองขับต้องหมุน 3 รอบ เฟืองตามจึงหมุน 1 รอบ (ช้าลงแต่แรงบิดมากขึ้น) ส่วน 1:3 เป็นการกลับด้าน ซึ่งจะหมายถึงเกียร์ทดเร็วขึ้น"
+ },
+ {
+  "id": "w-ai2-006",
+  "cat": "AI",
+  "q": "Compared with high gear, first gear in a transmission gives the drive wheels",
+  "qt": "เมื่อเทียบกับเกียร์สูง เกียร์ 1 จะส่งกำลังไปที่ล้อขับเคลื่อนในลักษณะใด",
+  "c": [
+   "more speed and more torque",
+   "more speed but less torque",
+   "less torque and less speed",
+   "more torque but less speed"
+  ],
+  "ct": [
+   "ความเร็วมากขึ้นและแรงบิดมากขึ้น",
+   "ความเร็วมากขึ้นแต่แรงบิดน้อยลง",
+   "แรงบิดน้อยลงและความเร็วน้อยลง",
+   "แรงบิดมากขึ้นแต่ความเร็วน้อยลง"
+  ],
+  "a": 3,
+  "e": "เกียร์ต่ำมีอัตราทดสูง จึงได้แรงบิด (torque) มากสำหรับออกตัวหรือขึ้นเขา แต่ความเร็วล้อต่ำ เฟืองทดไม่สามารถเพิ่มทั้งแรงบิดและความเร็วพร้อมกันได้ ได้อย่างต้องเสียอย่าง"
+ },
+ {
+  "id": "w-ai2-007",
+  "cat": "AI",
+  "q": "What is the main benefit of an overdrive gear during highway cruising?",
+  "qt": "ประโยชน์หลักของเกียร์โอเวอร์ไดรฟ์ (overdrive) ขณะวิ่งทางไกลด้วยความเร็วคงที่คืออะไร",
+  "c": [
+   "It lowers engine RPM, which saves fuel and reduces wear",
+   "It increases torque for towing up steep hills",
+   "It locks both drive wheels together",
+   "It lets the engine brake the vehicle more strongly"
+  ],
+  "ct": [
+   "ลดรอบเครื่องยนต์ ทำให้ประหยัดน้ำมันและลดการสึกหรอ",
+   "เพิ่มแรงบิดสำหรับลากจูงขึ้นเขาชัน",
+   "ล็อกล้อขับเคลื่อนทั้งสองให้หมุนพร้อมกัน",
+   "ทำให้เครื่องยนต์ช่วยหน่วงรถ (engine brake) ได้แรงขึ้น"
+  ],
+  "a": 0,
+  "e": "โอเวอร์ไดรฟ์มีอัตราทดต่ำกว่า 1:1 เพลาส่งออกหมุนเร็วกว่าเครื่องยนต์ รอบเครื่องจึงต่ำลงที่ความเร็วเท่าเดิม ประหยัดน้ำมันและเงียบขึ้น แต่แรงบิดจะลดลง จึงไม่เหมาะกับการลากจูงขึ้นเขา"
+ },
+ {
+  "id": "w-ai2-008",
+  "cat": "AI",
+  "q": "A torque converter transfers engine power to an automatic transmission mainly by means of",
+  "qt": "ทอร์กคอนเวอร์เตอร์ (torque converter) ส่งกำลังจากเครื่องยนต์ไปยังเกียร์อัตโนมัติโดยอาศัยอะไรเป็นหลัก",
+  "c": [
+   "a dry friction disc",
+   "a toothed rubber belt",
+   "moving transmission fluid",
+   "an electromagnet"
+  ],
+  "ct": [
+   "แผ่นความฝืดแบบแห้ง",
+   "สายพานยางแบบมีฟัน",
+   "การไหลของน้ำมันเกียร์",
+   "แม่เหล็กไฟฟ้า"
+  ],
+  "a": 2,
+  "e": "ทอร์กคอนเวอร์เตอร์เป็นคัปปลิงของเหลว ใบพัดปั๊ม (impeller) เหวี่ยงน้ำมันเกียร์ไปหมุนเทอร์ไบน์ (turbine) จึงจอดติดเครื่องในเกียร์ D ได้โดยเครื่องไม่ดับ ส่วนแผ่นความฝืดแบบแห้งคือคลัตช์ของเกียร์ธรรมดา"
+ },
+ {
+  "id": "w-ai2-009",
+  "cat": "AI",
+  "q": "Inside a torque converter, which component redirects fluid returning from the turbine so that torque is multiplied?",
+  "qt": "ภายในทอร์กคอนเวอร์เตอร์ ชิ้นส่วนใดเปลี่ยนทิศทางน้ำมันที่ไหลกลับจากเทอร์ไบน์เพื่อช่วยเพิ่มแรงบิด",
+  "c": [
+   "Flexplate",
+   "Stator",
+   "Governor",
+   "Valve body"
+  ],
+  "ct": [
+   "เฟล็กซ์เพลต (flexplate)",
+   "สเตเตอร์ (stator)",
+   "กัฟเวอร์เนอร์ (governor)",
+   "ชุดวาล์วควบคุม (valve body)"
+  ],
+  "a": 1,
+  "e": "สเตเตอร์อยู่ระหว่างปั๊มกับเทอร์ไบน์ คอยหักทิศน้ำมันที่ไหลกลับให้ไปช่วยดันใบพัดปั๊ม จึงเกิดการทวีแรงบิดตอนออกตัว ส่วนเฟล็กซ์เพลตเป็นแค่แผ่นยึดทอร์กคอนเวอร์เตอร์กับเพลาข้อเหวี่ยง"
+ },
+ {
+  "id": "w-ai2-010",
+  "cat": "AI",
+  "q": "Most conventional automatic transmissions obtain their different gear ratios from",
+  "qt": "เกียร์อัตโนมัติแบบทั่วไปส่วนใหญ่ได้อัตราทดต่าง ๆ มาจากอะไร",
+  "c": [
+   "sliding spur gears moved by a shift lever",
+   "a single chain and two sprockets",
+   "worm gears",
+   "planetary gearsets"
+  ],
+  "ct": [
+   "เฟืองตรงแบบเลื่อนที่ขยับด้วยคันเกียร์",
+   "โซ่หนึ่งเส้นกับเฟืองโซ่สองตัว",
+   "เฟืองตัวหนอน (worm gear)",
+   "ชุดเฟืองดาวเคราะห์ (planetary gearset)"
+  ],
+  "a": 3,
+  "e": "เกียร์อัตโนมัติใช้ชุดเฟืองดาวเคราะห์ (เฟืองสุริยะ เฟืองดาวเคราะห์ เฟืองวงแหวน) โดยใช้คลัตช์และแบนด์จับชิ้นใดชิ้นหนึ่งไว้เพื่อเปลี่ยนอัตราทด ส่วนเฟืองแบบเลื่อนด้วยคันเกียร์เป็นลักษณะของเกียร์ธรรมดา"
+ },
+ {
+  "id": "w-ai2-011",
+  "cat": "AI",
+  "q": "A technician pulls the automatic transmission dipstick and finds dark brown fluid with a burnt smell. This most likely indicates",
+  "qt": "ช่างดึงก้านวัดน้ำมันเกียร์อัตโนมัติแล้วพบว่าน้ำมันเป็นสีน้ำตาลเข้มและมีกลิ่นไหม้ อาการนี้บ่งบอกถึงอะไรมากที่สุด",
+  "c": [
+   "overheated fluid and worn internal clutches",
+   "fluid that is new and in good condition",
+   "coolant leaking into the engine oil",
+   "normal fluid for a cold transmission"
+  ],
+  "ct": [
+   "น้ำมันเกียร์ร้อนจัดและแผ่นคลัตช์ภายในสึก",
+   "น้ำมันใหม่และสภาพดี",
+   "น้ำหล่อเย็นรั่วเข้าน้ำมันเครื่อง",
+   "เป็นปกติของเกียร์ที่ยังเย็นอยู่"
+  ],
+  "a": 0,
+  "e": "น้ำมันเกียร์อัตโนมัติ (ATF) ที่ดีจะเป็นสีแดงใส ถ้าเป็นสีน้ำตาลเข้มและมีกลิ่นไหม้ แสดงว่าร้อนจัดและวัสดุความฝืดของคลัตช์สึกปนอยู่ จำง่าย ๆ: แดง = ดี น้ำตาลไหม้ = มีปัญหา"
+ },
+ {
+  "id": "w-ai2-012",
+  "cat": "AI",
+  "q": "A rear-wheel-drive pickup with a standard open differential has one rear wheel on ice and the other on dry pavement. When the driver accelerates, what usually happens?",
+  "qt": "รถกระบะขับหลังที่ใช้เฟืองท้ายแบบธรรมดา (open differential) มีล้อหลังข้างหนึ่งอยู่บนน้ำแข็ง อีกข้างอยู่บนถนนแห้ง เมื่อคนขับเร่งเครื่อง มักเกิดอะไรขึ้น",
+  "c": [
+   "Both wheels turn at exactly the same speed",
+   "The wheel on dry pavement spins and the other stays still",
+   "The wheel on ice spins while the truck barely moves",
+   "The differential locks automatically"
+  ],
+  "ct": [
+   "ล้อทั้งสองหมุนด้วยความเร็วเท่ากันพอดี",
+   "ล้อที่อยู่บนถนนแห้งหมุนฟรี ส่วนอีกล้ออยู่นิ่ง",
+   "ล้อที่อยู่บนน้ำแข็งหมุนฟรี ส่วนรถแทบไม่ขยับ",
+   "เฟืองท้ายล็อกเองโดยอัตโนมัติ"
+  ],
+  "a": 2,
+  "e": "เฟืองท้ายแบบธรรมดาจะส่งกำลังไปทางล้อที่มีแรงต้านน้อยที่สุด ล้อบนน้ำแข็งจึงหมุนฟรีและรถไม่ไป นี่คือจุดอ่อนที่เฟืองท้ายแบบลิมิเต็ดสลิปออกแบบมาแก้"
+ },
+ {
+  "id": "w-ai2-013",
+  "cat": "AI",
+  "q": "What advantage does a limited-slip differential have over an open differential?",
+  "qt": "เฟืองท้ายแบบลิมิเต็ดสลิป (limited-slip differential) มีข้อดีเหนือเฟืองท้ายแบบธรรมดาอย่างไร",
+  "c": [
+   "It removes the need for gear oil",
+   "It sends more torque to the wheel that has better traction",
+   "It lets the front and rear axles turn at different speeds",
+   "It raises the vehicle's top speed"
+  ],
+  "ct": [
+   "ไม่ต้องใช้น้ำมันเฟืองท้าย",
+   "ส่งแรงบิดไปยังล้อที่มีแรงยึดเกาะดีกว่าได้มากขึ้น",
+   "ทำให้เพลาหน้าและเพลาหลังหมุนด้วยความเร็วต่างกันได้",
+   "เพิ่มความเร็วสูงสุดของรถ"
+  ],
+  "a": 1,
+  "e": "ลิมิเต็ดสลิปจำกัดความต่างของความเร็วล้อซ้าย–ขวา เมื่อล้อหนึ่งเริ่มลื่น แรงบิดจะถูกส่งไปล้อที่ยังเกาะถนน ส่วนการให้เพลาหน้า–หลังหมุนต่างกันเป็นหน้าที่ของเฟืองท้ายกลาง (center differential) ในรถ AWD"
+ },
+ {
+  "id": "w-ai2-014",
+  "cat": "AI",
+  "q": "In a rear axle's final drive, the small gear on the end of the driveshaft that turns the large ring gear is called the",
+  "qt": "ในชุดเฟืองท้าย เฟืองตัวเล็กที่ปลายเพลากลางซึ่งทำหน้าที่หมุนเฟืองบายศรี (ring gear) ตัวใหญ่ เรียกว่าอะไร",
+  "c": [
+   "sun gear",
+   "idler gear",
+   "spider gear",
+   "pinion gear"
+  ],
+  "ct": [
+   "เฟืองสุริยะ (sun gear)",
+   "เฟืองสะพาน (idler gear)",
+   "เฟืองดอกจอกตัวเล็ก (spider gear)",
+   "เฟืองเดือยหมู (pinion gear)"
+  ],
+  "a": 3,
+  "e": "เฟืองเดือยหมู (pinion) ขับเฟืองบายศรี (ring gear) เพื่อทดรอบครั้งสุดท้ายและหักทิศการหมุน 90 องศาไปยังเพลาล้อ ส่วน spider gear อยู่ในเสื้อเฟืองท้าย ทำหน้าที่ให้ล้อสองข้างหมุนต่างกันตอนเลี้ยว"
+ },
+ {
+  "id": "w-ai2-015",
+  "cat": "AI",
+  "q": "Why should a part-time four-wheel-drive system NOT be left engaged on dry, hard pavement?",
+  "qt": "เหตุใดจึงไม่ควรใช้ระบบขับเคลื่อนสี่ล้อแบบพาร์ตไทม์ (part-time 4WD) ค้างไว้ขณะวิ่งบนถนนแห้งผิวแข็ง",
+  "c": [
+   "The front and rear axles are locked together, so the driveline binds in turns",
+   "The engine cannot produce enough power for four wheels",
+   "The brakes stop working on the front axle",
+   "The alternator cannot charge in four-wheel drive"
+  ],
+  "ct": [
+   "เพลาหน้าและเพลาหลังถูกล็อกเข้าด้วยกัน ระบบส่งกำลังจึงขืนกันเวลาเลี้ยว",
+   "เครื่องยนต์มีกำลังไม่พอขับสี่ล้อ",
+   "เบรกเพลาหน้าจะไม่ทำงาน",
+   "ไดชาร์จจะชาร์จไฟไม่ได้ขณะใช้ขับสี่"
+  ],
+  "a": 0,
+  "e": "4WD แบบพาร์ตไทม์ไม่มีเฟืองท้ายกลาง เพลาหน้า–หลังจึงถูกบังคับให้หมุนเท่ากัน แต่ตอนเลี้ยวล้อหน้าวิ่งระยะทางไกลกว่า บนถนนแห้งยางลื่นไถลไม่ได้ จึงเกิดอาการขืน (driveline binding) และชิ้นส่วนสึกหรอเร็ว"
+ },
+ {
+  "id": "w-ai2-016",
+  "cat": "AI",
+  "q": "A front-wheel-drive car makes a rapid clicking noise only during sharp turns while accelerating. What is the most likely cause?",
+  "qt": "รถขับหน้ามีเสียงดังแก๊ก ๆ ถี่ ๆ เฉพาะตอนเลี้ยวหักมากและเร่งเครื่อง สาเหตุที่เป็นไปได้มากที่สุดคืออะไร",
+  "c": [
+   "Low power steering fluid",
+   "A warped brake rotor",
+   "A worn outer CV joint",
+   "A weak shock absorber"
+  ],
+  "ct": [
+   "น้ำมันพวงมาลัยเพาเวอร์ต่ำ",
+   "จานเบรกคด",
+   "หัวเพลาขับตัวนอก (outer CV joint) สึก",
+   "โช้คอัพเสื่อม"
+  ],
+  "a": 2,
+  "e": "เสียงแก๊ก ๆ ตอนเลี้ยวพร้อมเร่งเป็นอาการคลาสสิกของหัวเพลาขับตัวนอกสึก มักเริ่มจากยางหุ้มเพลา (CV boot) ฉีกจนจาระบีหลุด ส่วนน้ำมันเพาเวอร์ต่ำจะเป็นเสียงหอน ไม่ใช่เสียงแก๊ก"
+ },
+ {
+  "id": "w-ai2-017",
+  "cat": "AI",
+  "q": "The rubber boot on a CV joint is there to",
+  "qt": "ยางหุ้มเพลา (CV boot) มีไว้เพื่ออะไร",
+  "c": [
+   "absorb road shock from the wheel",
+   "keep grease in and dirt and water out",
+   "hold the axle shaft in the transaxle",
+   "balance the axle shaft at high speed"
+  ],
+  "ct": [
+   "ดูดซับแรงกระแทกจากล้อ",
+   "เก็บจาระบีไว้ข้างในและกันฝุ่นกับน้ำเข้า",
+   "ยึดเพลาขับไว้กับชุดเกียร์",
+   "ถ่วงสมดุลเพลาขับที่ความเร็วสูง"
+  ],
+  "a": 1,
+  "e": "ยางหุ้มเพลาทำหน้าที่กักจาระบีและกันสิ่งสกปรก ถ้าฉีกขาด จาระบีจะกระเด็นออก ฝุ่นและน้ำเข้าไป ทำให้หัวเพลาพังเร็ว จึงควรตรวจสภาพยางหุ้มเพลาเป็นประจำ"
+ },
+ {
+  "id": "w-ai2-018",
+  "cat": "AI",
+  "q": "A rear-wheel-drive car makes a single clunk each time the transmission is shifted from Drive to Reverse. Which part should be checked first?",
+  "qt": "รถขับหลังมีเสียงดังกึกหนึ่งครั้งทุกครั้งที่เปลี่ยนเกียร์จาก D ไป R ควรตรวจชิ้นส่วนใดก่อน",
+  "c": [
+   "Brake booster",
+   "Sway bar bushings",
+   "Tie rod ends",
+   "Driveshaft universal joints"
+  ],
+  "ct": [
+   "หม้อลมเบรก",
+   "ยางเหล็กกันโคลง",
+   "ลูกหมากคันชัก",
+   "ยอยกากบาทของเพลากลาง (U-joint)"
+  ],
+  "a": 3,
+  "e": "ยอยกากบาทที่หลวมจะมีระยะคลอน เมื่อทิศทางแรงบิดกลับจากเดินหน้าเป็นถอยหลัง ระยะคลอนนั้นจะถูกกระแทกจนเกิดเสียงกึก และมักมีอาการสั่นขณะเร่งร่วมด้วย"
+ },
+ {
+  "id": "w-ai2-019",
+  "cat": "AI",
+  "q": "Which statement best describes a typical front-wheel-drive layout?",
+  "qt": "ข้อใดอธิบายรูปแบบรถขับเคลื่อนล้อหน้า (FWD) ทั่วไปได้ดีที่สุด",
+  "c": [
+   "A transaxle drives the front wheels through two short axle shafts, with no long driveshaft to the rear",
+   "A long driveshaft carries power from the transmission to a rear differential",
+   "A transfer case splits power equally to both axles at all times",
+   "The engine is mounted behind the rear axle"
+  ],
+  "ct": [
+   "ชุดทรานส์แอกเซิล (transaxle) ขับล้อหน้าผ่านเพลาขับสั้นสองข้าง ไม่มีเพลากลางยาวไปด้านหลัง",
+   "เพลากลางยาวส่งกำลังจากเกียร์ไปยังเฟืองท้ายด้านหลัง",
+   "ชุดทรานสเฟอร์ (transfer case) แบ่งกำลังไปสองเพลาเท่ากันตลอดเวลา",
+   "เครื่องยนต์วางอยู่หลังเพลาล้อหลัง"
+  ],
+  "a": 0,
+  "e": "รถขับหน้ารวมเกียร์กับเฟืองท้ายไว้ในทรานส์แอกเซิล แล้วขับล้อหน้าด้วยเพลาขับที่มีหัวเพลา CV จึงไม่ต้องมีเพลากลาง ส่วนตัวเลือกที่มีเพลากลางยาวคือลักษณะของรถขับหลัง (RWD)"
+ },
+ {
+  "id": "w-ai2-020",
+  "cat": "AI",
+  "q": "Why does a full-time all-wheel-drive car use a center differential or a similar coupling?",
+  "qt": "เหตุใดรถขับเคลื่อนทุกล้อตลอดเวลา (full-time AWD) จึงต้องมีเฟืองท้ายกลาง (center differential) หรืออุปกรณ์ลักษณะเดียวกัน",
+  "c": [
+   "To raise the ride height off-road",
+   "To disconnect the engine while shifting gears",
+   "To let the front and rear axles turn at different speeds in corners",
+   "To cool the transmission fluid"
+  ],
+  "ct": [
+   "เพื่อยกความสูงของรถเมื่อวิ่งออฟโรด",
+   "เพื่อตัดกำลังเครื่องยนต์ขณะเปลี่ยนเกียร์",
+   "เพื่อให้เพลาหน้าและเพลาหลังหมุนด้วยความเร็วต่างกันได้ขณะเข้าโค้ง",
+   "เพื่อระบายความร้อนน้ำมันเกียร์"
+  ],
+  "a": 2,
+  "e": "ตอนเลี้ยว ล้อหน้าวิ่งเป็นวงกว้างกว่าล้อหลัง เพลาหน้าจึงต้องหมุนเร็วกว่า เฟืองท้ายกลางยอมให้เกิดความต่างนี้ รถ AWD จึงใช้บนถนนแห้งได้ตลอด ต่างจาก 4WD แบบพาร์ตไทม์"
+ },
+ {
+  "id": "w-ai2-021",
+  "cat": "AI",
+  "q": "Brake fluid should be replaced periodically mainly because it",
+  "qt": "ควรเปลี่ยนน้ำมันเบรกตามระยะ สาเหตุหลักเพราะน้ำมันเบรก",
+  "c": [
+   "turns into a gas after a few months",
+   "absorbs moisture, which lowers its boiling point",
+   "becomes thicker until the pedal locks",
+   "dissolves the brake pads over time"
+  ],
+  "ct": [
+   "กลายเป็นแก๊สหลังใช้ไปไม่กี่เดือน",
+   "ดูดความชื้น ทำให้จุดเดือดต่ำลง",
+   "ข้นขึ้นเรื่อย ๆ จนแป้นเบรกล็อก",
+   "ละลายผ้าเบรกเมื่อเวลาผ่านไป"
+  ],
+  "a": 1,
+  "e": "น้ำมันเบรกชนิดไกลคอล (DOT 3/DOT 4) ดูดความชื้นจากอากาศ (hygroscopic) น้ำที่ปนอยู่ทำให้จุดเดือดลดลง เมื่อเบรกร้อนจัดอาจเดือดเป็นไอจนเบรกจม และยังทำให้ชิ้นส่วนภายในเป็นสนิม"
+ },
+ {
+  "id": "w-ai2-022",
+  "cat": "AI",
+  "q": "A car's brake pedal suddenly needs far more leg effort than normal, but the pedal is firm and the car still stops. Which part has most likely failed?",
+  "qt": "แป้นเบรกของรถต้องออกแรงเหยียบมากกว่าปกติมากอย่างกะทันหัน แต่แป้นยังแข็งและรถยังหยุดได้ ชิ้นส่วนใดน่าจะเสียมากที่สุด",
+  "c": [
+   "ABS wheel speed sensor",
+   "Parking brake cable",
+   "Brake light switch",
+   "Vacuum brake booster"
+  ],
+  "ct": [
+   "เซนเซอร์ความเร็วล้อของ ABS",
+   "สายเบรกมือ",
+   "สวิตช์ไฟเบรก",
+   "หม้อลมเบรก (vacuum brake booster)"
+  ],
+  "a": 3,
+  "e": "หม้อลมเบรกใช้สุญญากาศจากเครื่องยนต์ช่วยผ่อนแรงเหยียบ ถ้าเสียหรือท่อสุญญากาศรั่ว เบรกจะแข็งและต้องออกแรงมาก ต่างจากอากาศในระบบที่ทำให้แป้นนิ่มหยุ่น"
+ },
+ {
+  "id": "w-ai2-023",
+  "cat": "AI",
+  "q": "Modern master cylinders have two separate hydraulic circuits. What is the reason for this design?",
+  "qt": "แม่ปั๊มเบรกสมัยใหม่มีวงจรไฮดรอลิกแยกกันสองวงจร เหตุผลของการออกแบบนี้คืออะไร",
+  "c": [
+   "If one circuit leaks, the other can still stop the vehicle",
+   "One circuit applies the brakes and the other releases them",
+   "It doubles the braking force at every wheel",
+   "One circuit is used only by the parking brake"
+  ],
+  "ct": [
+   "ถ้าวงจรหนึ่งรั่ว อีกวงจรยังหยุดรถได้",
+   "วงจรหนึ่งใช้เหยียบเบรก อีกวงจรใช้ปล่อยเบรก",
+   "เพิ่มแรงเบรกทุกล้อเป็นสองเท่า",
+   "วงจรหนึ่งใช้กับเบรกมือเท่านั้น"
+  ],
+  "a": 0,
+  "e": "แม่ปั๊มเบรกแบบสองวงจร (dual-circuit) ออกแบบเพื่อความปลอดภัย หากท่อวงจรหนึ่งแตก ยังเหลือเบรกอีกครึ่งระบบ ส่วนเบรกมือทำงานด้วยสายสลิงแยกต่างหาก ไม่ได้ใช้วงจรไฮดรอลิกนี้"
+ },
+ {
+  "id": "w-ai2-024",
+  "cat": "AI",
+  "q": "The brake pedal pulses up and down under the driver's foot during normal, gentle stops. What is the most likely cause?",
+  "qt": "แป้นเบรกเต้นขึ้นลงใต้เท้าคนขับขณะเบรกเบา ๆ ตามปกติ สาเหตุที่เป็นไปได้มากที่สุดคืออะไร",
+  "c": [
+   "Air trapped in the brake lines",
+   "Brake fluid that is overfilled",
+   "A warped (uneven) brake rotor",
+   "A parking brake that is fully released"
+  ],
+  "ct": [
+   "มีอากาศค้างในท่อเบรก",
+   "เติมน้ำมันเบรกมากเกินไป",
+   "จานเบรกคดหรือหนาไม่เท่ากัน",
+   "เบรกมือที่ปลดสุดแล้ว"
+  ],
+  "a": 2,
+  "e": "จานเบรกที่คดหรือหนาไม่สม่ำเสมอจะดันผ้าเบรกเข้าออกทุกรอบที่หมุน แรงนี้ย้อนกลับมาที่แป้นจึงรู้สึกเต้น ส่วนอากาศในท่อทำให้แป้นนิ่มหยุ่น ไม่ใช่เต้นเป็นจังหวะ"
+ },
+ {
+  "id": "w-ai2-025",
+  "cat": "AI",
+  "q": "In a drum brake, which hydraulic part pushes the shoes outward when the pedal is pressed?",
+  "qt": "ในดรัมเบรก ชิ้นส่วนไฮดรอลิกใดดันก้ามเบรกให้ถ่างออกเมื่อเหยียบแป้นเบรก",
+  "c": [
+   "Caliper",
+   "Wheel cylinder",
+   "Proportioning valve",
+   "Return spring"
+  ],
+  "ct": [
+   "คาลิปเปอร์ (caliper)",
+   "กระบอกเบรกที่ล้อ (wheel cylinder)",
+   "วาล์วปรับแรงดัน (proportioning valve)",
+   "สปริงดึงกลับ (return spring)"
+  ],
+  "a": 1,
+  "e": "กระบอกเบรกที่ล้อมีลูกสูบสองด้านดันก้ามเบรกออกไปเสียดสีกับดรัม ส่วนคาลิปเปอร์ทำหน้าที่คล้ายกันแต่อยู่ในดิสก์เบรก และสปริงดึงกลับทำหน้าที่ตรงข้ามคือดึงก้ามเบรกกลับเมื่อปล่อยแป้น"
+ },
+ {
+  "id": "w-ai2-026",
+  "cat": "AI",
+  "q": "When bleeding brakes on a typical car by the traditional method, where does the technician usually begin?",
+  "qt": "เมื่อไล่ลมเบรกรถทั่วไปด้วยวิธีดั้งเดิม ช่างมักเริ่มที่จุดใดก่อน",
+  "c": [
+   "At the wheel closest to the master cylinder",
+   "At the master cylinder reservoir cap",
+   "At the brake booster vacuum hose",
+   "At the wheel farthest from the master cylinder"
+  ],
+  "ct": [
+   "ล้อที่อยู่ใกล้แม่ปั๊มเบรกที่สุด",
+   "ฝากระปุกน้ำมันเบรกที่แม่ปั๊ม",
+   "ท่อสุญญากาศของหม้อลมเบรก",
+   "ล้อที่อยู่ไกลแม่ปั๊มเบรกที่สุด"
+  ],
+  "a": 3,
+  "e": "วิธีมาตรฐานคือเริ่มจากล้อที่ท่อยาวที่สุด (ไกลแม่ปั๊มที่สุด มักเป็นล้อหลังขวา) แล้วไล่เข้ามาหาล้อที่ใกล้ที่สุด เพื่อดันอากาศออกจากท่อยาวก่อน จำว่า \"ไกลไปใกล้\""
+ },
+ {
+  "id": "w-ai2-027",
+  "cat": "AI",
+  "q": "On most cars, the parking brake is applied by",
+  "qt": "ในรถส่วนใหญ่ เบรกมือ (parking brake) ทำงานโดยอาศัยอะไร",
+  "c": [
+   "a mechanical cable that works the rear brakes",
+   "hydraulic pressure from the master cylinder",
+   "engine vacuum stored in the booster",
+   "the ABS pump and control module"
+  ],
+  "ct": [
+   "สายสลิงกลไกที่ไปสั่งเบรกล้อหลัง",
+   "แรงดันไฮดรอลิกจากแม่ปั๊มเบรก",
+   "สุญญากาศจากเครื่องยนต์ที่เก็บไว้ในหม้อลม",
+   "ปั๊มและกล่องควบคุม ABS"
+  ],
+  "a": 0,
+  "e": "เบรกมือเป็นระบบกลไกแยกจากไฮดรอลิก ใช้สายสลิงดึงเบรกล้อหลัง จึงยังใช้ได้แม้ระบบไฮดรอลิกเสีย ตัวเลือกแรงดันจากแม่ปั๊มเป็นของเบรกเท้า (service brake)"
+ },
+ {
+  "id": "w-ai2-028",
+  "cat": "AI",
+  "q": "After a long downhill stretch with the brakes applied almost continuously, the pedal still feels firm but the car takes much longer to stop. This condition is called",
+  "qt": "หลังลงเขายาวโดยเหยียบเบรกแทบตลอดเวลา แป้นเบรกยังแข็งอยู่แต่รถใช้ระยะหยุดไกลขึ้นมาก อาการนี้เรียกว่าอะไร",
+  "c": [
+   "brake drag",
+   "brake lockup",
+   "brake fade",
+   "brake bleeding"
+  ],
+  "ct": [
+   "เบรกติด (brake drag)",
+   "ล้อล็อก (brake lockup)",
+   "เบรกเฟด (brake fade)",
+   "การไล่ลมเบรก (brake bleeding)"
+  ],
+  "a": 2,
+  "e": "เบรกเฟดคือการที่ผ้าเบรกและจานเบรกร้อนจัดจนสัมประสิทธิ์ความเสียดทานลดลง เบรกจึงไม่ค่อยอยู่ วิธีป้องกันคือใช้เกียร์ต่ำให้เครื่องยนต์ช่วยหน่วงขณะลงเขา"
+ },
+ {
+  "id": "w-ai2-029",
+  "cat": "AI",
+  "q": "Hydraulic brakes work because a liquid in a sealed system",
+  "qt": "เบรกไฮดรอลิกทำงานได้เพราะของเหลวในระบบปิดมีคุณสมบัติอย่างไร",
+  "c": [
+   "expands when it is squeezed",
+   "cannot be compressed easily and transmits pressure equally in all directions",
+   "turns to vapor at the wheels to push the pistons",
+   "flows only from the wheels back to the pedal"
+  ],
+  "ct": [
+   "ขยายตัวเมื่อถูกบีบ",
+   "อัดตัวได้ยากและส่งผ่านแรงดันเท่ากันทุกทิศทาง",
+   "กลายเป็นไอที่ล้อเพื่อดันลูกสูบ",
+   "ไหลได้เฉพาะจากล้อกลับมาที่แป้นเบรก"
+  ],
+  "a": 1,
+  "e": "ตามกฎของปาสคาล (Pascal's law) แรงดันที่กระทำต่อของเหลวในระบบปิดจะส่งผ่านเท่ากันทุกจุด และของเหลวอัดตัวแทบไม่ได้ แรงเหยียบจึงไปถึงทุกล้อ ตรงข้ามกับอากาศที่อัดตัวได้ จึงทำให้แป้นนิ่มเมื่อมีลมในระบบ"
+ },
+ {
+  "id": "w-ai2-030",
+  "cat": "AI",
+  "q": "Compared with drum brakes, a major advantage of disc brakes is that they",
+  "qt": "เมื่อเทียบกับดรัมเบรก ข้อได้เปรียบสำคัญของดิสก์เบรกคืออะไร",
+  "c": [
+   "need no hydraulic fluid",
+   "never wear out the friction material",
+   "work without any friction",
+   "get rid of heat faster and resist fade better"
+  ],
+  "ct": [
+   "ไม่ต้องใช้น้ำมันเบรก",
+   "วัสดุความฝืดไม่มีวันสึก",
+   "ทำงานโดยไม่ต้องมีแรงเสียดทาน",
+   "ระบายความร้อนได้เร็วกว่าและทนอาการเบรกเฟดได้ดีกว่า"
+  ],
+  "a": 3,
+  "e": "จานเบรกเปิดโล่งรับลม จึงระบายความร้อนได้ดีและแห้งเร็วเมื่อเปียกน้ำ ส่วนดรัมเบรกเก็บความร้อนไว้ข้างในจึงเฟดง่ายกว่า เบรกทุกแบบยังต้องใช้แรงเสียดทานและน้ำมันเบรกเหมือนกัน"
+ },
+ {
+  "id": "w-ai2-031",
+  "cat": "AI",
+  "q": "What information do the wheel speed sensors give the ABS control module?",
+  "qt": "เซนเซอร์ความเร็วล้อ (wheel speed sensor) ส่งข้อมูลอะไรให้กล่องควบคุม ABS",
+  "c": [
+   "How fast each wheel is turning, so a wheel about to lock can be detected",
+   "How much tread is left on each tire",
+   "The temperature of the brake fluid",
+   "The air pressure inside each tire"
+  ],
+  "ct": [
+   "ความเร็วการหมุนของแต่ละล้อ เพื่อตรวจจับล้อที่กำลังจะล็อก",
+   "ความลึกดอกยางที่เหลือของแต่ละเส้น",
+   "อุณหภูมิของน้ำมันเบรก",
+   "แรงดันลมในยางแต่ละเส้น"
+  ],
+  "a": 0,
+  "e": "ABS เปรียบเทียบความเร็วของแต่ละล้อ ถ้าล้อใดช้าลงผิดปกติ (กำลังจะล็อก) ระบบจะปล่อยและจับแรงดันเบรกล้อนั้นถี่ ๆ ส่วนแรงดันลมยางเป็นหน้าที่ของระบบ TPMS"
+ },
+ {
+  "id": "w-ai2-032",
+  "cat": "AI",
+  "q": "During a panic stop in a car with ABS, the driver feels the brake pedal vibrate rapidly. What should the driver do?",
+  "qt": "ขณะเบรกฉุกเฉินในรถที่มี ABS คนขับรู้สึกว่าแป้นเบรกสั่นถี่ ๆ คนขับควรทำอย่างไร",
+  "c": [
+   "Pump the pedal quickly by foot",
+   "Release the pedal until the vibration stops",
+   "Keep firm, steady pressure on the pedal and steer",
+   "Shift to neutral and pull the parking brake"
+  ],
+  "ct": [
+   "ย้ำเบรกเร็ว ๆ ด้วยเท้า",
+   "ปล่อยแป้นเบรกจนกว่าจะหายสั่น",
+   "เหยียบแป้นค้างไว้ให้แน่นสม่ำเสมอและบังคับพวงมาลัย",
+   "เข้าเกียร์ว่างแล้วดึงเบรกมือ"
+  ],
+  "a": 2,
+  "e": "แป้นสั่นคือ ABS กำลังทำงานตามปกติ ระบบย้ำเบรกให้เองเร็วกว่าคนมาก จึงต้องเหยียบค้างและหักหลบได้ การย้ำเบรกเองเป็นเทคนิคของรถที่ไม่มี ABS และจะทำให้ ABS ทำงานได้ไม่เต็มที่"
+ },
+ {
+  "id": "w-ai2-033",
+  "cat": "AI",
+  "q": "A car makes a high-pitched squeal from one front wheel while driving that often changes or stops when the brakes are applied. The most likely source is",
+  "qt": "รถมีเสียงแหลมดังจี๊ดจากล้อหน้าข้างหนึ่งขณะวิ่ง ซึ่งมักเปลี่ยนไปหรือหายเมื่อเหยียบเบรก ต้นเหตุที่เป็นไปได้มากที่สุดคืออะไร",
+  "c": [
+   "a leaking shock absorber",
+   "a brake pad wear indicator touching the rotor",
+   "a loose battery cable",
+   "an overfilled differential"
+  ],
+  "ct": [
+   "โช้คอัพรั่ว",
+   "ตัวเตือนผ้าเบรกหมด (wear indicator) แตะจานเบรก",
+   "สายแบตเตอรี่หลวม",
+   "น้ำมันเฟืองท้ายมากเกิน"
+  ],
+  "a": 1,
+  "e": "ผ้าเบรกหลายรุ่นมีแผ่นเหล็กเล็ก ๆ ที่จะขูดจานเบรกให้เกิดเสียงแหลมเมื่อผ้าเบรกบางถึงขีด เป็นสัญญาณให้เปลี่ยนผ้าเบรก ก่อนจะถึงขั้นเหล็กสีเหล็กที่เป็นเสียงครูดหยาบ"
+ },
+ {
+  "id": "w-ai2-034",
+  "cat": "AI",
+  "q": "A car drives straight normally but swerves sharply to the left only when the brakes are applied. What is the most likely cause?",
+  "qt": "รถวิ่งตรงตามปกติ แต่ปัดไปทางซ้ายอย่างแรงเฉพาะตอนเหยียบเบรก สาเหตุที่เป็นไปได้มากที่สุดคืออะไร",
+  "c": [
+   "Too much caster on both front wheels",
+   "A weak battery",
+   "An unbalanced rear tire",
+   "A seized caliper or contaminated pads on one front brake"
+  ],
+  "ct": [
+   "มุมแคสเตอร์มากเกินไปทั้งสองล้อหน้า",
+   "แบตเตอรี่อ่อน",
+   "ยางหลังไม่ได้ถ่วง",
+   "คาลิปเปอร์ติดตายหรือผ้าเบรกเปื้อนน้ำมันที่เบรกหน้าข้างหนึ่ง"
+  ],
+  "a": 3,
+  "e": "ถ้ารถดึงเฉพาะตอนเบรก แปลว่าแรงเบรกล้อหน้าซ้าย–ขวาไม่เท่ากัน เช่น คาลิปเปอร์ข้างหนึ่งติดหรือผ้าเบรกเปื้อนจาระบี ถ้าเป็นปัญหาศูนย์ล้อ รถจะดึงตลอดเวลา ไม่ใช่เฉพาะตอนเบรก"
+ },
+ {
+  "id": "w-ai2-035",
+  "cat": "AI",
+  "q": "A whining or groaning noise that gets louder when the steering wheel is turned, especially while parking, usually points to",
+  "qt": "เสียงหอนหรือครางที่ดังขึ้นเมื่อหมุนพวงมาลัย โดยเฉพาะตอนจอดรถ มักบ่งบอกถึงอะไร",
+  "c": [
+   "low power steering fluid",
+   "worn brake shoes",
+   "a slipping clutch",
+   "an overcharged battery"
+  ],
+  "ct": [
+   "น้ำมันพวงมาลัยเพาเวอร์ต่ำ",
+   "ก้ามเบรกสึก",
+   "คลัตช์ลื่น",
+   "แบตเตอรี่ถูกชาร์จเกิน"
+  ],
+  "a": 0,
+  "e": "เมื่อน้ำมันเพาเวอร์ต่ำ ปั๊มจะดูดอากาศเข้าไปและส่งเสียงหอนตอนหมุนพวงมาลัยซึ่งเป็นช่วงที่ปั๊มรับภาระมากที่สุด ควรตรวจระดับน้ำมันและหารอยรั่ว"
+ },
+ {
+  "id": "w-ai2-036",
+  "cat": "AI",
+  "q": "In a conventional hydraulic power steering system, the pump is normally driven by",
+  "qt": "ในระบบพวงมาลัยเพาเวอร์ไฮดรอลิกแบบทั่วไป ปั๊มเพาเวอร์ปกติถูกขับด้วยอะไร",
+  "c": [
+   "the driveshaft",
+   "brake fluid pressure",
+   "a belt from the engine crankshaft pulley",
+   "exhaust gas pressure"
+  ],
+  "ct": [
+   "เพลากลาง",
+   "แรงดันน้ำมันเบรก",
+   "สายพานจากพูลเลย์เพลาข้อเหวี่ยงของเครื่องยนต์",
+   "แรงดันไอเสีย"
+  ],
+  "a": 2,
+  "e": "ปั๊มเพาเวอร์ถูกขับด้วยสายพานหน้าเครื่อง จึงมีแรงช่วยเฉพาะตอนเครื่องยนต์ทำงาน ถ้าสายพานขาดหรือเครื่องดับ พวงมาลัยจะยังหมุนได้แต่หนักมาก"
+ },
+ {
+  "id": "w-ai2-037",
+  "cat": "AI",
+  "q": "In a rack-and-pinion steering gear, the rotation of the steering wheel is changed into",
+  "qt": "ในชุดพวงมาลัยแบบแร็คแอนด์พีเนียน (rack and pinion) การหมุนของพวงมาลัยถูกเปลี่ยนเป็นอะไร",
+  "c": [
+   "hydraulic pressure only",
+   "side-to-side (linear) motion of the rack",
+   "up-and-down motion of the springs",
+   "rotation of the driveshaft"
+  ],
+  "ct": [
+   "แรงดันไฮดรอลิกเท่านั้น",
+   "การเคลื่อนที่ซ้าย–ขวาเป็นเส้นตรงของเฟืองสะพาน (rack)",
+   "การขยับขึ้นลงของสปริง",
+   "การหมุนของเพลากลาง"
+  ],
+  "a": 1,
+  "e": "เฟืองพีเนียนที่ปลายแกนพวงมาลัยหมุนขบกับเฟืองสะพาน ทำให้แร็คเลื่อนซ้าย–ขวา แล้วดันคันชักไปหมุนล้อ คือการแปลงการหมุนเป็นการเคลื่อนที่เชิงเส้น"
+ },
+ {
+  "id": "w-ai2-038",
+  "cat": "AI",
+  "q": "The steering wheel can be moved several inches before the front wheels begin to respond. What is the most likely cause?",
+  "qt": "หมุนพวงมาลัยไปได้หลายนิ้วก่อนที่ล้อหน้าจะเริ่มตอบสนอง สาเหตุที่เป็นไปได้มากที่สุดคืออะไร",
+  "c": [
+   "Overinflated front tires",
+   "A stuck brake caliper",
+   "Too much transmission fluid",
+   "Worn tie rod ends or other loose steering linkage"
+  ],
+  "ct": [
+   "ยางหน้าลมแข็งเกินไป",
+   "คาลิปเปอร์เบรกติด",
+   "น้ำมันเกียร์มากเกิน",
+   "ลูกหมากคันชักสึกหรือข้อต่อบังคับเลี้ยวอื่น ๆ หลวม"
+  ],
+  "a": 3,
+  "e": "ระยะฟรีพวงมาลัยมากเกินไป (excessive free play) เกิดจากข้อต่อในระบบบังคับเลี้ยวหลวมหรือสึก เช่น ลูกหมากคันชักหรือเฟืองพวงมาลัย เป็นอันตรายเพราะควบคุมรถได้ไม่แม่นยำ"
+ },
+ {
+  "id": "w-ai2-039",
+  "cat": "AI",
+  "q": "Which suspension component supports the weight of the vehicle?",
+  "qt": "ชิ้นส่วนช่วงล่างใดทำหน้าที่รับน้ำหนักของตัวรถ",
+  "c": [
+   "The springs",
+   "The shock absorbers",
+   "The sway bar links",
+   "The tie rods"
+  ],
+  "ct": [
+   "สปริง",
+   "โช้คอัพ",
+   "ลูกหมากกันโคลง",
+   "คันชัก"
+  ],
+  "a": 0,
+  "e": "สปริง (คอยล์สปริง แหนบ หรือทอร์ชั่นบาร์) เป็นตัวรับน้ำหนักและกำหนดความสูงรถ ส่วนโช้คอัพไม่ได้รับน้ำหนัก มีหน้าที่แค่หน่วงการเด้งของสปริง ข้อนี้ออกสอบหลอกบ่อย"
+ },
+ {
+  "id": "w-ai2-040",
+  "cat": "AI",
+  "q": "Leaf springs are most commonly found on the",
+  "qt": "แหนบ (leaf spring) พบได้บ่อยที่สุดที่ส่วนใดของรถ",
+  "c": [
+   "front suspension of small front-wheel-drive cars",
+   "steering column of sports cars",
+   "rear axle of pickup trucks and other load-carrying vehicles",
+   "engine mounts of diesel engines"
+  ],
+  "ct": [
+   "ช่วงล่างหน้าของรถเล็กขับหน้า",
+   "แกนพวงมาลัยของรถสปอร์ต",
+   "เพลาหลังของรถกระบะและรถบรรทุกของ",
+   "แท่นเครื่องของเครื่องยนต์ดีเซล"
+  ],
+  "a": 2,
+  "e": "แหนบเป็นแผ่นเหล็กสปริงซ้อนกันหลายชั้น รับน้ำหนักบรรทุกได้มากและช่วยยึดตำแหน่งเพลาไปในตัว จึงนิยมใช้กับเพลาหลังของกระบะและรถบรรทุก ส่วนรถเก๋งเล็กมักใช้คอยล์สปริงกับสตรัท"
+ },
+ {
+  "id": "w-ai2-041",
+  "cat": "AI",
+  "q": "What makes a MacPherson strut different from an ordinary shock absorber?",
+  "qt": "แม็คเฟอร์สันสตรัท (MacPherson strut) ต่างจากโช้คอัพธรรมดาอย่างไร",
+  "c": [
+   "It has no fluid or gas inside",
+   "It is a structural part of the suspension that combines the damper with a coil spring mount",
+   "It is used only on solid rear axles",
+   "It replaces the brake caliper"
+  ],
+  "ct": [
+   "ไม่มีน้ำมันหรือแก๊สอยู่ข้างใน",
+   "เป็นชิ้นส่วนโครงสร้างของช่วงล่างที่รวมตัวหน่วงกับฐานรองคอยล์สปริงไว้ด้วยกัน",
+   "ใช้เฉพาะกับเพลาหลังแบบคานแข็ง",
+   "ใช้แทนคาลิปเปอร์เบรก"
+  ],
+  "a": 1,
+  "e": "สตรัทรวมโช้คอัพกับคอยล์สปริงเป็นชุดเดียว และรับแรงด้านข้างแทนปีกนกบน จึงเป็นส่วนโครงสร้างของช่วงล่าง ต่างจากโช้คอัพธรรมดาที่ทำหน้าที่หน่วงอย่างเดียว ถอดออกแล้วรถยังตั้งอยู่ได้"
+ },
+ {
+  "id": "w-ai2-042",
+  "cat": "AI",
+  "q": "What is the purpose of a sway bar (stabilizer bar)?",
+  "qt": "เหล็กกันโคลง (sway bar / stabilizer bar) มีหน้าที่อะไร",
+  "c": [
+   "To carry the full weight of the engine",
+   "To keep the driveshaft from vibrating",
+   "To transfer brake pressure to the rear wheels",
+   "To reduce body roll when the vehicle corners"
+  ],
+  "ct": [
+   "รับน้ำหนักทั้งหมดของเครื่องยนต์",
+   "กันไม่ให้เพลากลางสั่น",
+   "ส่งแรงดันเบรกไปยังล้อหลัง",
+   "ลดการโคลงเอียงของตัวรถขณะเข้าโค้ง"
+  ],
+  "a": 3,
+  "e": "เหล็กกันโคลงเชื่อมช่วงล่างซ้าย–ขวาเข้าด้วยกัน เมื่อรถเอียงเข้าโค้งมันจะบิดตัวต้านไว้ ทำให้ตัวถังเอียงน้อยลง ชื่อไทยบอกหน้าที่ตรงตัว: กัน \"โคลง\""
+ },
+ {
+  "id": "w-ai2-043",
+  "cat": "AI",
+  "q": "A technician pushes down hard on one corner of a parked car and lets go. The body bounces up and down four or five times before settling. This indicates",
+  "qt": "ช่างกดมุมหนึ่งของรถที่จอดอยู่ลงแรง ๆ แล้วปล่อย ตัวรถเด้งขึ้นลงสี่ถึงห้าครั้งก่อนจะนิ่ง อาการนี้บ่งบอกถึงอะไร",
+  "c": [
+   "worn shock absorbers",
+   "broken coil springs",
+   "incorrect toe setting",
+   "low tire pressure"
+  ],
+  "ct": [
+   "โช้คอัพเสื่อม",
+   "คอยล์สปริงหัก",
+   "ตั้งมุมโทไม่ถูกต้อง",
+   "ลมยางอ่อน"
+  ],
+  "a": 0,
+  "e": "โช้คอัพที่ดีจะหยุดการเด้งภายในประมาณหนึ่งถึงสองจังหวะ ถ้าเด้งต่อหลายครั้งแปลว่าโช้คหมดแรงหน่วง นี่คือการทดสอบแบบกดเด้ง (bounce test) ถ้าสปริงหัก รถจะเตี้ยลงข้างนั้นมากกว่าจะเด้งไม่หยุด"
+ },
+ {
+  "id": "w-ai2-044",
+  "cat": "AI",
+  "q": "In an independent front suspension, the control arms (A-arms)",
+  "qt": "ในช่วงล่างหน้าแบบอิสระ ปีกนก (control arm / A-arm) ทำหน้าที่อะไร",
+  "c": [
+   "store electrical energy for the starter",
+   "pump fluid to the steering gear",
+   "connect the steering knuckle to the frame while letting the wheel move up and down",
+   "press the brake pads against the rotor"
+  ],
+  "ct": [
+   "เก็บพลังงานไฟฟ้าไว้ให้ไดสตาร์ท",
+   "ปั๊มน้ำมันไปยังกระปุกพวงมาลัย",
+   "ยึดคอม้า (steering knuckle) เข้ากับโครงรถ โดยยอมให้ล้อขยับขึ้นลงได้",
+   "กดผ้าเบรกเข้ากับจานเบรก"
+  ],
+  "a": 2,
+  "e": "ปีกนกยึดกับโครงรถด้วยบูชยางที่ด้านใน และต่อกับคอม้าผ่านลูกหมากที่ด้านนอก ล้อจึงขยับขึ้นลงตามผิวถนนได้โดยยังอยู่ในตำแหน่งที่ถูกต้อง"
+ },
+ {
+  "id": "w-ai2-045",
+  "cat": "AI",
+  "q": "A torsion bar acts as a spring by",
+  "qt": "ทอร์ชั่นบาร์ (torsion bar) ทำหน้าที่เป็นสปริงโดยวิธีใด",
+  "c": [
+   "compressing a column of air",
+   "twisting along its length",
+   "bending like a stack of flat leaves",
+   "squeezing hydraulic fluid through a valve"
+  ],
+  "ct": [
+   "อัดอากาศในกระบอก",
+   "บิดตัวตามแนวยาวของแท่ง",
+   "งอตัวเหมือนแผ่นเหล็กซ้อนกัน",
+   "บีบน้ำมันไฮดรอลิกผ่านวาล์ว"
+  ],
+  "a": 1,
+  "e": "ทอร์ชั่นบาร์เป็นแท่งเหล็กสปริง ปลายหนึ่งยึดกับโครงรถ อีกปลายยึดกับปีกนก เมื่อล้อขยับขึ้น แท่งจะบิดและต้านการบิดนั้น (torsion = การบิด) ส่วนการงอของแผ่นเหล็กซ้อนเป็นหลักการของแหนบ"
+ },
+ {
+  "id": "w-ai2-046",
+  "cat": "AI",
+  "q": "The tread on both front tires has a feathered, saw-tooth feel when a hand is rubbed across it. Which alignment setting is most likely wrong?",
+  "qt": "ดอกยางหน้าทั้งสองเส้นสึกเป็นขอบคมแบบฟันเลื่อย (feathered) เมื่อเอามือลูบขวางหน้ายาง มุมศูนย์ล้อใดน่าจะผิดมากที่สุด",
+  "c": [
+   "Caster",
+   "Wheel balance",
+   "Ride height",
+   "Toe"
+  ],
+  "ct": [
+   "แคสเตอร์ (caster)",
+   "การถ่วงล้อ",
+   "ความสูงของรถ",
+   "โท (toe)"
+  ],
+  "a": 3,
+  "e": "เมื่อมุมโทผิด ยางจะถูกลากไถไปด้านข้างขณะวิ่ง ทำให้ดอกยางแต่ละบั้งสึกเป็นขอบคมด้านเดียว และยางหมดเร็วมาก ส่วนแคสเตอร์แทบไม่มีผลต่อการสึกของยาง"
+ },
+ {
+  "id": "w-ai2-047",
+  "cat": "AI",
+  "q": "A front tire is badly worn on its inner edge only, while the rest of the tread looks nearly new. The most likely cause is",
+  "qt": "ยางหน้าสึกมากเฉพาะขอบด้านใน ขณะที่ดอกยางส่วนอื่นยังเกือบใหม่ สาเหตุที่เป็นไปได้มากที่สุดคืออะไร",
+  "c": [
+   "too much negative camber",
+   "overinflation",
+   "a weak battery",
+   "too much positive caster"
+  ],
+  "ct": [
+   "มุมแคมเบอร์ลบมากเกินไป",
+   "ลมยางแข็งเกินไป",
+   "แบตเตอรี่อ่อน",
+   "มุมแคสเตอร์บวกมากเกินไป"
+  ],
+  "a": 0,
+  "e": "แคมเบอร์ลบคือด้านบนของล้อเอียงเข้าหาตัวรถ น้ำหนักจึงกดลงที่ขอบในของยางจนสึกด้านเดียว ส่วนลมยางแข็งเกินจะสึกตรงกลางหน้ายาง ไม่ใช่ขอบข้างเดียว"
+ },
+ {
+  "id": "w-ai2-048",
+  "cat": "AI",
+  "q": "A tire shows cupped or scalloped dips spaced around its tread. This wear pattern is most often caused by",
+  "qt": "ยางมีรอยสึกเป็นหลุมเว้าเป็นช่วง ๆ รอบหน้ายาง (cupping / scalloping) รูปแบบการสึกนี้ส่วนใหญ่เกิดจากอะไร",
+  "c": [
+   "driving too slowly",
+   "using premium gasoline",
+   "worn shocks or struts, or an out-of-balance wheel",
+   "a thermostat that opens too early"
+  ],
+  "ct": [
+   "ขับรถช้าเกินไป",
+   "ใช้น้ำมันเบนซินเกรดพรีเมียม",
+   "โช้คอัพหรือสตรัทเสื่อม หรือล้อไม่สมดุล",
+   "วาล์วน้ำเปิดเร็วเกินไป"
+  ],
+  "a": 2,
+  "e": "เมื่อโช้คอัพเสื่อมหรือล้อไม่ได้ถ่วง ล้อจะเต้นกระดอนกับพื้นถนน ยางจึงสึกเป็นหลุมเป็นช่วง ๆ ต่างจากปัญหาลมยางที่สึกสม่ำเสมอรอบเส้น (กลางหรือขอบ)"
+ },
+ {
+  "id": "w-ai2-049",
+  "cat": "AI",
+  "q": "Positive caster is built into a car's front suspension mainly to",
+  "qt": "มุมแคสเตอร์บวก (positive caster) ถูกออกแบบไว้ในช่วงล่างหน้าเพื่ออะไรเป็นหลัก",
+  "c": [
+   "make the tires wear evenly across the tread",
+   "help the steering wheel return to center and keep the car tracking straight",
+   "raise the front of the car",
+   "shorten braking distance"
+  ],
+  "ct": [
+   "ทำให้ยางสึกสม่ำเสมอทั่วหน้ายาง",
+   "ช่วยให้พวงมาลัยคืนกลับตรงกลางและรถวิ่งตรงนิ่ง",
+   "ยกด้านหน้าของรถให้สูงขึ้น",
+   "ลดระยะเบรก"
+  ],
+  "a": 1,
+  "e": "แคสเตอร์บวกทำให้ล้อ \"ตาม\" แกนเลี้ยวเหมือนล้อรถเข็น พวงมาลัยจึงคืนตัวเองหลังเลี้ยวและรถวิ่งทางตรงนิ่ง แคสเตอร์ไม่ใช่มุมที่ทำให้ยางสึก มุมที่กินยางคือโทและแคมเบอร์"
+ },
+ {
+  "id": "w-ai2-050",
+  "cat": "AI",
+  "q": "A tire sidewall reads P205/60R16. What does the number 205 represent?",
+  "qt": "แก้มยางเขียนว่า P205/60R16 ตัวเลข 205 หมายถึงอะไร",
+  "c": [
+   "The maximum load in kilograms",
+   "The rim diameter in millimeters",
+   "The maximum speed in kilometers per hour",
+   "The tire's width in millimeters"
+  ],
+  "ct": [
+   "น้ำหนักบรรทุกสูงสุดเป็นกิโลกรัม",
+   "เส้นผ่านศูนย์กลางกระทะล้อเป็นมิลลิเมตร",
+   "ความเร็วสูงสุดเป็นกิโลเมตรต่อชั่วโมง",
+   "ความกว้างของยางเป็นมิลลิเมตร"
+  ],
+  "a": 3,
+  "e": "ตัวเลขชุดแรกคือความกว้างหน้ายาง (section width) หน่วยมิลลิเมตร ในที่นี้คือ 205 มม. ส่วนเส้นผ่านศูนย์กลางกระทะล้อคือตัวเลขสุดท้าย (16) และมีหน่วยเป็นนิ้ว ไม่ใช่มิลลิเมตร"
+ },
+ {
+  "id": "w-ai2-051",
+  "cat": "AI",
+  "q": "On a tire marked P225/55R17, the number 55 means that the",
+  "qt": "บนยางที่ระบุ P225/55R17 ตัวเลข 55 หมายความว่าอย่างไร",
+  "c": [
+   "sidewall height is 55 percent of the tire's width",
+   "tire should be inflated to 55 psi",
+   "tire is rated for 55 miles per hour",
+   "tread is 55 millimeters deep"
+  ],
+  "ct": [
+   "ความสูงแก้มยางเท่ากับ 55 เปอร์เซ็นต์ของความกว้างยาง",
+   "ควรเติมลมยาง 55 psi",
+   "ยางรับความเร็วได้ 55 ไมล์ต่อชั่วโมง",
+   "ดอกยางลึก 55 มิลลิเมตร"
+  ],
+  "a": 0,
+  "e": "ตัวเลขหลังเครื่องหมายทับคืออัตราส่วนความสูงแก้มยาง (aspect ratio) คิดเป็นเปอร์เซ็นต์ของความกว้าง เลขยิ่งน้อยแก้มยางยิ่งเตี้ย ไม่เกี่ยวกับแรงดันลมซึ่งดูได้จากป้ายที่ตัวรถ"
+ },
+ {
+  "id": "w-ai2-052",
+  "cat": "AI",
+  "q": "In the tire size P195/65R15, the letter R and the number 15 indicate",
+  "qt": "ในขนาดยาง P195/65R15 ตัวอักษร R และตัวเลข 15 บอกอะไร",
+  "c": [
+   "rear-axle use only and a 15-ply sidewall",
+   "a retreaded tire with a 15,000-mile warranty",
+   "radial construction and a 15-inch rim diameter",
+   "rain-rated tread and 15 mm of tread depth"
+  ],
+  "ct": [
+   "ใช้เฉพาะเพลาหลังและแก้มยาง 15 ชั้น",
+   "ยางหล่อดอกที่รับประกัน 15,000 ไมล์",
+   "โครงสร้างแบบเรเดียล และกระทะล้อเส้นผ่านศูนย์กลาง 15 นิ้ว",
+   "ดอกยางสำหรับฝนและความลึกดอก 15 มม."
+  ],
+  "a": 2,
+  "e": "R = Radial (โครงสร้างผ้าใบแบบเรเดียล) และตัวเลขสุดท้ายคือขนาดกระทะล้อเป็นนิ้ว ส่วน P ข้างหน้าหมายถึง Passenger คือยางรถยนต์นั่ง สรุปลำดับ: กว้าง(มม.)/ซีรีส์(%) R ขอบ(นิ้ว)"
+ },
+ {
+  "id": "w-ai2-053",
+  "cat": "AI",
+  "q": "Where should a driver look to find the tire inflation pressure recommended for the vehicle?",
+  "qt": "คนขับควรดูค่าแรงดันลมยางที่แนะนำสำหรับรถคันนั้นได้จากที่ใด",
+  "c": [
+   "The number molded on the tire sidewall labeled maximum pressure",
+   "The placard on the driver's door jamb or the owner's manual",
+   "The stamp on the wheel rim",
+   "The cap of the brake fluid reservoir"
+  ],
+  "ct": [
+   "ตัวเลขแรงดันสูงสุด (maximum pressure) ที่หล่อไว้บนแก้มยาง",
+   "ป้ายที่เสาประตูฝั่งคนขับหรือคู่มือรถ",
+   "ตัวเลขที่ปั๊มไว้บนกระทะล้อ",
+   "ฝากระปุกน้ำมันเบรก"
+  ],
+  "a": 1,
+  "e": "ค่าที่ผู้ผลิตรถแนะนำอยู่บนป้ายที่เสาประตูคนขับและในคู่มือ ส่วนตัวเลขบนแก้มยางเป็นแรงดันสูงสุดที่ยางรับได้ ไม่ใช่ค่าที่ควรเติมใช้งานจริง ข้อนี้เป็นตัวหลอกยอดนิยม"
+ },
+ {
+  "id": "w-ai2-054",
+  "cat": "AI",
+  "q": "A tire is generally considered worn out and due for replacement when its tread depth reaches",
+  "qt": "โดยทั่วไปถือว่ายางหมดสภาพและต้องเปลี่ยนเมื่อความลึกดอกยางเหลือเท่าใด",
+  "c": [
+   "10/32 inch",
+   "8/32 inch",
+   "6/32 inch",
+   "2/32 inch"
+  ],
+  "ct": [
+   "10/32 นิ้ว",
+   "8/32 นิ้ว",
+   "6/32 นิ้ว",
+   "2/32 นิ้ว"
+  ],
+  "a": 3,
+  "e": "เกณฑ์มาตรฐานในสหรัฐฯ คือ 2/32 นิ้ว (ประมาณ 1.6 มม.) ซึ่งเป็นระดับเดียวกับสะพานยาง (tread wear bar) ที่โผล่เสมอดอกยาง ส่วน 10/32 นิ้วคือความลึกโดยประมาณของยางใหม่"
+ },
+ {
+  "id": "w-ai2-055",
+  "cat": "AI",
+  "q": "When a shop balances a wheel-and-tire assembly, the technician corrects the imbalance by",
+  "qt": "เมื่อร้านถ่วงล้อ (wheel balancing) ช่างแก้ความไม่สมดุลของล้อและยางด้วยวิธีใด",
+  "c": [
+   "attaching small weights to the rim",
+   "adjusting the tie rod length",
+   "adding air to the lighter side",
+   "loosening the lug nuts slightly"
+  ],
+  "ct": [
+   "ติดตุ้มน้ำหนักเล็ก ๆ ที่ขอบกระทะล้อ",
+   "ปรับความยาวคันชัก",
+   "เติมลมเพิ่มด้านที่เบากว่า",
+   "คลายน็อตล้อเล็กน้อย"
+  ],
+  "a": 0,
+  "e": "เครื่องถ่วงล้อจะหมุนล้อเพื่อหาจุดที่หนักเกิน แล้วช่างติดตุ้มตะกั่วหรือเหล็กด้านตรงข้ามให้สมดุล ส่วนการปรับคันชักเป็นการตั้งมุมโท ซึ่งเป็นงานตั้งศูนย์ล้อ คนละอย่างกับถ่วงล้อ"
+ },
+ {
+  "id": "w-ai2-056",
+  "cat": "AI",
+  "q": "What is the correct way to do the final tightening of a wheel's lug nuts?",
+  "qt": "วิธีที่ถูกต้องในการขันน็อตล้อ (lug nut) ขั้นสุดท้ายคือข้อใด",
+  "c": [
+   "Tighten them in a circle, one after the next, as hard as possible",
+   "Tighten only the top two nuts fully and leave the rest snug",
+   "Tighten them in a crisscross (star) pattern to the specified torque",
+   "Tighten them while the wheel is spinning freely in the air"
+  ],
+  "ct": [
+   "ขันเรียงเป็นวงกลมทีละตัวให้แน่นที่สุดเท่าที่ทำได้",
+   "ขันแน่นเฉพาะสองตัวบน ที่เหลือขันพอตึง",
+   "ขันสลับแบบทแยงเป็นรูปดาวให้ได้ค่าแรงบิดที่กำหนด",
+   "ขันขณะที่ล้อลอยหมุนฟรีอยู่ในอากาศ"
+  ],
+  "a": 2,
+  "e": "การขันทแยงแบบรูปดาวทำให้ล้อแนบดุมล้อเสมอกันทุกด้าน และต้องใช้ประแจวัดแรงบิดขันตามค่าที่กำหนด การขันเรียงเป็นวงหรือขันแน่นเกินอาจทำให้จานเบรกคดหรือสตัดล้อยืด"
+ },
+ {
+  "id": "w-ai2-057",
+  "cat": "AI",
+  "q": "A standard 12-volt lead-acid car battery is made up of",
+  "qt": "แบตเตอรี่รถยนต์ตะกั่ว–กรดขนาด 12 โวลต์มาตรฐานประกอบด้วยอะไร",
+  "c": [
+   "twelve cells of about 1 volt each",
+   "six cells of about 2.1 volts each",
+   "three cells of about 4 volts each",
+   "one cell of 12 volts"
+  ],
+  "ct": [
+   "สิบสองเซลล์ เซลล์ละประมาณ 1 โวลต์",
+   "หกเซลล์ เซลล์ละประมาณ 2.1 โวลต์",
+   "สามเซลล์ เซลล์ละประมาณ 4 โวลต์",
+   "หนึ่งเซลล์ขนาด 12 โวลต์"
+  ],
+  "a": 1,
+  "e": "เซลล์ตะกั่ว–กรดแต่ละเซลล์ให้ประมาณ 2.1 โวลต์ ต่ออนุกรมกัน 6 เซลล์ได้ราว 12.6 โวลต์เมื่อชาร์จเต็ม ดังนั้นแบตเตอรี่ที่วัดได้ 12.0 โวลต์จริง ๆ แล้วไฟเหลือไม่มาก"
+ },
+ {
+  "id": "w-ai2-058",
+  "cat": "AI",
+  "q": "A car has been raised with a hydraulic floor jack so that a mechanic can work underneath it. Before getting under the car, the mechanic should",
+  "qt": "ยกรถขึ้นด้วยแม่แรงตะเข้ไฮดรอลิก (floor jack) เพื่อให้ช่างเข้าไปทำงานใต้ท้องรถ ก่อนมุดเข้าไปใต้รถ ช่างควรทำอย่างไร",
+  "c": [
+   "pump the jack a few extra strokes",
+   "support the car on jack stands",
+   "leave the engine running",
+   "open the jack's release valve slightly"
+  ],
+  "ct": [
+   "โยกแม่แรงเพิ่มอีกสองสามครั้ง",
+   "รองรถด้วยขาตั้งรองรถ (jack stands)",
+   "ติดเครื่องยนต์ทิ้งไว้",
+   "คลายวาล์วปล่อยของแม่แรงเล็กน้อย"
+  ],
+  "a": 1,
+  "e": "แม่แรงมีไว้ \"ยก\" เท่านั้น ไม่ได้ออกแบบมาให้ค้ำรถเป็นเวลานาน ซีลไฮดรอลิกอาจรั่วแล้วรถทรุดลงมาได้ จึงต้องรองด้วยขาตั้ง (jack stands) ทุกครั้งก่อนเข้าไปใต้รถ จำ: jack ยก, jack stand ค้ำ"
+ },
+ {
+  "id": "w-ai2-059",
+  "cat": "AI",
+  "q": "A battery hydrometer checks a cell's state of charge by measuring the electrolyte's",
+  "qt": "ไฮโดรมิเตอร์ (hydrometer) วัดระดับประจุของเซลล์แบตเตอรี่โดยวัดค่าใดของน้ำกรด",
+  "c": [
+   "specific gravity",
+   "temperature",
+   "color",
+   "volume"
+  ],
+  "ct": [
+   "ความถ่วงจำเพาะ (specific gravity)",
+   "อุณหภูมิ",
+   "สี",
+   "ปริมาตร"
+  ],
+  "a": 0,
+  "e": "เมื่อแบตเตอรี่ไฟเต็ม น้ำกรดจะเข้มข้นและหนาแน่น ค่าความถ่วงจำเพาะประมาณ 1.265 เมื่อไฟหมดกรดจะกลายเป็นน้ำมากขึ้น ค่าจึงลดลงใกล้ 1.100 ลูกลอยของไฮโดรมิเตอร์จึงบอกระดับไฟได้"
+ },
+ {
+  "id": "w-ai2-060",
+  "cat": "AI",
+  "q": "When jump-starting a car, where should the last jumper cable clamp be connected, and why?",
+  "qt": "เมื่อพ่วงแบตเตอรี่ (jump-start) ควรหนีบสายพ่วงตัวสุดท้ายที่ใด และเพราะเหตุใด",
+  "c": [
+   "To the dead battery's positive post, because it carries the most current",
+   "To the good battery's positive post, to protect its alternator",
+   "To bare metal on the disabled car's engine or frame, to keep sparks away from battery gas",
+   "To the disabled car's fuel line, to ground the fuel system"
+  ],
+  "ct": [
+   "ที่ขั้วบวกของแบตเตอรี่ที่หมด เพราะรับกระแสมากที่สุด",
+   "ที่ขั้วบวกของแบตเตอรี่ลูกดี เพื่อป้องกันไดชาร์จ",
+   "ที่โลหะเปลือยบนเครื่องยนต์หรือโครงรถของคันที่แบตหมด เพื่อให้ประกายไฟอยู่ห่างจากแก๊สของแบตเตอรี่",
+   "ที่ท่อน้ำมันเชื้อเพลิงของคันที่แบตหมด เพื่อลงกราวด์ระบบเชื้อเพลิง"
+  ],
+  "a": 2,
+  "e": "ลำดับ: บวกแบตหมด → บวกแบตดี → ลบแบตดี → สุดท้ายสายลบหนีบที่โลหะตัวรถ/เครื่องยนต์ของคันที่แบตหมด เพราะจุดสุดท้ายมักเกิดประกายไฟ และแบตเตอรี่ปล่อยแก๊สไฮโดรเจนที่ระเบิดได้ จึงต้องให้ห่างจากแบตเตอรี่"
+ }
+]

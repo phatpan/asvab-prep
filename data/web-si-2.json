@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "w-si2-001",
+  "cat": "SI",
+  "q": "About how long is a 10d (ten-penny) common nail?",
+  "qt": "ตะปูทั่วไป (common nail) ขนาด 10d (ten-penny) ยาวประมาณเท่าไร",
+  "c": [
+   "1 inch",
+   "2 inches",
+   "3 inches",
+   "4 inches"
+  ],
+  "ct": [
+   "1 นิ้ว",
+   "2 นิ้ว",
+   "3 นิ้ว",
+   "4 นิ้ว"
+  ],
+  "a": 2,
+  "e": "ระบบ penny (d): 2d ยาว 1 นิ้ว แล้วเพิ่มทีละ 1/4 นิ้วต่อ 1d จนถึง 10d ดังนั้น 10d = 1 + (8 × 1/4) = 3 นิ้ว ส่วน 4 นิ้วคือขนาด 20d ท่องง่าย ๆ: 2d=1 นิ้ว, 6d=2 นิ้ว, 10d=3 นิ้ว"
+ },
+ {
+  "id": "w-si2-002",
+  "cat": "SI",
+  "q": "Wooden forms for a concrete footing will be torn down in a few days. Which nail is made so that it can be pulled out easily later?",
+  "qt": "ไม้แบบ (forms) สำหรับเทฐานรากคอนกรีตจะถูกรื้อออกในอีกไม่กี่วัน ตะปูชนิดใดออกแบบมาให้ถอนออกได้ง่ายภายหลัง",
+  "c": [
+   "Duplex (double-headed) nail",
+   "Finishing nail",
+   "Ring-shank nail",
+   "Masonry nail"
+  ],
+  "ct": [
+   "ตะปูสองหัว (duplex / double-headed nail)",
+   "ตะปูเก็บงานหัวเล็ก (finishing nail)",
+   "ตะปูก้านเป็นวงแหวน (ring-shank nail)",
+   "ตะปูตอกคอนกรีต (masonry nail)"
+  ],
+  "a": 0,
+  "e": "ตะปูสองหัว (duplex nail) ตอกจมถึงหัวล่าง ส่วนหัวบนโผล่ไว้ให้ค้อนงัดออกได้ง่าย จึงใช้กับงานชั่วคราว เช่น ไม้แบบและนั่งร้าน ส่วน ring-shank nail ตรงข้ามกันเลย เพราะออกแบบให้ถอนยาก"
+ },
+ {
+  "id": "w-si2-003",
+  "cat": "SI",
+  "q": "A carpenter fastens the bottom of a wall stud to the floor plate by driving nails at a slant through the side of the stud into the plate. This technique is called",
+  "qt": "ช่างไม้ยึดโคนเสาโครงผนัง (stud) เข้ากับไม้พื้นล่าง (plate) โดยตอกตะปูเฉียงทะลุด้านข้างของเสาลงไปในไม้พื้น เทคนิคนี้เรียกว่าอะไร",
+  "c": [
+   "clinching",
+   "countersinking",
+   "face nailing",
+   "toenailing"
+  ],
+  "ct": [
+   "การตอกพับปลายตะปู (clinching)",
+   "การคว้านปากรูให้หัวสกรูจม (countersinking)",
+   "การตอกตั้งฉากผ่านหน้าไม้ (face nailing)",
+   "การตอกตะปูเฉียง (toenailing)"
+  ],
+  "a": 3,
+  "e": "toenailing คือการตอกตะปูทำมุมเฉียงผ่านด้านข้างของไม้ชิ้นหนึ่งเข้าไปในอีกชิ้น ใช้เมื่อไม่สามารถตอกตรงผ่านปลายไม้ได้ ส่วน face nailing คือตอกตั้งฉากกับหน้าไม้ ไม่ใช่ตอกเฉียง"
+ },
+ {
+  "id": "w-si2-004",
+  "cat": "SI",
+  "q": "A nail driven through two thin boards sticks out the back, and its point is hammered over flat against the wood. This is called clinching, and it is done to",
+  "qt": "ตะปูที่ตอกทะลุไม้บางสองแผ่นจนปลายโผล่ด้านหลัง แล้วถูกตีพับปลายให้แนบกับเนื้อไม้ เรียกว่า clinching ทำเพื่ออะไร",
+  "c": [
+   "hide the head of the nail",
+   "lock the nail so the boards cannot pull apart",
+   "keep the wood from splitting",
+   "make the nail easier to remove later"
+  ],
+  "ct": [
+   "ซ่อนหัวตะปู",
+   "ล็อกตะปูไม่ให้ไม้สองแผ่นหลุดแยกจากกัน",
+   "ป้องกันไม้แตก",
+   "ทำให้ถอนตะปูได้ง่ายขึ้นภายหลัง"
+  ],
+  "a": 1,
+  "e": "การพับปลายตะปู (clinching) ทำให้ตะปูเกี่ยวเนื้อไม้เหมือนตะขอ ถอนไม่ออกง่าย ๆ จึงยึดแน่นขึ้นมาก ไม่ได้ช่วยให้ถอนง่าย กลับทำให้ถอนยากขึ้น"
+ },
+ {
+  "id": "w-si2-005",
+  "cat": "SI",
+  "q": "Compared with a common nail of the same penny size, a box nail has",
+  "qt": "เมื่อเทียบกับตะปูทั่วไป (common nail) ขนาด penny เท่ากัน ตะปูบ็อกซ์ (box nail) มีลักษณะอย่างไร",
+  "c": [
+   "a much larger head for holding roofing",
+   "a thinner shank, so it is less likely to split the wood",
+   "two heads, one above the other",
+   "a hardened shank for driving into concrete"
+  ],
+  "ct": [
+   "หัวใหญ่กว่ามากสำหรับยึดวัสดุมุงหลังคา",
+   "ก้านเล็กกว่า จึงทำให้ไม้แตกน้อยกว่า",
+   "มีสองหัวซ้อนกัน",
+   "ก้านชุบแข็งสำหรับตอกคอนกรีต"
+  ],
+  "a": 1,
+  "e": "box nail ยาวเท่า common nail แต่ก้านผอมกว่า เหมาะกับไม้บางหรือตอกใกล้ขอบไม้เพราะไม้แตกน้อยกว่า (แต่แรงยึดก็น้อยกว่า) ส่วนตะปูสองหัวคือ duplex nail และก้านชุบแข็งคือ masonry nail"
+ },
+ {
+  "id": "w-si2-006",
+  "cat": "SI",
+  "q": "Some flooring nails have a series of rings around the shank. What is the main purpose of the rings?",
+  "qt": "ตะปูตอกพื้นบางชนิดมีวงแหวนเป็นปล้อง ๆ รอบก้าน (ring-shank nail) วงแหวนเหล่านี้มีไว้เพื่ออะไรเป็นหลัก",
+  "c": [
+   "To make the nail easier to drive",
+   "To allow the nail to be reused many times",
+   "To keep the nail from rusting",
+   "To grip the wood fibers so the nail resists pulling out"
+  ],
+  "ct": [
+   "ทำให้ตอกง่ายขึ้น",
+   "ทำให้นำตะปูกลับมาใช้ซ้ำได้หลายครั้ง",
+   "ป้องกันตะปูเป็นสนิม",
+   "เกาะเส้นใยไม้ ทำให้ตะปูถอนออกยาก"
+  ],
+  "a": 3,
+  "e": "วงแหวนบนก้าน ring-shank nail จะล็อกกับเส้นใยไม้ เพิ่มแรงต้านการถอน จึงใช้กับพื้นไม้และแผ่นรองพื้นที่ไม่ต้องการให้ตะปูคลายตัว ส่วนการกันสนิมมาจากการชุบสังกะสี (galvanizing) ไม่ใช่วงแหวน"
+ },
+ {
+  "id": "w-si2-007",
+  "cat": "SI",
+  "q": "Before driving a wood screw near the end of a hardwood board, a small hole is drilled first. What is the main reason for this pilot hole?",
+  "qt": "ก่อนขันสกรูไม้ (wood screw) ใกล้ปลายแผ่นไม้เนื้อแข็ง ช่างจะเจาะรูเล็ก ๆ นำไว้ก่อน เหตุผลหลักของรูนำ (pilot hole) คืออะไร",
+  "c": [
+   "To keep the wood from splitting and make the screw easier to drive",
+   "To give glue a place to collect",
+   "To let the screw slide freely so its threads do not touch the wood",
+   "To allow the board to be moved after it is fastened"
+  ],
+  "ct": [
+   "ป้องกันไม้แตกและทำให้ขันสกรูง่ายขึ้น",
+   "เป็นที่ให้กาวไหลมารวมกัน",
+   "ให้สกรูเลื่อนผ่านได้อิสระโดยเกลียวไม่สัมผัสเนื้อไม้",
+   "ให้เลื่อนแผ่นไม้ได้หลังยึดแล้ว"
+  ],
+  "a": 0,
+  "e": "รูนำ (pilot hole) เล็กกว่าแกนสกรูเล็กน้อย ช่วยลดแรงเบ่งในเนื้อไม้จึงไม่แตก และขันได้เบาแรง หากรูใหญ่จนเกลียวไม่กินเนื้อไม้ สกรูจะไม่ยึดเลย ตัวเลือกนั้นจึงผิด"
+ },
+ {
+  "id": "w-si2-008",
+  "cat": "SI",
+  "q": "A screw whose head has a square-shaped recess is driven with which type of screwdriver tip?",
+  "qt": "สกรูที่หัวมีร่องเป็นรูสี่เหลี่ยมจัตุรัส ต้องใช้ปลายไขควงแบบใด",
+  "c": [
+   "Phillips",
+   "Torx",
+   "Robertson",
+   "Slotted"
+  ],
+  "ct": [
+   "ปากแฉก (Phillips)",
+   "หัวดาวหกแฉก (Torx)",
+   "หัวสี่เหลี่ยม (Robertson)",
+   "ปากแบน (slotted)"
+  ],
+  "a": 2,
+  "e": "Robertson คือหัวร่องสี่เหลี่ยมจัตุรัส (square drive) จับปลายไขควงแน่นและไม่ค่อยรูด ส่วน Phillips เป็นรูปกากบาท และ Torx เป็นดาวหกแฉก จำว่า Robertson = square"
+ },
+ {
+  "id": "w-si2-009",
+  "cat": "SI",
+  "q": "A heavy wooden beam must be fastened to wall studs with a large fastener that has coarse wood-screw threads, a pointed tip, and a hexagonal head turned with a wrench. This fastener is a",
+  "qt": "ต้องยึดคานไม้หนักเข้ากับเสาโครงผนังด้วยตัวยึดขนาดใหญ่ที่มีเกลียวหยาบแบบสกรูไม้ ปลายแหลม และหัวหกเหลี่ยมที่ขันด้วยประแจ ตัวยึดนี้คืออะไร",
+  "c": [
+   "carriage bolt",
+   "lag screw (lag bolt)",
+   "machine screw",
+   "sheet-metal screw"
+  ],
+  "ct": [
+   "สลักเกลียวหัวกลมคอเหลี่ยม (carriage bolt)",
+   "สกรูหัวเหลี่ยมเกลียวปล่อย (lag screw / lag bolt)",
+   "สกรูเกลียวมิล (machine screw)",
+   "สกรูยึดแผ่นโลหะ (sheet-metal screw)"
+  ],
+  "a": 1,
+  "e": "lag screw (เรียก lag bolt ก็ได้) คือสกรูไม้ขนาดใหญ่หัวหกเหลี่ยมหรือสี่เหลี่ยม ขันด้วยประแจ ไม่ต้องใช้น็อต ส่วน carriage bolt มีปลายตัดเรียบและต้องใช้น็อตขันด้านหลัง"
+ },
+ {
+  "id": "w-si2-010",
+  "cat": "SI",
+  "q": "The head of a drywall screw is bugle-shaped (curving smoothly into the shank) so that it",
+  "qt": "หัวของสกรูยิปซัม (drywall screw) เป็นทรงปากแตร (bugle head) โค้งลงสู่ก้านอย่างเรียบ เพื่ออะไร",
+  "c": [
+   "can be turned with an open-end wrench",
+   "cannot be removed once installed",
+   "can cut threads in thick steel plate",
+   "sinks just below the paper surface without tearing it"
+  ],
+  "ct": [
+   "ให้ขันด้วยประแจปากตายได้",
+   "ให้ถอดออกไม่ได้เมื่อติดตั้งแล้ว",
+   "ให้ตัดเกลียวในแผ่นเหล็กหนาได้",
+   "ให้หัวจมต่ำกว่าผิวกระดาษเล็กน้อยโดยไม่ฉีกกระดาษ"
+  ],
+  "a": 3,
+  "e": "หัวทรง bugle จะกดผิวกระดาษของแผ่นยิปซัมให้บุ๋มลงเล็กน้อยโดยไม่ฉีกขาด จึงโป๊วปิดทับได้เรียบ สกรูยิปซัมขันด้วยไขควง Phillips ไม่ใช่ประแจ"
+ },
+ {
+  "id": "w-si2-011",
+  "cat": "SI",
+  "q": "A pulley is locked onto a motor shaft by a small headless screw that threads through the pulley hub and presses against the shaft. This fastener is a",
+  "qt": "มู่เล่ (pulley) ถูกล็อกกับเพลามอเตอร์ด้วยสกรูตัวเล็กไม่มีหัว ซึ่งขันผ่านดุมมู่เล่ไปกดกับเพลา ตัวยึดนี้คืออะไร",
+  "c": [
+   "set screw",
+   "lag screw",
+   "wood screw",
+   "drywall screw"
+  ],
+  "ct": [
+   "สกรูตัวหนอน (set screw)",
+   "สกรูหัวเหลี่ยมเกลียวปล่อย (lag screw)",
+   "สกรูไม้ (wood screw)",
+   "สกรูยิปซัม (drywall screw)"
+  ],
+  "a": 0,
+  "e": "set screw (สกรูตัวหนอน) มักไม่มีหัว ใช้ปลายกดชิ้นส่วนหนึ่งให้อยู่กับที่บนอีกชิ้นหนึ่ง เช่น มู่เล่หรือเฟืองบนเพลา ส่วน lag screw และ wood screw ใช้ยึดไม้ ไม่ใช่ล็อกชิ้นส่วนบนเพลา"
+ },
+ {
+  "id": "w-si2-012",
+  "cat": "SI",
+  "q": "A carriage bolt has a square shoulder directly under its smooth, rounded head. What is the purpose of the square shoulder?",
+  "qt": "สลักเกลียวหัวกลมคอเหลี่ยม (carriage bolt) มีบ่าสี่เหลี่ยมอยู่ใต้หัวมนเรียบ บ่าสี่เหลี่ยมนี้มีไว้เพื่ออะไร",
+  "c": [
+   "To give a wrench a place to grip the head",
+   "To let the bolt be driven with a screwdriver",
+   "To bite into the wood and keep the bolt from turning while the nut is tightened",
+   "To cut threads in the wood as the bolt is driven"
+  ],
+  "ct": [
+   "ให้ประแจมีที่จับหัว",
+   "ให้ขันด้วยไขควงได้",
+   "ให้จิกเข้าเนื้อไม้ กันสลักเกลียวหมุนตามขณะขันน็อต",
+   "ให้ตัดเกลียวในเนื้อไม้ขณะตอกเข้าไป"
+  ],
+  "a": 2,
+  "e": "หัว carriage bolt เรียบมนไม่มีร่องและไม่มีเหลี่ยมให้จับ บ่าสี่เหลี่ยมใต้หัวจึงฝังเข้าเนื้อไม้เพื่อกันหมุนตอนขันน็อตอีกด้าน ประแจจับที่น็อต ไม่ได้จับที่หัว"
+ },
+ {
+  "id": "w-si2-013",
+  "cat": "SI",
+  "q": "Which fastener has a closed loop in place of a head, so that a rope, hook, or cable can be attached to it?",
+  "qt": "ตัวยึดชนิดใดมีห่วงปิดแทนหัว เพื่อให้คล้องเชือก ตะขอ หรือสลิงได้",
+  "c": [
+   "Carriage bolt",
+   "Eye bolt",
+   "Lag bolt",
+   "Stud"
+  ],
+  "ct": [
+   "สลักเกลียวหัวกลมคอเหลี่ยม (carriage bolt)",
+   "สลักเกลียวหัวห่วง (eye bolt)",
+   "สกรูหัวเหลี่ยมเกลียวปล่อย (lag bolt)",
+   "สตัด เกลียวสองปลายไม่มีหัว (stud)"
+  ],
+  "a": 1,
+  "e": "eye bolt มีหัวเป็นห่วง (eye = ตา/ห่วง) ใช้เป็นจุดคล้องเชือกหรือสลิง ส่วน stud เป็นแท่งเกลียวสองปลายไม่มีหัวและไม่มีห่วง"
+ },
+ {
+  "id": "w-si2-014",
+  "cat": "SI",
+  "q": "A heavy mirror must be hung on a hollow drywall wall where there is no stud. Which fastener has spring-loaded wings that open behind the wall panel?",
+  "qt": "ต้องแขวนกระจกหนักบนผนังยิปซัมกลวงตรงจุดที่ไม่มีโครงคร่าว ตัวยึดชนิดใดมีปีกสปริงที่กางออกด้านหลังแผ่นผนัง",
+  "c": [
+   "Lag screw",
+   "Common nail",
+   "Carriage bolt",
+   "Toggle bolt"
+  ],
+  "ct": [
+   "สกรูหัวเหลี่ยมเกลียวปล่อย (lag screw)",
+   "ตะปูทั่วไป (common nail)",
+   "สลักเกลียวหัวกลมคอเหลี่ยม (carriage bolt)",
+   "พุกผีเสื้อ (toggle bolt)"
+  ],
+  "a": 3,
+  "e": "toggle bolt (พุกผีเสื้อ) มีปีกสปริงที่พับสอดผ่านรูแล้วกางออกด้านหลังผนังกลวง กระจายแรงบนพื้นที่กว้าง ส่วน lag screw ต้องขันเข้าเนื้อไม้ตัน ถ้าขันในยิปซัมกลวงจะหลุด"
+ },
+ {
+  "id": "w-si2-015",
+  "cat": "SI",
+  "q": "To fasten a bracket to a solid concrete wall with a screw, a hole is drilled and a plastic or lead sleeve (anchor) is inserted first. The anchor holds because it",
+  "qt": "การยึดฉากรับเข้ากับผนังคอนกรีตตันด้วยสกรู ต้องเจาะรูแล้วใส่ปลอกพลาสติกหรือตะกั่ว (anchor / พุก) ก่อน พุกยึดอยู่ได้เพราะอะไร",
+  "c": [
+   "expands and grips the sides of the hole as the screw is driven in",
+   "melts from the heat of the screw",
+   "dissolves the concrete around it",
+   "cuts new threads on the screw"
+  ],
+  "ct": [
+   "ขยายตัวเบ่งอัดกับผนังรูเมื่อขันสกรูเข้าไป",
+   "หลอมละลายจากความร้อนของสกรู",
+   "ละลายคอนกรีตรอบ ๆ",
+   "ตัดเกลียวใหม่บนตัวสกรู"
+  ],
+  "a": 0,
+  "e": "พุก (expansion anchor) ทำงานด้วยการขยายตัว: เมื่อขันสกรู ปลอกจะเบ่งออกอัดแน่นกับผนังรูในคอนกรีตหรืออิฐ เกลียวสกรูกินเนื้อปลอก ไม่ใช่ปลอกตัดเกลียวสกรู"
+ },
+ {
+  "id": "w-si2-016",
+  "cat": "SI",
+  "q": "The radial lines stamped on the head of an inch-size (SAE) hex bolt indicate the bolt's",
+  "qt": "ขีดรัศมีที่ปั๊มไว้บนหัวสลักเกลียวหกเหลี่ยมระบบนิ้ว (SAE hex bolt) บอกอะไรเกี่ยวกับสลักเกลียว",
+  "c": [
+   "thread pitch",
+   "length in inches",
+   "strength grade",
+   "direction of its threads"
+  ],
+  "ct": [
+   "ระยะพิตช์ของเกลียว (thread pitch)",
+   "ความยาวเป็นนิ้ว",
+   "เกรดความแข็งแรง (strength grade)",
+   "ทิศทางของเกลียว"
+  ],
+  "a": 2,
+  "e": "จำนวนขีดบนหัวบอกเกรดความแข็งแรง: ไม่มีขีด = Grade 2, 3 ขีด = Grade 5, 6 ขีด = Grade 8 (นับขีดแล้วบวก 2) ยิ่งขีดมากยิ่งแข็งแรง ไม่เกี่ยวกับระยะเกลียว"
+ },
+ {
+  "id": "w-si2-017",
+  "cat": "SI",
+  "q": "What is the main purpose of placing a flat washer under a bolt head or nut?",
+  "qt": "จุดประสงค์หลักของการใส่แหวนรองแบน (flat washer) ใต้หัวสลักเกลียวหรือน็อตคืออะไร",
+  "c": [
+   "To lock the nut by spring tension",
+   "To spread the load over a larger area and protect the surface",
+   "To make the joint watertight",
+   "To make a short bolt reach farther"
+  ],
+  "ct": [
+   "ล็อกน็อตด้วยแรงสปริง",
+   "กระจายแรงกดไปบนพื้นที่กว้างขึ้นและป้องกันผิวชิ้นงาน",
+   "ทำให้รอยต่อกันน้ำ",
+   "ทำให้สลักเกลียวสั้นยื่นได้ไกลขึ้น"
+  ],
+  "a": 1,
+  "e": "flat washer กระจายแรงกดและกันหัวสลักเกลียวหรือน็อตจมกัดผิวชิ้นงาน ส่วนการล็อกด้วยแรงสปริงเป็นหน้าที่ของแหวนสปริง (split lock washer) ไม่ใช่แหวนแบน"
+ },
+ {
+  "id": "w-si2-018",
+  "cat": "SI",
+  "q": "A nut with a nylon ring built into its top (a nylon-insert lock nut) is the best choice where",
+  "qt": "น็อตที่มีวงแหวนไนลอนฝังอยู่ด้านบน (nylon-insert lock nut) เหมาะที่สุดกับงานแบบใด",
+  "c": [
+   "the nut must be tightened by hand without tools",
+   "the nut must be removed and thrown away daily",
+   "the parts are to be welded together afterward",
+   "vibration might cause an ordinary nut to work loose"
+  ],
+  "ct": [
+   "ต้องขันน็อตด้วยมือโดยไม่ใช้เครื่องมือ",
+   "ต้องถอดน็อตทิ้งทุกวัน",
+   "ชิ้นส่วนจะถูกเชื่อมติดกันภายหลัง",
+   "การสั่นสะเทือนอาจทำให้น็อตธรรมดาคลายตัว"
+  ],
+  "a": 3,
+  "e": "วงแหวนไนลอนจะบีบรัดเกลียวสลักเกลียว สร้างแรงเสียดทานกันคลายตัวจากการสั่นสะเทือน ส่วนน็อตที่ขันด้วยมือคือน็อตหางปลา (wing nut)"
+ },
+ {
+  "id": "w-si2-019",
+  "cat": "SI",
+  "q": "An acorn (cap) nut has a closed, dome-shaped top. Its purpose is to",
+  "qt": "น็อตหัวหมวก (acorn nut / cap nut) มีด้านบนปิดเป็นโดม มีไว้เพื่ออะไร",
+  "c": [
+   "cover the exposed end of the bolt for protection and a neat appearance",
+   "hold a cotter pin",
+   "be tightened quickly by hand",
+   "cut new threads on a damaged bolt"
+  ],
+  "ct": [
+   "ครอบปลายสลักเกลียวที่โผล่ออกมา เพื่อป้องกันและให้ดูเรียบร้อย",
+   "ใช้ร้อยปิ๊นล็อก (cotter pin)",
+   "ให้ขันด้วยมือได้เร็ว",
+   "ตัดเกลียวใหม่บนสลักเกลียวที่เสียหาย"
+  ],
+  "a": 0,
+  "e": "cap nut หรือ acorn nut ปิดปลายเกลียวไว้ กันเกี่ยวเสื้อผ้า กันบาด และดูสวย ส่วนน็อตที่ใช้กับ cotter pin คือ castle nut ซึ่งมีร่องบาก ไม่ใช่โดมปิด"
+ },
+ {
+  "id": "w-si2-020",
+  "cat": "SI",
+  "q": "Two pieces of sheet metal must be fastened permanently, but the worker can reach only one side of the joint. Which fastener should be used?",
+  "qt": "ต้องยึดแผ่นโลหะสองแผ่นเข้าด้วยกันอย่างถาวร แต่ช่างเข้าถึงรอยต่อได้เพียงด้านเดียว ควรใช้ตัวยึดชนิดใด",
+  "c": [
+   "Solid rivet",
+   "Cotter pin",
+   "Blind (pop) rivet",
+   "Machine bolt and nut"
+  ],
+  "ct": [
+   "หมุดย้ำตัน (solid rivet)",
+   "ปิ๊นล็อก (cotter pin)",
+   "รีเวทยิง (blind rivet / pop rivet)",
+   "สลักเกลียวกับน็อต (machine bolt and nut)"
+  ],
+  "a": 2,
+  "e": "pop rivet (blind rivet) ติดตั้งจากด้านเดียวได้ เพราะคีมยิงรีเวทดึงแกนกลางให้ปลายอีกด้านบานออกแล้วแกนขาด ส่วน solid rivet ต้องมีเหล็กรองรับด้านหลังจึงต้องเข้าถึงทั้งสองด้าน"
+ },
+ {
+  "id": "w-si2-021",
+  "cat": "SI",
+  "q": "A bolt is labeled 1/4-20. What does the number 20 mean?",
+  "qt": "สลักเกลียวตัวหนึ่งระบุขนาด 1/4-20 เลข 20 หมายถึงอะไร",
+  "c": [
+   "It is 20 millimeters long",
+   "It has 20 threads per inch",
+   "It is strength grade 20",
+   "It must be tightened to 20 foot-pounds"
+  ],
+  "ct": [
+   "ยาว 20 มิลลิเมตร",
+   "มีเกลียว 20 เกลียวต่อนิ้ว (threads per inch)",
+   "มีเกรดความแข็งแรง 20",
+   "ต้องขันด้วยแรงบิด 20 ฟุต-ปอนด์"
+  ],
+  "a": 1,
+  "e": "ระบบนิ้ว: ตัวเลขแรกคือเส้นผ่านศูนย์กลาง (1/4 นิ้ว) ตัวเลขหลังคือจำนวนเกลียวต่อนิ้ว (TPI) = 20 ส่วนระบบเมตริก เช่น M8 × 1.25 ตัวเลขหลังคือระยะพิตช์เป็นมิลลิเมตร อย่าสับสนกัน"
+ },
+ {
+  "id": "w-si2-022",
+  "cat": "SI",
+  "q": "A nut with left-hand threads is tightened by turning it",
+  "qt": "น็อตที่เป็นเกลียวซ้าย (left-hand thread) ต้องหมุนอย่างไรจึงจะขันแน่น",
+  "c": [
+   "clockwise",
+   "in either direction",
+   "clockwise, then back a quarter turn",
+   "counterclockwise"
+  ],
+  "ct": [
+   "ตามเข็มนาฬิกา",
+   "ทิศใดก็ได้",
+   "ตามเข็มนาฬิกา แล้วคลายกลับหนึ่งในสี่รอบ",
+   "ทวนเข็มนาฬิกา"
+  ],
+  "a": 3,
+  "e": "เกลียวปกติ (เกลียวขวา) ขันแน่นตามเข็มนาฬิกา (righty-tighty) เกลียวซ้ายกลับด้านกัน จึงขันแน่นทวนเข็มนาฬิกา ใช้ในจุดที่การหมุนของชิ้นส่วนอาจทำให้เกลียวปกติคลายเอง"
+ },
+ {
+  "id": "w-si2-023",
+  "cat": "SI",
+  "q": "Compared with a coarse-thread bolt of the same diameter, a fine-thread bolt has",
+  "qt": "เมื่อเทียบกับสลักเกลียวเกลียวหยาบ (coarse thread) ที่มีเส้นผ่านศูนย์กลางเท่ากัน สลักเกลียวเกลียวละเอียด (fine thread) มีลักษณะอย่างไร",
+  "c": [
+   "more threads per inch",
+   "fewer threads per inch",
+   "threads that tighten counterclockwise",
+   "a square shoulder under the head"
+  ],
+  "ct": [
+   "จำนวนเกลียวต่อนิ้วมากกว่า",
+   "จำนวนเกลียวต่อนิ้วน้อยกว่า",
+   "เกลียวที่ขันแน่นทวนเข็มนาฬิกา",
+   "บ่าสี่เหลี่ยมใต้หัว"
+  ],
+  "a": 0,
+  "e": "เกลียวละเอียด (fine) มีเกลียวถี่กว่า คือจำนวนเกลียวต่อนิ้วมากกว่า เช่น 1/4-28 เทียบกับเกลียวหยาบ 1/4-20 เกลียวหยาบ/ละเอียดไม่เกี่ยวกับทิศทางการหมุน"
+ },
+ {
+  "id": "w-si2-024",
+  "cat": "SI",
+  "q": "A nut is started crooked on a bolt and then forced with a wrench, so that its threads cut across the bolt's threads and ruin them. This damage is called",
+  "qt": "น็อตถูกสวมเอียงบนสลักเกลียวแล้วฝืนขันด้วยประแจ จนเกลียวของน็อตตัดขวางเกลียวของสลักเกลียวและเสียหาย ความเสียหายแบบนี้เรียกว่าอะไร",
+  "c": [
+   "countersinking",
+   "clinching",
+   "cross-threading",
+   "tempering"
+  ],
+  "ct": [
+   "การคว้านปากรู (countersinking)",
+   "การตอกพับปลายตะปู (clinching)",
+   "การปีนเกลียว (cross-threading)",
+   "การอบคืนตัว (tempering)"
+  ],
+  "a": 2,
+  "e": "cross-threading (ปีนเกลียว) เกิดเมื่อเกลียวตัวผู้กับตัวเมียไม่ตรงแนวกันแล้วฝืนขัน ป้องกันได้โดยเริ่มขันด้วยมือก่อนเสมอ ถ้าฝืดตั้งแต่รอบแรกให้ถอยออกแล้วเริ่มใหม่"
+ },
+ {
+  "id": "w-si2-025",
+  "cat": "SI",
+  "q": "Lumber is classified as hardwood or softwood according to",
+  "qt": "ไม้แปรรูปถูกจัดเป็นไม้เนื้อแข็ง (hardwood) หรือไม้เนื้ออ่อน (softwood) ตามเกณฑ์ใด",
+  "c": [
+   "how difficult the surface is to scratch",
+   "the kind of tree it comes from: broad-leaved or cone-bearing",
+   "the weight of the board",
+   "how long the board was dried"
+  ],
+  "ct": [
+   "ความยากในการขีดข่วนผิวไม้",
+   "ชนิดของต้นไม้ที่มา: ไม้ใบกว้างหรือไม้สน (มีลูกโคน)",
+   "น้ำหนักของแผ่นไม้",
+   "ระยะเวลาที่อบหรือผึ่งไม้"
+  ],
+  "a": 1,
+  "e": "hardwood มาจากไม้ใบกว้างผลัดใบ (เช่น oak, maple) ส่วน softwood มาจากไม้สนที่มีใบเข็มและลูกโคน (เช่น pine, fir) ไม่ได้วัดจากความแข็งจริง เช่น balsa เบาและนิ่มมากแต่จัดเป็น hardwood"
+ },
+ {
+  "id": "w-si2-026",
+  "cat": "SI",
+  "q": "A board sold as a 2 × 4 has been dried and planed smooth. What are its actual dimensions?",
+  "qt": "ไม้ที่ขายในชื่อขนาด 2 × 4 ผ่านการอบแห้งและไสเรียบแล้ว ขนาดจริง (actual size) ของมันคือเท่าไร",
+  "c": [
+   "2 inches × 4 inches",
+   "1 3/4 inches × 3 3/4 inches",
+   "1 inch × 3 inches",
+   "1 1/2 inches × 3 1/2 inches"
+  ],
+  "ct": [
+   "2 นิ้ว × 4 นิ้ว",
+   "1 3/4 นิ้ว × 3 3/4 นิ้ว",
+   "1 นิ้ว × 3 นิ้ว",
+   "1 1/2 นิ้ว × 3 1/2 นิ้ว"
+  ],
+  "a": 3,
+  "e": "2 × 4 เป็นขนาดระบุ (nominal size) ของไม้ก่อนอบและไส ขนาดจริง (actual size) คือ 1 1/2 × 3 1/2 นิ้ว จำง่าย ๆ ว่าไม้ระบุ 2 นิ้วขึ้นไปแต่ไม่เกิน 6 นิ้ว ให้ลบออกด้านละ 1/2 นิ้ว"
+ },
+ {
+  "id": "w-si2-027",
+  "cat": "SI",
+  "q": "A board foot is a volume of wood equal to a piece 1 inch thick, 12 inches wide, and 12 inches long. How many board feet are in a board with nominal dimensions 2 inches × 6 inches × 8 feet?",
+  "qt": "หนึ่งบอร์ดฟุต (board foot) คือปริมาตรไม้เท่ากับชิ้นที่หนา 1 นิ้ว กว้าง 12 นิ้ว ยาว 12 นิ้ว ไม้ขนาดระบุ 2 นิ้ว × 6 นิ้ว × 8 ฟุต มีกี่บอร์ดฟุต",
+  "c": [
+   "8",
+   "12",
+   "16",
+   "96"
+  ],
+  "ct": [
+   "8",
+   "12",
+   "16",
+   "96"
+  ],
+  "a": 0,
+  "e": "สูตร: บอร์ดฟุต = หนา (นิ้ว) × กว้าง (นิ้ว) × ยาว (ฟุต) ÷ 12 = 2 × 6 × 8 ÷ 12 = 8 ถ้าได้ 96 แปลว่าลืมหารด้วย 12"
+ },
+ {
+  "id": "w-si2-028",
+  "cat": "SI",
+  "q": "Which sheet material is made of small wood chips and sawdust bonded together with resin under heat and pressure?",
+  "qt": "วัสดุแผ่นชนิดใดทำจากเศษไม้ชิ้นเล็กและขี้เลื่อยที่อัดติดกันด้วยเรซินภายใต้ความร้อนและแรงดัน",
+  "c": [
+   "Plywood",
+   "Drywall",
+   "Particleboard",
+   "Solid lumber"
+  ],
+  "ct": [
+   "ไม้อัด (plywood)",
+   "แผ่นยิปซัม (drywall)",
+   "ไม้ปาร์ติเคิลบอร์ด (particleboard)",
+   "ไม้จริงทั้งแผ่น (solid lumber)"
+  ],
+  "a": 2,
+  "e": "particleboard ทำจากเศษไม้ (particles) ผสมกาวเรซินแล้วอัดเป็นแผ่น ราคาถูกแต่ไม่ทนความชื้น ส่วน plywood ทำจากแผ่นไม้บาง (veneer) หลายชั้นวางสลับแนวเสี้ยน ไม่ใช่เศษไม้"
+ },
+ {
+  "id": "w-si2-029",
+  "cat": "SI",
+  "q": "Lumber is seasoned (air-dried or kiln-dried) before it is used mainly to",
+  "qt": "ไม้แปรรูปต้องผ่านการผึ่งหรืออบแห้ง (seasoning: air-dried / kiln-dried) ก่อนใช้งาน เพื่ออะไรเป็นหลัก",
+  "c": [
+   "make the boards heavier",
+   "lower its moisture content so it will shrink and warp less later",
+   "give the wood a darker color",
+   "soften the wood for easier nailing"
+  ],
+  "ct": [
+   "ทำให้ไม้หนักขึ้น",
+   "ลดความชื้นในไม้ เพื่อให้หดตัวและบิดงอน้อยลงภายหลัง",
+   "ทำให้ไม้สีเข้มขึ้น",
+   "ทำให้ไม้นิ่มลงเพื่อตอกตะปูง่าย"
+  ],
+  "a": 1,
+  "e": "ไม้สด (green lumber) มีน้ำมาก เมื่อแห้งจะหดตัว บิด โก่ง และแตก การ seasoning ไล่ความชื้นออกก่อนใช้ ไม้จึงคงรูป เบาขึ้น และแข็งแรงขึ้น ไม่ได้ทำให้หนักขึ้นหรือนิ่มลง"
+ },
+ {
+  "id": "w-si2-030",
+  "cat": "SI",
+  "q": "Pressure-treated lumber is chosen for fence posts set in the ground because",
+  "qt": "เหตุใดจึงเลือกใช้ไม้อัดน้ำยา (pressure-treated lumber) ทำเสารั้วที่ฝังลงดิน",
+  "c": [
+   "it is lighter than untreated lumber",
+   "it has a smoother surface for painting",
+   "it needs no fasteners",
+   "chemical preservatives forced into it help it resist rot and insects"
+  ],
+  "ct": [
+   "เบากว่าไม้ที่ไม่ได้อัดน้ำยา",
+   "มีผิวเรียบกว่าสำหรับทาสี",
+   "ไม่ต้องใช้ตัวยึด",
+   "น้ำยารักษาเนื้อไม้ที่อัดเข้าไปช่วยต้านทานการผุและแมลง"
+  ],
+  "a": 3,
+  "e": "pressure-treated lumber ถูกอัดน้ำยากันผุและกันปลวกเข้าเนื้อไม้ด้วยแรงดัน จึงทนเมื่อสัมผัสดินและความชื้น ไม้ชนิดนี้มักหนักและชื้นกว่าไม้ธรรมดา ไม่ได้เบากว่า"
+ },
+ {
+  "id": "w-si2-031",
+  "cat": "SI",
+  "q": "Which wood joint is the simplest to make but also the weakest, because the square end of one board is simply set against another board?",
+  "qt": "รอยต่อไม้แบบใดทำง่ายที่สุดแต่ก็อ่อนแอที่สุด เพราะเพียงนำปลายไม้ที่ตัดฉากมาชนกับไม้อีกแผ่น",
+  "c": [
+   "Butt joint",
+   "Dovetail joint",
+   "Mortise-and-tenon joint",
+   "Lap joint"
+  ],
+  "ct": [
+   "รอยต่อชน (butt joint)",
+   "รอยต่อหางเหยี่ยว (dovetail joint)",
+   "รอยต่อเดือยและรูเดือย (mortise-and-tenon joint)",
+   "รอยต่อทาบ (lap joint)"
+  ],
+  "a": 0,
+  "e": "butt joint แค่เอาไม้มาชนกัน ไม่มีการบากหรือขัดกัน พื้นที่กาวน้อย จึงอ่อนที่สุดและต้องเสริมด้วยตะปู สกรู หรือเดือย ส่วน dovetail และ mortise-and-tenon เป็นรอยต่อที่แข็งแรงมาก"
+ },
+ {
+  "id": "w-si2-032",
+  "cat": "SI",
+  "q": "An L-shaped step is cut along the back edge of a cabinet side so that the thin back panel can sit in it. This cut is called a",
+  "qt": "มีการเซาะร่องเป็นขั้นรูปตัว L ตลอดแนวขอบหลังของแผ่นข้างตู้ เพื่อให้แผ่นหลังบาง ๆ วางลงไปได้ การเซาะแบบนี้เรียกว่าอะไร",
+  "c": [
+   "miter",
+   "dado",
+   "rabbet",
+   "tenon"
+  ],
+  "ct": [
+   "การตัดเข้ามุม 45 องศา (miter)",
+   "ร่องขวางเสี้ยนกลางแผ่น (dado)",
+   "บังใบ (rabbet)",
+   "เดือย (tenon)"
+  ],
+  "a": 2,
+  "e": "rabbet (บังใบ) คือร่องเปิดด้านหนึ่งเป็นขั้นรูปตัว L ที่ขอบหรือปลายไม้ ส่วน dado เป็นร่องรูปตัว U มีผนังสองด้านและอยู่ห่างจากขอบ จำ: rabbet อยู่ที่ขอบ, dado อยู่กลางแผ่น"
+ },
+ {
+  "id": "w-si2-033",
+  "cat": "SI",
+  "q": "Short, round wooden pins are glued into matching holes drilled in two boards to keep the boards aligned and strengthen the joint. These pins are called",
+  "qt": "แท่งไม้กลมสั้น ๆ ที่ทากาวแล้วเสียบลงในรูที่เจาะตรงกันในไม้สองแผ่น เพื่อให้ไม้ตรงแนวและเสริมความแข็งแรงของรอยต่อ เรียกว่าอะไร",
+  "c": [
+   "brads",
+   "dowels",
+   "rivets",
+   "shims"
+  ],
+  "ct": [
+   "ตะปูเข็ม (brads)",
+   "เดือยไม้กลม (dowels)",
+   "หมุดย้ำ (rivets)",
+   "แผ่นลิ่มรองปรับระดับ (shims)"
+  ],
+  "a": 1,
+  "e": "dowel คือเดือยไม้ทรงกระบอก ใช้เสริมรอยต่อชนให้แข็งแรงและตรงแนว ส่วน brad เป็นตะปูโลหะเล็ก ๆ และ rivet เป็นหมุดโลหะสำหรับงานโลหะ ไม่ใช่เดือยไม้"
+ },
+ {
+  "id": "w-si2-034",
+  "cat": "SI",
+  "q": "Which glued wood joint will be the weakest if no nails, screws, or dowels are added?",
+  "qt": "รอยต่อไม้ที่ติดด้วยกาวแบบใดจะอ่อนแอที่สุด หากไม่เสริมด้วยตะปู สกรู หรือเดือย",
+  "c": [
+   "Two boards glued face to face",
+   "Two boards glued edge to edge along the grain",
+   "Two boards overlapped in a long lap joint",
+   "Two boards butted end grain to end grain"
+  ],
+  "ct": [
+   "ไม้สองแผ่นติดกาวประกบหน้าต่อหน้า",
+   "ไม้สองแผ่นติดกาวขอบต่อขอบตามแนวเสี้ยน",
+   "ไม้สองแผ่นซ้อนทับกันแบบรอยต่อทาบยาว (lap joint)",
+   "ไม้สองแผ่นชนกันแบบหัวไม้ต่อหัวไม้ (end grain to end grain)"
+  ],
+  "a": 3,
+  "e": "หัวไม้ (end grain) เป็นปลายเปิดของเส้นใยเหมือนปลายหลอด ดูดกาวเข้าไปจนผิวรอยต่อขาดกาว แรงยึดจึงต่ำมาก ส่วนการติดตามแนวเสี้ยน (หน้าต่อหน้า ขอบต่อขอบ) กาวยึดได้แข็งแรงมาก"
+ },
+ {
+  "id": "w-si2-035",
+  "cat": "SI",
+  "q": "A ferrous metal is one that contains",
+  "qt": "โลหะกลุ่มเหล็ก (ferrous metal) คือโลหะที่มีธาตุใดเป็นส่วนประกอบ",
+  "c": [
+   "iron",
+   "copper",
+   "aluminum",
+   "zinc"
+  ],
+  "ct": [
+   "เหล็ก (iron)",
+   "ทองแดง (copper)",
+   "อะลูมิเนียม (aluminum)",
+   "สังกะสี (zinc)"
+  ],
+  "a": 0,
+  "e": "ferrous มาจากภาษาละติน ferrum แปลว่าเหล็ก (สัญลักษณ์ Fe) เช่น steel และ cast iron ส่วนทองแดง อะลูมิเนียม สังกะสี ทองเหลือง เป็น non-ferrous ซึ่งไม่เป็นสนิมแดงและส่วนใหญ่แม่เหล็กไม่ดูด"
+ },
+ {
+  "id": "w-si2-036",
+  "cat": "SI",
+  "q": "Brass is an alloy made mainly of",
+  "qt": "ทองเหลือง (brass) เป็นโลหะผสมที่ประกอบด้วยอะไรเป็นหลัก",
+  "c": [
+   "copper and tin",
+   "iron and carbon",
+   "copper and zinc",
+   "tin and lead"
+  ],
+  "ct": [
+   "ทองแดงกับดีบุก (copper and tin)",
+   "เหล็กกับคาร์บอน (iron and carbon)",
+   "ทองแดงกับสังกะสี (copper and zinc)",
+   "ดีบุกกับตะกั่ว (tin and lead)"
+  ],
+  "a": 2,
+  "e": "brass = ทองแดง + สังกะสี ตัวเลือกที่หลอกง่ายที่สุดคือทองแดง + ดีบุก ซึ่งคือ bronze (ทองสัมฤทธิ์) ส่วนเหล็ก + คาร์บอนคือ steel และดีบุก + ตะกั่วคือตะกั่วบัดกรีแบบดั้งเดิม"
+ },
+ {
+  "id": "w-si2-037",
+  "cat": "SI",
+  "q": "Galvanized steel is coated with which metal to protect it from rust?",
+  "qt": "เหล็กชุบกัลวาไนซ์ (galvanized steel) ถูกเคลือบด้วยโลหะใดเพื่อป้องกันสนิม",
+  "c": [
+   "Tin",
+   "Zinc",
+   "Chromium",
+   "Lead"
+  ],
+  "ct": [
+   "ดีบุก (tin)",
+   "สังกะสี (zinc)",
+   "โครเมียม (chromium)",
+   "ตะกั่ว (lead)"
+  ],
+  "a": 1,
+  "e": "galvanizing คือการเคลือบเหล็กด้วยสังกะสี (zinc) ซึ่งจะผุกร่อนแทนเหล็ก พบในตะปู ท่อ และแผ่นหลังคาที่ใช้กลางแจ้ง ส่วนโครเมียมใช้ชุบเงา (chrome plating) และเป็นส่วนผสมของ stainless steel"
+ },
+ {
+  "id": "w-si2-038",
+  "cat": "SI",
+  "q": "Heating a piece of metal and then letting it cool very slowly, in order to make it softer and easier to bend or machine, is called",
+  "qt": "การให้ความร้อนแก่โลหะแล้วปล่อยให้เย็นตัวช้ามาก เพื่อให้โลหะอ่อนลงและดัดหรือกลึงได้ง่ายขึ้น เรียกว่าอะไร",
+  "c": [
+   "quenching",
+   "galvanizing",
+   "case hardening",
+   "annealing"
+  ],
+  "ct": [
+   "การชุบเย็นเร็ว (quenching)",
+   "การชุบสังกะสี (galvanizing)",
+   "การชุบแข็งผิว (case hardening)",
+   "การอบอ่อน (annealing)"
+  ],
+  "a": 3,
+  "e": "annealing = เผาให้ร้อนแล้วปล่อยเย็นช้า ๆ ทำให้โลหะอ่อนและเหนียว ตรงข้ามกับ quenching ที่จุ่มน้ำหรือน้ำมันให้เย็นเร็ว ซึ่งทำให้เหล็กแข็งแต่เปราะ จำ: เย็นช้า = อ่อน, เย็นเร็ว = แข็ง"
+ },
+ {
+  "id": "w-si2-039",
+  "cat": "SI",
+  "q": "After a steel chisel has been hardened by quenching, it is reheated to a lower temperature. This tempering step is done to",
+  "qt": "หลังจากชุบแข็งสกัดเหล็กด้วยการจุ่มเย็นเร็ว (quenching) แล้ว จะนำไปให้ความร้อนอีกครั้งที่อุณหภูมิต่ำกว่า ขั้นตอนการอบคืนตัว (tempering) นี้ทำเพื่ออะไร",
+  "c": [
+   "reduce brittleness so the steel is tougher",
+   "make the steel as soft as possible",
+   "coat the steel against rust",
+   "raise the melting point of the steel"
+  ],
+  "ct": [
+   "ลดความเปราะ ทำให้เหล็กเหนียวทนแรงกระแทกขึ้น",
+   "ทำให้เหล็กอ่อนที่สุดเท่าที่ทำได้",
+   "เคลือบเหล็กกันสนิม",
+   "เพิ่มจุดหลอมเหลวของเหล็ก"
+  ],
+  "a": 0,
+  "e": "เหล็กที่ชุบแข็งมาใหม่ ๆ แข็งมากแต่เปราะ แตกบิ่นง่าย tempering ยอมเสียความแข็งเล็กน้อยเพื่อแลกกับความเหนียว ส่วนการทำให้อ่อนที่สุดคือ annealing ไม่ใช่ tempering"
+ },
+ {
+  "id": "w-si2-040",
+  "cat": "SI",
+  "q": "Two steel parts are joined by melting a brass or bronze filler rod into the joint at a temperature higher than soldering, but the steel itself is not melted. This process is",
+  "qt": "ชิ้นส่วนเหล็กกล้าสองชิ้นถูกต่อเข้าด้วยกันโดยหลอมลวดเติมทองเหลืองหรือบรอนซ์ลงในรอยต่อ ที่อุณหภูมิสูงกว่าการบัดกรี แต่ตัวเหล็กไม่หลอมละลาย กระบวนการนี้คืออะไร",
+  "c": [
+   "arc welding",
+   "soldering",
+   "brazing",
+   "riveting"
+  ],
+  "ct": [
+   "การเชื่อมไฟฟ้า (arc welding)",
+   "การบัดกรี (soldering)",
+   "การแล่นประสาน (brazing)",
+   "การย้ำหมุด (riveting)"
+  ],
+  "a": 2,
+  "e": "brazing ใช้โลหะเติมกลุ่มทองเหลือง/บรอนซ์ที่อุณหภูมิสูงกว่าประมาณ 840°F (450°C) โดยโลหะชิ้นงานไม่หลอม soldering เหมือนกันแต่อุณหภูมิต่ำกว่าเส้นนี้ ส่วน welding หลอมตัวชิ้นงานเองด้วย"
+ },
+ {
+  "id": "w-si2-041",
+  "cat": "SI",
+  "q": "Sheet metal thickness is commonly given as a gauge number. Compared with 16-gauge sheet steel, 24-gauge sheet steel is",
+  "qt": "ความหนาของแผ่นโลหะมักบอกเป็นเบอร์เกจ (gauge number) เมื่อเทียบกับแผ่นเหล็กเบอร์ 16 แผ่นเหล็กเบอร์ 24 จะเป็นอย่างไร",
+  "c": [
+   "thicker",
+   "thinner",
+   "the same thickness but harder",
+   "the same thickness but wider"
+  ],
+  "ct": [
+   "หนากว่า",
+   "บางกว่า",
+   "หนาเท่ากันแต่แข็งกว่า",
+   "หนาเท่ากันแต่กว้างกว่า"
+  ],
+  "a": 1,
+  "e": "เบอร์เกจของแผ่นโลหะ (และสายไฟ) ยิ่งมาก วัสดุยิ่งบาง แผ่นเบอร์ 24 จึงบางกว่าเบอร์ 16 จำเหมือนเกจสายไฟ: เลขมาก = เล็ก/บาง"
+ },
+ {
+  "id": "w-si2-042",
+  "cat": "SI",
+  "q": "Which should be used to solder the wires of an electrical circuit?",
+  "qt": "ควรใช้อะไรบัดกรีสายไฟของวงจรไฟฟ้า",
+  "c": [
+   "Acid-core solder",
+   "A brazing rod with borax flux",
+   "Plumbing solder with acid paste flux",
+   "Rosin-core solder"
+  ],
+  "ct": [
+   "ตะกั่วบัดกรีไส้กรด (acid-core solder)",
+   "ลวดแล่นประสานกับฟลักซ์บอแรกซ์ (brazing rod with borax flux)",
+   "ตะกั่วบัดกรีงานประปากับฟลักซ์กรดแบบครีม (acid paste flux)",
+   "ตะกั่วบัดกรีไส้ยางสน (rosin-core solder)"
+  ],
+  "a": 3,
+  "e": "งานไฟฟ้าและอิเล็กทรอนิกส์ต้องใช้ rosin-core เพราะยางสนไม่กัดกร่อน ส่วนฟลักซ์กรด (acid) ใช้กับงานประปาและแผ่นโลหะ คราบกรดที่เหลือจะกัดสายไฟและจุดต่อจนเสียหาย"
+ },
+ {
+  "id": "w-si2-043",
+  "cat": "SI",
+  "q": "In oxyacetylene welding, the flame is produced by burning which two gases together?",
+  "qt": "ในการเชื่อมแก๊ส (oxyacetylene welding) เปลวไฟเกิดจากการเผาไหม้ของแก๊สสองชนิดใดร่วมกัน",
+  "c": [
+   "Oxygen and acetylene",
+   "Oxygen and nitrogen",
+   "Argon and carbon dioxide",
+   "Helium and hydrogen"
+  ],
+  "ct": [
+   "ออกซิเจนกับอะเซทิลีน (oxygen and acetylene)",
+   "ออกซิเจนกับไนโตรเจน (oxygen and nitrogen)",
+   "อาร์กอนกับคาร์บอนไดออกไซด์ (argon and carbon dioxide)",
+   "ฮีเลียมกับไฮโดรเจน (helium and hydrogen)"
+  ],
+  "a": 0,
+  "e": "ชื่อบอกอยู่แล้ว: oxy = oxygen, acetylene = แก๊สเชื้อเพลิง เมื่อเผาร่วมกันให้เปลวไฟร้อนมากพอจะเชื่อมและตัดเหล็ก ส่วนอาร์กอนและ CO2 เป็นแก๊สปกคลุม (shielding gas) ในการเชื่อม MIG/TIG ไม่ติดไฟ"
+ },
+ {
+  "id": "w-si2-044",
+  "cat": "SI",
+  "q": "Which welding process feeds a continuous wire electrode through a hand-held gun while a shielding gas protects the weld?",
+  "qt": "การเชื่อมแบบใดป้อนลวดเชื่อมต่อเนื่องผ่านปืนเชื่อมที่ถือด้วยมือ โดยมีแก๊สปกคลุม (shielding gas) ป้องกันแนวเชื่อม",
+  "c": [
+   "TIG welding",
+   "Stick (shielded metal arc) welding",
+   "MIG welding",
+   "Oxyacetylene welding"
+  ],
+  "ct": [
+   "การเชื่อมทิก (TIG welding)",
+   "การเชื่อมธูป/เชื่อมไฟฟ้าด้วยลวดหุ้มฟลักซ์ (stick welding)",
+   "การเชื่อมมิก/เชื่อมซีโอทู (MIG welding)",
+   "การเชื่อมแก๊ส (oxyacetylene welding)"
+  ],
+  "a": 2,
+  "e": "MIG (Metal Inert Gas) ใช้ลวดม้วนป้อนอัตโนมัติเป็นทั้งขั้วไฟฟ้าและโลหะเติม ส่วน TIG ใช้ขั้วทังสเตนที่ไม่สิ้นเปลือง และ stick ใช้ลวดเชื่อมเป็นแท่งหุ้มฟลักซ์ ไม่ได้ป้อนต่อเนื่อง"
+ },
+ {
+  "id": "w-si2-045",
+  "cat": "SI",
+  "q": "In TIG welding, the arc is struck from an electrode that is",
+  "qt": "ในการเชื่อมทิก (TIG welding) อาร์กเกิดจากขั้วไฟฟ้า (electrode) แบบใด",
+  "c": [
+   "a continuously fed steel wire that melts into the weld",
+   "a tungsten rod that does not melt into the weld",
+   "a flux-coated rod that is used up as it burns",
+   "a carbon rod burned in a stream of oxygen"
+  ],
+  "ct": [
+   "ลวดเหล็กที่ป้อนต่อเนื่องและหลอมลงในแนวเชื่อม",
+   "แท่งทังสเตน (tungsten) ที่ไม่หลอมลงในแนวเชื่อม",
+   "ลวดเชื่อมหุ้มฟลักซ์ที่สิ้นเปลืองไปขณะเชื่อม",
+   "แท่งคาร์บอนที่เผาในกระแสออกซิเจน"
+  ],
+  "a": 1,
+  "e": "TIG = Tungsten Inert Gas ขั้วทังสเตนทนความร้อนสูงมากจึงไม่สิ้นเปลือง โลหะเติมต้องป้อนด้วยมือแยกต่างหาก ลวดป้อนต่อเนื่องคือ MIG และลวดหุ้มฟลักซ์คือ stick welding"
+ },
+ {
+  "id": "w-si2-046",
+  "cat": "SI",
+  "q": "Concrete is made by mixing",
+  "qt": "คอนกรีต (concrete) ทำจากการผสมอะไรเข้าด้วยกัน",
+  "c": [
+   "cement, lime, and water only",
+   "sand, clay, and water",
+   "asphalt, gravel, and sand",
+   "portland cement, sand, gravel, and water"
+  ],
+  "ct": [
+   "ปูนซีเมนต์ ปูนขาว และน้ำเท่านั้น",
+   "ทราย ดินเหนียว และน้ำ",
+   "ยางมะตอย กรวด และทราย",
+   "ปูนซีเมนต์ปอร์ตแลนด์ (portland cement) ทราย กรวดหรือหิน และน้ำ"
+  ],
+  "a": 3,
+  "e": "concrete = cement + ทราย (มวลรวมละเอียด) + กรวด/หิน (มวลรวมหยาบ) + น้ำ ข้อสอบชอบหลอกว่า cement กับ concrete คือสิ่งเดียวกัน แต่ cement เป็นเพียงผงตัวประสาน เป็นส่วนผสมหนึ่งของ concrete"
+ },
+ {
+  "id": "w-si2-047",
+  "cat": "SI",
+  "q": "The mortar used between bricks differs from concrete mainly because mortar contains no",
+  "qt": "ปูนก่อ (mortar) ที่ใช้ระหว่างก้อนอิฐ ต่างจากคอนกรีต (concrete) เป็นหลักตรงที่ปูนก่อไม่มีส่วนผสมใด",
+  "c": [
+   "gravel (coarse aggregate)",
+   "cement",
+   "sand",
+   "water"
+  ],
+  "ct": [
+   "กรวดหรือหิน (gravel / coarse aggregate)",
+   "ปูนซีเมนต์ (cement)",
+   "ทราย (sand)",
+   "น้ำ (water)"
+  ],
+  "a": 0,
+  "e": "mortar = cement + ทราย + น้ำ (มักผสมปูนขาว) เนื้อละเอียดจึงปาดเป็นชั้นบาง ๆ ระหว่างอิฐได้ ไม่มีกรวดหรือหินก้อนใหญ่ ถ้ามีกรวดด้วยก็กลายเป็น concrete"
+ },
+ {
+  "id": "w-si2-048",
+  "cat": "SI",
+  "q": "Steel reinforcing bars (rebar) are placed in a concrete beam mainly because concrete by itself is",
+  "qt": "เหล็กเส้นเสริม (rebar) ถูกใส่ในคานคอนกรีตเป็นหลักเพราะคอนกรีตล้วน ๆ มีคุณสมบัติอย่างไร",
+  "c": [
+   "too heavy to support its own weight",
+   "unable to harden without steel",
+   "strong in compression but weak in tension",
+   "not waterproof"
+  ],
+  "ct": [
+   "หนักเกินไปจนรับน้ำหนักตัวเองไม่ได้",
+   "แข็งตัวไม่ได้ถ้าไม่มีเหล็ก",
+   "รับแรงอัด (compression) ได้ดี แต่รับแรงดึง (tension) ได้น้อย",
+   "ไม่กันน้ำ"
+  ],
+  "a": 2,
+  "e": "คอนกรีตทนแรงกดได้ดีมากแต่แตกร้าวง่ายเมื่อถูกดึงหรือดัดงอ เหล็กเส้น (rebar) รับแรงดึงแทน รวมกันเป็นคอนกรีตเสริมเหล็ก (reinforced concrete) เหล็กไม่เกี่ยวกับการแข็งตัวของคอนกรีต"
+ },
+ {
+  "id": "w-si2-049",
+  "cat": "SI",
+  "q": "A freshly placed concrete slab is kept damp for several days. Why?",
+  "qt": "แผ่นพื้นคอนกรีตที่เพิ่งเทเสร็จถูกรักษาให้ชื้นอยู่หลายวัน เพราะเหตุใด",
+  "c": [
+   "Water washes the extra cement out of the surface",
+   "Concrete hardens by a chemical reaction with water, and drying too fast leaves it weak and cracked",
+   "Dampness keeps the slab a lighter color",
+   "Concrete hardens only when it is completely under water"
+  ],
+  "ct": [
+   "น้ำช่วยชะปูนซีเมนต์ส่วนเกินออกจากผิว",
+   "คอนกรีตแข็งตัวด้วยปฏิกิริยาเคมีกับน้ำ ถ้าแห้งเร็วเกินไปจะไม่แข็งแรงและแตกร้าว",
+   "ความชื้นทำให้พื้นมีสีอ่อนลง",
+   "คอนกรีตแข็งตัวได้เฉพาะเมื่อจมอยู่ใต้น้ำทั้งหมด"
+  ],
+  "a": 1,
+  "e": "การบ่ม (curing) คือการรักษาความชื้นให้ปฏิกิริยาไฮเดรชัน (hydration) ระหว่างซีเมนต์กับน้ำเกิดได้เต็มที่ คอนกรีตไม่ได้แข็งเพราะ \"แห้ง\" ถ้าน้ำระเหยเร็วเกินไปจะได้กำลังต่ำและผิวแตกลายงา"
+ },
+ {
+  "id": "w-si2-050",
+  "cat": "SI",
+  "q": "Which pipe fitting is used to change the direction of a run of pipe, commonly by 90 or 45 degrees?",
+  "qt": "ข้อต่อท่อชนิดใดใช้เปลี่ยนทิศทางของแนวท่อ โดยทั่วไป 90 หรือ 45 องศา",
+  "c": [
+   "Coupling",
+   "Cap",
+   "Union",
+   "Elbow"
+  ],
+  "ct": [
+   "ข้อต่อตรง (coupling)",
+   "ฝาครอบปลายท่อ (cap)",
+   "ยูเนี่ยน (union)",
+   "ข้องอ (elbow)"
+  ],
+  "a": 3,
+  "e": "elbow แปลว่าข้อศอก จึงเป็นข้อต่อที่งอเปลี่ยนทิศทาง ส่วน coupling ต่อท่อสองท่อนเป็นแนวตรง, cap ปิดปลายท่อ และ tee (สามทาง) ใช้แยกท่อสาขา"
+ },
+ {
+  "id": "w-si2-051",
+  "cat": "SI",
+  "q": "In threaded pipe work, what is the advantage of a union over a plain coupling?",
+  "qt": "ในงานท่อเกลียว ยูเนี่ยน (union) มีข้อได้เปรียบเหนือข้อต่อตรงธรรมดา (coupling) อย่างไร",
+  "c": [
+   "The joint can be taken apart later without turning or cutting the pipes",
+   "It changes the direction of the pipe run",
+   "It connects three pipes at one point",
+   "It stops the flow of water when turned"
+  ],
+  "ct": [
+   "ถอดแยกรอยต่อได้ภายหลังโดยไม่ต้องหมุนหรือตัดท่อ",
+   "เปลี่ยนทิศทางของแนวท่อ",
+   "ต่อท่อสามเส้นที่จุดเดียว",
+   "หยุดการไหลของน้ำเมื่อหมุน"
+  ],
+  "a": 0,
+  "e": "union มีสามชิ้น โดยมีแหวนเกลียวตรงกลางขันรัดสองฝั่งเข้าหากัน จึงถอดได้โดยไม่ต้องหมุนท่อทั้งเส้น ใช้ติดตั้งใกล้ปั๊มหรือเครื่องทำน้ำร้อนที่ต้องถอดซ่อม ส่วน coupling ต้องหมุนท่อออกทีละท่อน"
+ },
+ {
+  "id": "w-si2-052",
+  "cat": "SI",
+  "q": "The U-shaped bend in the drain pipe under a sink is called a trap. Its purpose is to",
+  "qt": "ส่วนโค้งรูปตัว U ของท่อน้ำทิ้งใต้อ่างล้าง เรียกว่า trap (ที่ดักกลิ่น/คอห่าน) มีไว้เพื่ออะไร",
+  "c": [
+   "increase the water pressure at the faucet",
+   "filter the drinking water",
+   "hold water that blocks sewer gas from entering the room",
+   "keep hot water from mixing with cold water"
+  ],
+  "ct": [
+   "เพิ่มแรงดันน้ำที่ก๊อก",
+   "กรองน้ำดื่ม",
+   "กักน้ำไว้เพื่อกั้นไม่ให้แก๊สจากท่อระบายน้ำเข้ามาในห้อง",
+   "กันน้ำร้อนผสมกับน้ำเย็น"
+  ],
+  "a": 2,
+  "e": "น้ำที่ค้างอยู่ในโค้งของ trap ทำหน้าที่เป็นซีลน้ำ (water seal) กั้นกลิ่นและแก๊สจากท่อระบายน้ำ trap อยู่ฝั่งท่อน้ำทิ้ง จึงไม่เกี่ยวกับแรงดันน้ำประปาหรือการกรองน้ำ"
+ },
+ {
+  "id": "w-si2-053",
+  "cat": "SI",
+  "q": "PVC plastic pipe and fittings are normally joined with",
+  "qt": "ท่อและข้อต่อพลาสติกพีวีซี (PVC) ปกติเชื่อมต่อกันด้วยอะไร",
+  "c": [
+   "soft solder and a propane torch",
+   "solvent cement, usually after a primer",
+   "oakum and molten lead",
+   "a brazing rod and flux"
+  ],
+  "ct": [
+   "ตะกั่วบัดกรีกับหัวเผาแก๊สโพรเพน",
+   "น้ำยาประสานท่อ (solvent cement) โดยมักทาไพรเมอร์ (primer) ก่อน",
+   "ป่านอุดรอยต่อกับตะกั่วหลอม (oakum and molten lead)",
+   "ลวดแล่นประสานกับฟลักซ์ (brazing rod and flux)"
+  ],
+  "a": 1,
+  "e": "solvent cement ละลายผิว PVC ให้ท่อกับข้อต่อหลอมเป็นเนื้อเดียวกัน ส่วนการบัดกรีด้วยหัวเผาใช้กับท่อทองแดง (copper) ถ้าใช้ไฟกับ PVC ท่อจะละลายเสียหาย"
+ },
+ {
+  "id": "w-si2-054",
+  "cat": "SI",
+  "q": "A brush that has just been used with latex (water-based) paint should be cleaned with",
+  "qt": "แปรงที่เพิ่งใช้ทาสีน้ำอะคริลิก (latex / water-based paint) ควรล้างด้วยอะไร",
+  "c": [
+   "turpentine",
+   "lacquer thinner",
+   "linseed oil",
+   "soap and water"
+  ],
+  "ct": [
+   "น้ำมันสน (turpentine)",
+   "ทินเนอร์แลกเกอร์ (lacquer thinner)",
+   "น้ำมันลินสีด (linseed oil)",
+   "สบู่กับน้ำ"
+  ],
+  "a": 3,
+  "e": "latex paint เป็นสีสูตรน้ำ จึงล้างออกด้วยน้ำสบู่ได้ขณะยังไม่แห้ง ส่วน turpentine หรือ mineral spirits ใช้ล้างสีน้ำมัน (oil-based) หลักจำ: สีสูตรอะไร ก็ล้างด้วยตัวทำละลายของสูตรนั้น"
+ },
+ {
+  "id": "w-si2-055",
+  "cat": "SI",
+  "q": "Which finish soaks in and changes the color of bare wood while still letting the grain show through?",
+  "qt": "วัสดุเคลือบผิวชนิดใดซึมเข้าเนื้อไม้และเปลี่ยนสีไม้เปลือย โดยยังมองเห็นลายเสี้ยนไม้ (grain) ได้",
+  "c": [
+   "Stain",
+   "Enamel paint",
+   "Primer",
+   "Wood putty"
+  ],
+  "ct": [
+   "สีย้อมไม้ (stain)",
+   "สีเคลือบเงาทึบ (enamel paint)",
+   "สีรองพื้น (primer)",
+   "วัสดุอุดโป๊วไม้ (wood putty)"
+  ],
+  "a": 0,
+  "e": "stain ซึมเข้าเนื้อไม้เพื่อให้สีแต่ไม่ปิดทับลายไม้ และตัวมันเองป้องกันผิวได้น้อย จึงมักทาเคลือบใสทับ เช่น varnish ส่วน enamel paint และ primer เป็นฟิล์มทึบที่ปิดลายไม้"
+ },
+ {
+  "id": "w-si2-056",
+  "cat": "SI",
+  "q": "What is the main reason for sanding lightly between coats of varnish?",
+  "qt": "เหตุผลหลักของการขัดกระดาษทรายเบา ๆ ระหว่างการทาวานิช (varnish) แต่ละชั้นคืออะไร",
+  "c": [
+   "To remove the previous coat completely",
+   "To make the next coat dry faster",
+   "To smooth out dust specks and give the next coat a surface it can grip",
+   "To change the color of the finish"
+  ],
+  "ct": [
+   "เพื่อขัดชั้นก่อนหน้าออกให้หมด",
+   "เพื่อให้ชั้นต่อไปแห้งเร็วขึ้น",
+   "เพื่อเกลี่ยเม็ดฝุ่นให้เรียบและทำให้ผิวมีความสากพอให้ชั้นต่อไปยึดเกาะ",
+   "เพื่อเปลี่ยนสีของผิวเคลือบ"
+  ],
+  "a": 2,
+  "e": "การขัดเบา ๆ ด้วยกระดาษทรายเบอร์ละเอียดช่วยลบเม็ดฝุ่นและฟองอากาศ และสร้างรอยขีดละเอียดให้ชั้นถัดไปเกาะได้ดี ขัดแค่ให้ผิวด้าน ไม่ใช่ขัดชั้นเดิมออกจนหมด"
+ },
+ {
+  "id": "w-si2-057",
+  "cat": "SI",
+  "q": "On a ruler marked in sixteenths of an inch, which measurement is exactly halfway between 3/8 inch and 1/2 inch?",
+  "qt": "บนไม้บรรทัดที่แบ่งขีดละ 1/16 นิ้ว ค่าใดอยู่กึ่งกลางพอดีระหว่าง 3/8 นิ้ว กับ 1/2 นิ้ว",
+  "c": [
+   "5/16 inch",
+   "7/16 inch",
+   "9/16 inch",
+   "5/8 inch"
+  ],
+  "ct": [
+   "5/16 นิ้ว",
+   "7/16 นิ้ว",
+   "9/16 นิ้ว",
+   "5/8 นิ้ว"
+  ],
+  "a": 1,
+  "e": "แปลงเป็นส่วน 16: 3/8 = 6/16 และ 1/2 = 8/16 ค่ากึ่งกลางคือ 7/16 ส่วน 9/16 เลย 1/2 ไปแล้วจึงผิด เทคนิค: แปลงทุกค่าให้เป็นส่วนเดียวกันก่อนเปรียบเทียบเสมอ"
+ },
+ {
+  "id": "w-si2-058",
+  "cat": "SI",
+  "q": "A board 5/8 inch thick is glued on top of a board 3/4 inch thick. What is the total thickness?",
+  "qt": "ไม้หนา 5/8 นิ้ว ถูกติดกาวซ้อนบนไม้หนา 3/4 นิ้ว ความหนารวมเป็นเท่าไร",
+  "c": [
+   "1 1/8 inches",
+   "1 1/4 inches",
+   "1 1/2 inches",
+   "1 3/8 inches"
+  ],
+  "ct": [
+   "1 1/8 นิ้ว",
+   "1 1/4 นิ้ว",
+   "1 1/2 นิ้ว",
+   "1 3/8 นิ้ว"
+  ],
+  "a": 3,
+  "e": "แปลง 3/4 เป็น 6/8 แล้วบวก: 5/8 + 6/8 = 11/8 = 1 3/8 นิ้ว ข้อผิดพลาดที่พบบ่อยคือบวกเศษกับเศษ ส่วนกับส่วนโดยไม่ทำส่วนให้เท่ากันก่อน"
+ },
+ {
+  "id": "w-si2-059",
+  "cat": "SI",
+  "q": "How should rags soaked with linseed oil or oil-based stain be handled at the end of the workday?",
+  "qt": "เมื่อเลิกงาน ควรจัดการกับผ้าขี้ริ้วที่ชุ่มน้ำมันลินสีด (linseed oil) หรือสีย้อมไม้สูตรน้ำมัน (oil-based stain) อย่างไร",
+  "c": [
+   "Put them in a covered metal container, because they can catch fire by spontaneous combustion",
+   "Pile them in a corner of the shop to dry",
+   "Stuff them into an open cardboard box under the bench",
+   "Hang them over a warm heater so the oil evaporates"
+  ],
+  "ct": [
+   "ใส่ในถังโลหะมีฝาปิด เพราะอาจลุกติดไฟได้เอง (spontaneous combustion)",
+   "กองรวมไว้ที่มุมโรงงานให้แห้ง",
+   "ยัดใส่กล่องกระดาษเปิดฝาใต้โต๊ะทำงาน",
+   "แขวนไว้เหนือเครื่องทำความร้อนให้น้ำมันระเหย"
+  ],
+  "a": 0,
+  "e": "น้ำมันชักแห้งอย่าง linseed oil คายความร้อนขณะทำปฏิกิริยากับอากาศ ถ้ากองผ้าสุมกัน ความร้อนจะสะสมจนลุกไหม้เองได้ จึงต้องเก็บในถังโลหะฝาปิด (หรือแช่น้ำ/คลี่ตากให้แห้งทีละผืน)"
+ },
+ {
+  "id": "w-si2-060",
+  "cat": "SI",
+  "q": "A fire starts inside the motor of a bench grinder that is still plugged in. Which of the following should NOT be used on this fire?",
+  "qt": "เกิดไฟไหม้ภายในมอเตอร์ของเครื่องเจียรตั้งโต๊ะ (bench grinder) ที่ยังเสียบปลั๊กอยู่ ข้อใดไม่ควรนำมาใช้ดับไฟนี้",
+  "c": [
+   "A carbon dioxide (CO2) extinguisher",
+   "An ABC dry-chemical extinguisher",
+   "A bucket of water",
+   "A BC dry-chemical extinguisher"
+  ],
+  "ct": [
+   "ถังดับเพลิงคาร์บอนไดออกไซด์ (CO2 extinguisher)",
+   "ถังดับเพลิงผงเคมีแห้งชนิด ABC (ABC dry-chemical extinguisher)",
+   "น้ำหนึ่งถัง",
+   "ถังดับเพลิงผงเคมีแห้งชนิด BC (BC dry-chemical extinguisher)"
+  ],
+  "a": 2,
+  "e": "ไฟจากอุปกรณ์ไฟฟ้าที่ยังมีกระแส คือไฟประเภท C (Class C) ต้องใช้สารที่ไม่นำไฟฟ้า เช่น CO2 หรือผงเคมีแห้ง น้ำนำไฟฟ้าจึงเสี่ยงถูกไฟดูด จำ: C = Current (กระแสไฟฟ้า) และถ้าทำได้ให้ตัดไฟก่อน"
+ }
+]

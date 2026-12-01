@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "w-si1-001",
+  "cat": "SI",
+  "q": "A hammer has a flat striking face on one side of its head and a rounded, dome-shaped end on the other. It is used to shape metal and to round over the ends of rivets. What is it called?",
+  "qt": "ค้อนชนิดหนึ่งมีหน้าตอกเรียบอยู่ด้านหนึ่งของหัว ส่วนอีกด้านเป็นปลายมนรูปโดม ใช้เคาะขึ้นรูปโลหะและย้ำปลายหมุดย้ำให้บาน ค้อนนี้เรียกว่าอะไร",
+  "c": [
+   "Claw hammer",
+   "Ball-peen hammer",
+   "Sledgehammer",
+   "Rubber mallet"
+  ],
+  "ct": [
+   "ค้อนหงอน (claw hammer)",
+   "ค้อนหัวกลม (ball-peen hammer)",
+   "ค้อนปอนด์ (sledgehammer)",
+   "ค้อนยาง (rubber mallet)"
+  ],
+  "a": 1,
+  "e": "ค้อนหัวกลม (ball-peen hammer) เป็นค้อนของช่างโลหะ ปลายมน (peen) ใช้เคาะขึ้นรูปและย้ำหมุด ส่วนค้อนหงอน (claw hammer) เป็นค้อนช่างไม้ มีหงอนไว้ถอนตะปู จำง่าย ๆ: ball = ลูกกลม = งานเหล็ก, claw = กรงเล็บ = งานไม้"
+ },
+ {
+  "id": "w-si1-002",
+  "cat": "SI",
+  "q": "A worker must drive steel stakes deep into hard ground and break up an old concrete walkway. Which tool is designed for this heavy work?",
+  "qt": "คนงานต้องตอกหลักเหล็กลงในดินแข็งให้ลึก และทุบทางเดินคอนกรีตเก่าให้แตก เครื่องมือใดออกแบบมาสำหรับงานหนักแบบนี้",
+  "c": [
+   "Ball-peen hammer",
+   "Dead-blow hammer",
+   "Claw hammer",
+   "Sledgehammer"
+  ],
+  "ct": [
+   "ค้อนหัวกลม (ball-peen hammer)",
+   "ค้อนไร้แรงสะท้อน (dead-blow hammer)",
+   "ค้อนหงอน (claw hammer)",
+   "ค้อนปอนด์ (sledgehammer)"
+  ],
+  "a": 3,
+  "e": "ค้อนปอนด์ (sledgehammer) มีหัวหนักและด้ามยาวจับสองมือ จึงให้แรงกระแทกสูง เหมาะกับงานทุบรื้อและตอกหลัก ส่วนค้อนไร้แรงสะท้อน (dead-blow hammer) ใช้เคาะชิ้นส่วนเบา ๆ ไม่ให้เป็นรอย ไม่ใช่งานทุบทำลาย"
+ },
+ {
+  "id": "w-si1-003",
+  "cat": "SI",
+  "q": "A hammer has a hollow plastic head partly filled with steel shot or sand. What is the main benefit of this design?",
+  "qt": "ค้อนชนิดหนึ่งมีหัวพลาสติกกลวง ภายในบรรจุเม็ดเหล็กหรือทรายไว้บางส่วน ข้อดีหลักของการออกแบบแบบนี้คืออะไร",
+  "c": [
+   "It can pull nails more easily",
+   "It makes the hammer lighter to carry",
+   "It strikes without bouncing back and without marring the work",
+   "It can cut through sheet metal"
+  ],
+  "ct": [
+   "ถอนตะปูได้ง่ายขึ้น",
+   "ทำให้ค้อนเบาพกสะดวก",
+   "ตอกแล้วค้อนไม่กระดอนกลับและไม่ทำให้ชิ้นงานเป็นรอย",
+   "ใช้ตัดโลหะแผ่นได้"
+  ],
+  "a": 2,
+  "e": "นี่คือค้อนไร้แรงสะท้อน (dead-blow hammer) เม็ดเหล็กข้างในจะเคลื่อนตามไปซับแรง ทำให้ค้อนไม่เด้งกลับ และหัวพลาสติกไม่ทำให้ชิ้นงานบุบ ส่วนการถอนตะปูเป็นหน้าที่ของค้อนหงอน (claw hammer) จำว่า dead = ตอกแล้ว 'นิ่งตาย' ไม่เด้ง"
+ },
+ {
+  "id": "w-si1-004",
+  "cat": "SI",
+  "q": "A mechanic needs to seat a chrome wheel cover onto a wheel without denting or scratching it. Which striking tool is the best choice?",
+  "qt": "ช่างต้องเคาะฝาครอบล้อโครเมียมให้เข้าที่บนล้อ โดยไม่ให้บุบหรือเป็นรอยขีดข่วน ควรเลือกเครื่องมือเคาะชนิดใด",
+  "c": [
+   "Rubber mallet",
+   "Ball-peen hammer",
+   "Sledgehammer",
+   "Claw hammer"
+  ],
+  "ct": [
+   "ค้อนยาง (rubber mallet)",
+   "ค้อนหัวกลม (ball-peen hammer)",
+   "ค้อนปอนด์ (sledgehammer)",
+   "ค้อนหงอน (claw hammer)"
+  ],
+  "a": 0,
+  "e": "ค้อนยาง (rubber mallet) มีหัวนิ่ม จึงเคาะผิวที่เสียหายง่ายได้โดยไม่ทิ้งรอย ส่วนค้อนหัวกลม (ball-peen hammer) เป็นหัวเหล็กแข็งสำหรับงานโลหะ จะทำให้ฝาครอบบุบ"
+ },
+ {
+  "id": "w-si1-005",
+  "cat": "SI",
+  "q": "A large, flat, L-shaped steel tool has a long, wide arm and a shorter, narrower arm, both marked in inches. Carpenters use it to lay out stair stringers and roof rafters. What is it?",
+  "qt": "เครื่องมือเหล็กแบนขนาดใหญ่รูปตัว L มีแขนยาวกว้างข้างหนึ่งและแขนสั้นแคบอีกข้างหนึ่ง มีขีดบอกนิ้วทั้งสองแขน ช่างไม้ใช้วางแบบแม่บันไดและจันทันหลังคา เครื่องมือนี้คืออะไร",
+  "c": [
+   "Try square",
+   "Combination square",
+   "Framing square",
+   "Sliding T-bevel"
+  ],
+  "ct": [
+   "ฉากตาย (try square)",
+   "ฉากผสม (combination square)",
+   "ฉากเหล็กช่างไม้ (framing square)",
+   "ฉากเป็น (sliding T-bevel)"
+  ],
+  "a": 2,
+  "e": "ฉากเหล็กช่างไม้ (framing square) เป็นเหล็กแผ่นเดียวรูปตัว L ขนาดใหญ่ ใช้กับงานโครงสร้างอย่างบันไดและจันทัน ส่วนฉากตาย (try square) มีขนาดเล็ก มีด้ามหนา ใช้ตรวจมุมฉากของชิ้นงานเล็ก ๆ จำว่า framing = งานโครง (frame) ของบ้าน"
+ },
+ {
+  "id": "w-si1-006",
+  "cat": "SI",
+  "q": "Which layout tool has a head that slides along a 12-inch steel rule and can be locked anywhere, allowing both 90-degree and 45-degree lines to be marked?",
+  "qt": "เครื่องมือวางแบบชนิดใดมีหัวที่เลื่อนไปตามบรรทัดเหล็กยาว 12 นิ้วและล็อกได้ทุกตำแหน่ง ใช้ขีดเส้นได้ทั้งมุม 90 องศาและ 45 องศา",
+  "c": [
+   "Framing square",
+   "Marking gauge",
+   "Dividers",
+   "Combination square"
+  ],
+  "ct": [
+   "ฉากเหล็กช่างไม้ (framing square)",
+   "ขอขีดไม้ (marking gauge)",
+   "วงเวียนเหล็ก (dividers)",
+   "ฉากผสม (combination square)"
+  ],
+  "a": 3,
+  "e": "ฉากผสม (combination square) มีหัวเลื่อนได้ ด้านหนึ่งทำมุม 90° อีกด้าน 45° จึงใช้ได้หลายงานสมชื่อ combination ส่วนฉากเหล็กช่างไม้ (framing square) เป็นเหล็กชิ้นเดียว ไม่มีส่วนเลื่อน"
+ },
+ {
+  "id": "w-si1-007",
+  "cat": "SI",
+  "q": "A carpenter wants to copy the angle of an existing sloped roof edge and transfer it to a new board. Which tool, with a pivoting blade locked by a wing nut, is made for this?",
+  "qt": "ช่างไม้ต้องการลอกมุมเอียงของขอบหลังคาเดิมไปถ่ายลงบนไม้แผ่นใหม่ เครื่องมือใดที่มีใบหมุนปรับได้และล็อกด้วยน็อตหางปลา ทำมาเพื่องานนี้",
+  "c": [
+   "Sliding T-bevel",
+   "Try square",
+   "Spirit level",
+   "Plumb bob"
+  ],
+  "ct": [
+   "ฉากเป็น (sliding T-bevel)",
+   "ฉากตาย (try square)",
+   "ระดับน้ำ (spirit level)",
+   "ลูกดิ่ง (plumb bob)"
+  ],
+  "a": 0,
+  "e": "ฉากเป็น (sliding T-bevel) ปรับใบได้ทุกมุมแล้วล็อกไว้ จึงใช้ลอกและถ่ายมุมที่ไม่ใช่ 90° ส่วนฉากตาย (try square) ตายตัวที่ 90° อย่างเดียว ชื่อไทยช่วยจำ: ฉาก 'เป็น' ขยับได้ ฉาก 'ตาย' ขยับไม่ได้"
+ },
+ {
+  "id": "w-si1-008",
+  "cat": "SI",
+  "q": "A woodworker needs to scribe a line exactly 3/8 inch from the edge of a board, running parallel to that edge for its full length. Which tool does this best?",
+  "qt": "ช่างไม้ต้องขีดเส้นให้ห่างจากขอบไม้ 3/8 นิ้วพอดี และขนานกับขอบนั้นตลอดความยาว เครื่องมือใดทำงานนี้ได้ดีที่สุด",
+  "c": [
+   "Protractor",
+   "Marking gauge",
+   "Inside calipers",
+   "Plumb bob"
+  ],
+  "ct": [
+   "ไม้โปรแทรกเตอร์ (protractor)",
+   "ขอขีดไม้ (marking gauge)",
+   "วงเวียนวัดใน (inside calipers)",
+   "ลูกดิ่ง (plumb bob)"
+  ],
+  "a": 1,
+  "e": "ขอขีดไม้ (marking gauge) มีตัวประกบที่ไถลไปตามขอบไม้และมีเข็มขีดเส้นในระยะที่ตั้งไว้ เส้นจึงขนานกับขอบเสมอ ส่วนไม้โปรแทรกเตอร์ (protractor) ใช้วัดมุมเป็นองศา ไม่ได้ใช้ขีดเส้นขนาน"
+ },
+ {
+  "id": "w-si1-009",
+  "cat": "SI",
+  "q": "Which tool has two straight, sharply pointed steel legs joined at the top and is used to scribe circles on metal or to step off equal distances along a line?",
+  "qt": "เครื่องมือใดมีขาเหล็กตรงปลายแหลมสองขาต่อกันที่ด้านบน ใช้ขีดวงกลมบนโลหะ หรือแบ่งระยะเท่า ๆ กันไปตามเส้น",
+  "c": [
+   "Outside calipers",
+   "Micrometer",
+   "Dividers",
+   "Feeler gauge"
+  ],
+  "ct": [
+   "วงเวียนวัดนอก (outside calipers)",
+   "ไมโครมิเตอร์ (micrometer)",
+   "วงเวียนเหล็ก (dividers)",
+   "ฟิลเลอร์เกจ (feeler gauge)"
+  ],
+  "a": 2,
+  "e": "วงเวียนเหล็ก (dividers) มีขาตรงปลายแหลมทั้งสองข้าง ใช้ขีดวงกลมและแบ่ง (divide) ระยะ ส่วนวงเวียนวัดนอก (outside calipers) มีขาโค้งงุ้มเข้าหากัน ใช้คร่อมวัดขนาดภายนอกของชิ้นงาน"
+ },
+ {
+  "id": "w-si1-010",
+  "cat": "SI",
+  "q": "Which tool is used to measure or lay out an angle in degrees?",
+  "qt": "เครื่องมือใดใช้วัดหรือวางแบบมุมเป็นหน่วยองศา",
+  "c": [
+   "Depth gauge",
+   "Chalk line",
+   "Wire gauge",
+   "Protractor"
+  ],
+  "ct": [
+   "เกจวัดความลึก (depth gauge)",
+   "บักเต้า (chalk line)",
+   "เกจวัดขนาดลวด (wire gauge)",
+   "ไม้โปรแทรกเตอร์ (protractor)"
+  ],
+  "a": 3,
+  "e": "ไม้โปรแทรกเตอร์ (protractor) มีสเกลองศา 0–180° ใช้วัดและกำหนดมุม ส่วนเกจวัดความลึก (depth gauge) ใช้วัดว่ารูหรือร่องลึกเท่าใด ไม่เกี่ยวกับมุม"
+ },
+ {
+  "id": "w-si1-011",
+  "cat": "SI",
+  "q": "A measuring tool has two legs that curve inward toward each other so they can span the outside of a round bar. It has no scale of its own; the gap is checked against a steel rule. What is it?",
+  "qt": "เครื่องมือวัดชนิดหนึ่งมีขาสองข้างโค้งงุ้มเข้าหากันเพื่อคร่อมด้านนอกของเหล็กเพลากลม ตัวมันเองไม่มีสเกล ต้องนำระยะห่างของขาไปเทียบกับบรรทัดเหล็ก เครื่องมือนี้คืออะไร",
+  "c": [
+   "Outside calipers",
+   "Inside calipers",
+   "Dividers",
+   "Thread pitch gauge"
+  ],
+  "ct": [
+   "วงเวียนวัดนอก (outside calipers)",
+   "วงเวียนวัดใน (inside calipers)",
+   "วงเวียนเหล็ก (dividers)",
+   "หวีวัดเกลียว (thread pitch gauge)"
+  ],
+  "a": 0,
+  "e": "วงเวียนวัดนอก (outside calipers) ขาโค้งเข้าหากันเพื่อคร่อมวัดขนาดภายนอก ส่วนวงเวียนวัดใน (inside calipers) ปลายขางอออกด้านนอกเพื่อวัดความกว้างของรู จำว่า ขางุ้มเข้า = วัดนอก, ขาบานออก = วัดใน"
+ },
+ {
+  "id": "w-si1-012",
+  "cat": "SI",
+  "q": "Which tool would be used to transfer the diameter of a drilled hole to a steel rule so the hole's size can be read?",
+  "qt": "ควรใช้เครื่องมือใดถ่ายขนาดเส้นผ่านศูนย์กลางของรูที่เจาะไว้ ไปเทียบกับบรรทัดเหล็กเพื่ออ่านขนาดรู",
+  "c": [
+   "Outside calipers",
+   "Inside calipers",
+   "Marking gauge",
+   "Combination square"
+  ],
+  "ct": [
+   "วงเวียนวัดนอก (outside calipers)",
+   "วงเวียนวัดใน (inside calipers)",
+   "ขอขีดไม้ (marking gauge)",
+   "ฉากผสม (combination square)"
+  ],
+  "a": 1,
+  "e": "วงเวียนวัดใน (inside calipers) มีปลายขางอออก สอดเข้าไปในรูแล้วกางให้แตะผนังรู จากนั้นนำไปเทียบบรรทัด ส่วนวงเวียนวัดนอก (outside calipers) ใช้คร่อมวัดด้านนอกของเพลาหรือท่อ"
+ },
+ {
+  "id": "w-si1-013",
+  "cat": "SI",
+  "q": "A single sliding measuring instrument has large jaws, a pair of small upper jaws, and a thin rod that extends from its end. Which three kinds of measurements can it take?",
+  "qt": "เครื่องมือวัดแบบเลื่อนตัวหนึ่งมีปากวัดใหญ่ มีปากวัดเล็กคู่บน และมีก้านบางยื่นออกจากปลาย เครื่องมือนี้วัดขนาดสามแบบใดได้",
+  "c": [
+   "Angle, level, and plumb",
+   "Torque, pressure, and speed",
+   "Outside, inside, and depth",
+   "Thread pitch, wire size, and gap"
+  ],
+  "ct": [
+   "มุม ระดับ และแนวดิ่ง",
+   "แรงบิด ความดัน และความเร็ว",
+   "ขนาดนอก ขนาดใน และความลึก",
+   "ระยะพิตช์เกลียว ขนาดลวด และระยะห่าง"
+  ],
+  "a": 2,
+  "e": "เครื่องมือนี้คือเวอร์เนียร์คาลิปเปอร์ (vernier/slide caliper) ปากใหญ่วัดนอก ปากเล็กวัดใน ก้านท้ายวัดความลึก ครบในตัวเดียว ส่วนระยะพิตช์เกลียวต้องใช้หวีวัดเกลียว (thread pitch gauge) ซึ่งเป็นเครื่องมือคนละชนิด"
+ },
+ {
+  "id": "w-si1-014",
+  "cat": "SI",
+  "q": "A machinist has drilled a blind hole (one that does not go all the way through) and must confirm how far down it goes. Which tool is intended for this?",
+  "qt": "ช่างกลึงเจาะรูตัน (รูที่ไม่ทะลุ) ไว้ และต้องตรวจว่ารูลงไปลึกเท่าใด เครื่องมือใดทำมาสำหรับงานนี้",
+  "c": [
+   "Feeler gauge",
+   "Thread pitch gauge",
+   "Outside calipers",
+   "Depth gauge"
+  ],
+  "ct": [
+   "ฟิลเลอร์เกจ (feeler gauge)",
+   "หวีวัดเกลียว (thread pitch gauge)",
+   "วงเวียนวัดนอก (outside calipers)",
+   "เกจวัดความลึก (depth gauge)"
+  ],
+  "a": 3,
+  "e": "เกจวัดความลึก (depth gauge) มีฐานวางคร่อมปากรูและมีก้านเลื่อนลงไปแตะก้นรู จึงอ่านความลึกได้ ส่วนฟิลเลอร์เกจ (feeler gauge) เป็นแผ่นเหล็กบาง ๆ ใช้วัดระยะห่างแคบ ๆ ระหว่างชิ้นส่วนสองชิ้น"
+ },
+ {
+  "id": "w-si1-015",
+  "cat": "SI",
+  "q": "A technician has a bolt of unknown thread and needs to know how many threads per inch it has. Which tool, made of a set of thin toothed blades, gives this information?",
+  "qt": "ช่างมีสลักเกลียวที่ไม่ทราบชนิดเกลียว และต้องการรู้ว่ามีกี่เกลียวต่อนิ้ว เครื่องมือใดซึ่งเป็นชุดใบเหล็กบางมีฟันหยัก ใช้หาค่านี้ได้",
+  "c": [
+   "Thread pitch gauge",
+   "Feeler gauge",
+   "Wire gauge",
+   "Micrometer"
+  ],
+  "ct": [
+   "หวีวัดเกลียว (thread pitch gauge)",
+   "ฟิลเลอร์เกจ (feeler gauge)",
+   "เกจวัดขนาดลวด (wire gauge)",
+   "ไมโครมิเตอร์ (micrometer)"
+  ],
+  "a": 0,
+  "e": "หวีวัดเกลียว (thread pitch gauge) แต่ละใบมีฟันตามจำนวนเกลียวต่อนิ้ว เอาไปทาบกับเกลียวจนฟันลงร่องพอดีก็อ่านค่าได้ ส่วนฟิลเลอร์เกจ (feeler gauge) หน้าตาเป็นชุดใบเหล็กคล้ายกันแต่ใบเรียบไม่มีฟัน ใช้วัดระยะห่าง"
+ },
+ {
+  "id": "w-si1-016",
+  "cat": "SI",
+  "q": "The metal hook on the end of a steel tape measure is riveted loosely so that it slides in and out slightly. Why is it made this way?",
+  "qt": "ขอเกี่ยวโลหะที่ปลายตลับเมตร (tape measure) ถูกย้ำหมุดไว้หลวม ๆ ให้ขยับเข้าออกได้เล็กน้อย เหตุใดจึงทำแบบนี้",
+  "c": [
+   "So the tape retracts into the case faster",
+   "So the hook can be removed for sharpening",
+   "So the hook's own thickness is allowed for in both inside and outside measurements",
+   "So the tape can measure angles as well as lengths"
+  ],
+  "ct": [
+   "เพื่อให้สายวัดม้วนกลับเข้าตลับเร็วขึ้น",
+   "เพื่อให้ถอดขอเกี่ยวออกไปลับคมได้",
+   "เพื่อชดเชยความหนาของขอเกี่ยวเอง ทั้งตอนวัดแบบดันชน (วัดใน) และแบบเกี่ยวดึง (วัดนอก)",
+   "เพื่อให้ตลับเมตรวัดมุมได้ด้วย"
+  ],
+  "a": 2,
+  "e": "ขอเกี่ยวของตลับเมตร (tape measure) ขยับได้เท่ากับความหนาของตัวมันเอง เวลาดันชนผนังขอจะหดเข้า เวลาเกี่ยวขอบแล้วดึงขอจะยืดออก ค่าที่อ่านจึงตรงทั้งสองแบบ ขอที่หลวมจึงไม่ใช่ของเสีย อย่าไปย้ำให้แน่น"
+ },
+ {
+  "id": "w-si1-017",
+  "cat": "SI",
+  "q": "Before driving a small wood screw by hand, a carpenter pushes a sharply pointed steel tool with a round handle into the wood to make a starting hole. This tool is",
+  "qt": "ก่อนขันสกรูไม้ตัวเล็กด้วยมือ ช่างไม้กดเครื่องมือเหล็กปลายแหลมที่มีด้ามกลมลงในเนื้อไม้เพื่อทำรูนำ เครื่องมือนี้คือ",
+  "c": [
+   "a scratch awl",
+   "a nail set",
+   "a pin punch",
+   "a countersink"
+  ],
+  "ct": [
+   "เหล็กหมาด (scratch awl)",
+   "เหล็กส่งหัวตะปู (nail set)",
+   "เหล็กตอกสลัก (pin punch)",
+   "ดอกผายปากรู (countersink)"
+  ],
+  "a": 0,
+  "e": "เหล็กหมาด (scratch awl) ปลายแหลมเหมือนเข็มใหญ่ ใช้ขีดเส้นบนไม้และจิ้มรูนำให้สกรู ส่วนเหล็กส่งหัวตะปู (nail set) ปลายทู่ ใช้ตอกส่งหัวตะปูให้จมต่ำกว่าผิวไม้"
+ },
+ {
+  "id": "w-si1-018",
+  "cat": "SI",
+  "q": "An electrician must cut a small rectangular opening for an outlet box in the middle of an installed drywall panel, using only a hand tool. Which saw, with a narrow tapered blade ending in a point, is best?",
+  "qt": "ช่างไฟต้องตัดช่องสี่เหลี่ยมเล็ก ๆ สำหรับกล่องปลั๊กไฟตรงกลางแผ่นยิปซัมที่ติดตั้งแล้ว โดยใช้เครื่องมือมือเท่านั้น ควรใช้เลื่อยชนิดใดซึ่งมีใบแคบเรียวไปจนปลายแหลม",
+  "c": [
+   "Backsaw",
+   "Keyhole saw",
+   "Rip saw",
+   "Hacksaw"
+  ],
+  "ct": [
+   "เลื่อยสันแข็ง (backsaw)",
+   "เลื่อยหางหนู (keyhole saw)",
+   "เลื่อยโกรก (rip saw)",
+   "เลื่อยตัดเหล็ก (hacksaw)"
+  ],
+  "a": 1,
+  "e": "เลื่อยหางหนู (keyhole saw) ใบแคบเรียวปลายแหลม แทงเข้าไปเริ่มตัดกลางแผ่นได้โดยไม่ต้องเริ่มจากขอบ ส่วนเลื่อยสันแข็ง (backsaw) มีสันเหล็กด้านบน จึงตัดได้แค่จากขอบชิ้นงานและใช้ตัดตรงอย่างแม่นยำ"
+ },
+ {
+  "id": "w-si1-019",
+  "cat": "SI",
+  "q": "A finish carpenter is installing crown molding and must make many precise 45-degree cuts across narrow trim boards. Which power saw, whose blade pivots down onto the work and swivels to a set angle, is the best choice?",
+  "qt": "ช่างไม้ตกแต่งกำลังติดบัวฝ้า และต้องตัดไม้บัวแผ่นแคบเป็นมุม 45 องศาอย่างแม่นยำจำนวนมาก ควรใช้เลื่อยไฟฟ้าชนิดใดซึ่งใบเลื่อยกดลงบนชิ้นงานและหมุนตั้งมุมได้",
+  "c": [
+   "Band saw",
+   "Reciprocating saw",
+   "Miter saw",
+   "Jigsaw"
+  ],
+  "ct": [
+   "เลื่อยสายพาน (band saw)",
+   "เลื่อยชัก (reciprocating saw)",
+   "เลื่อยองศา (miter saw)",
+   "เลื่อยจิ๊กซอว์ (jigsaw)"
+  ],
+  "a": 2,
+  "e": "เลื่อยองศา (miter saw) ตั้งมุมแล้วกดตัดขวางไม้ได้เร็วและแม่นยำ เหมาะกับงานบัวและคิ้ว ส่วนเลื่อยจิ๊กซอว์ (jigsaw) ใช้ตัดเส้นโค้ง ตัดมุมให้เที่ยงตรงซ้ำ ๆ ได้ยาก คำว่า miter หมายถึงรอยต่อเข้ามุม 45°"
+ },
+ {
+  "id": "w-si1-020",
+  "cat": "SI",
+  "q": "A woodworker must cut an 8-foot-long board lengthwise into two narrower strips of exactly equal width. Which stationary power tool, used with its adjustable fence, is best suited for this?",
+  "qt": "ช่างไม้ต้องผ่าไม้กระดานยาว 8 ฟุตตามแนวยาวให้เป็นไม้สองเส้นที่กว้างเท่ากันพอดี เครื่องมือไฟฟ้าแบบตั้งพื้นชนิดใด เมื่อใช้คู่กับรั้วนำตัด (fence) ที่ปรับได้ เหมาะกับงานนี้ที่สุด",
+  "c": [
+   "Drill press",
+   "Wood lathe",
+   "Bench grinder",
+   "Table saw"
+  ],
+  "ct": [
+   "สว่านแท่น (drill press)",
+   "เครื่องกลึงไม้ (wood lathe)",
+   "หินเจียรตั้งโต๊ะ (bench grinder)",
+   "โต๊ะเลื่อยวงเดือน (table saw)"
+  ],
+  "a": 3,
+  "e": "โต๊ะเลื่อยวงเดือน (table saw) มีใบเลื่อยโผล่ขึ้นจากโต๊ะและมีรั้วนำตัด (rip fence) คุมความกว้าง จึงผ่าไม้ตามยาวได้ตรงและเท่ากันตลอด ส่วนเครื่องกลึงไม้ (wood lathe) ใช้ทำชิ้นงานทรงกลมอย่างขาโต๊ะ ไม่ได้ใช้ผ่าไม้"
+ },
+ {
+  "id": "w-si1-021",
+  "cat": "SI",
+  "q": "Which stationary power saw uses a thin, flexible blade in the form of a continuous loop running over two wheels, and is well suited to cutting curves in thick wood?",
+  "qt": "เลื่อยไฟฟ้าแบบตั้งพื้นชนิดใดใช้ใบเลื่อยบางอ่อนตัวได้ที่เป็นวงต่อเนื่องวิ่งรอบล้อสองล้อ และเหมาะกับการตัดเส้นโค้งในไม้หนา",
+  "c": [
+   "Band saw",
+   "Table saw",
+   "Miter saw",
+   "Circular saw"
+  ],
+  "ct": [
+   "เลื่อยสายพาน (band saw)",
+   "โต๊ะเลื่อยวงเดือน (table saw)",
+   "เลื่อยองศา (miter saw)",
+   "เลื่อยวงเดือน (circular saw)"
+  ],
+  "a": 0,
+  "e": "เลื่อยสายพาน (band saw) ใช้ใบเป็นแถบวง (band) วิ่งรอบล้อ ใบแคบจึงเลี้ยวตัดโค้งในไม้หนาได้ ส่วนโต๊ะเลื่อยวงเดือน (table saw) ใช้ใบจานกลมแข็ง ตัดได้เฉพาะแนวตรง"
+ },
+ {
+  "id": "w-si1-022",
+  "cat": "SI",
+  "q": "A remodeling crew needs to cut out an old window frame, slicing through wood that still has nails in it. Which portable power saw, with a long straight blade that moves back and forth, is the usual choice for this rough demolition work?",
+  "qt": "ทีมปรับปรุงบ้านต้องตัดวงกบหน้าต่างเก่าออก โดยต้องตัดผ่านไม้ที่ยังมีตะปูฝังอยู่ เลื่อยไฟฟ้าแบบมือถือชนิดใดซึ่งมีใบตรงยาวเคลื่อนที่เดินหน้าถอยหลัง มักใช้กับงานรื้อถอนหยาบ ๆ แบบนี้",
+  "c": [
+   "Router",
+   "Reciprocating saw",
+   "Miter saw",
+   "Coping saw"
+  ],
+  "ct": [
+   "เร้าเตอร์ (router)",
+   "เลื่อยชัก (reciprocating saw)",
+   "เลื่อยองศา (miter saw)",
+   "เลื่อยฉลุ (coping saw)"
+  ],
+  "a": 1,
+  "e": "เลื่อยชัก (reciprocating saw) ใบยื่นออกด้านหน้า ชักเข้าออก เปลี่ยนใบตัดได้ทั้งไม้และโลหะ จึงเหมาะกับงานรื้อ ส่วนเลื่อยองศา (miter saw) เป็นเลื่อยงานละเอียดสำหรับตัดไม้เข้ามุม ไม่ใช่งานรื้อ คำว่า reciprocate แปลว่าเคลื่อนไปกลับ"
+ },
+ {
+  "id": "w-si1-023",
+  "cat": "SI",
+  "q": "When setting the cutting depth of a portable circular saw before cutting a sheet of plywood, how far should the blade extend below the bottom of the sheet?",
+  "qt": "เมื่อตั้งความลึกของเลื่อยวงเดือนมือถือ (circular saw) ก่อนตัดไม้อัดแผ่น ควรให้ใบเลื่อยโผล่ต่ำกว่าด้านล่างของแผ่นไม้เท่าใด",
+  "c": [
+   "It should not reach the bottom at all",
+   "As far as the saw will allow",
+   "About 1/4 inch",
+   "About 2 inches"
+  ],
+  "ct": [
+   "ไม่ควรถึงด้านล่างของแผ่นเลย",
+   "ลึกที่สุดเท่าที่เลื่อยจะปรับได้",
+   "ประมาณ 1/4 นิ้ว",
+   "ประมาณ 2 นิ้ว"
+  ],
+  "a": 2,
+  "e": "ควรตั้งให้ใบเลื่อยวงเดือน (circular saw) โผล่พ้นชิ้นงานแค่ราว 1/4 นิ้ว หรือประมาณหนึ่งซี่ฟัน จะตัดได้เรียบและลดโอกาสเลื่อยดีดกลับ การตั้งลึกสุดทำให้ใบโผล่มากเกินจำเป็นและอันตรายกว่า"
+ },
+ {
+  "id": "w-si1-024",
+  "cat": "SI",
+  "q": "Which power tool spins a shaped cutter at very high speed and is used to round over the edge of a tabletop or cut a decorative groove in a cabinet door?",
+  "qt": "เครื่องมือไฟฟ้าชนิดใดหมุนดอกกัดที่มีรูปทรงด้วยความเร็วสูงมาก ใช้ลบมุมขอบหน้าโต๊ะให้มน หรือเซาะร่องลวดลายบนบานตู้",
+  "c": [
+   "Belt sander",
+   "Jigsaw",
+   "Drill press",
+   "Router"
+  ],
+  "ct": [
+   "เครื่องขัดกระดาษทรายสายพาน (belt sander)",
+   "เลื่อยจิ๊กซอว์ (jigsaw)",
+   "สว่านแท่น (drill press)",
+   "เร้าเตอร์ (router)"
+  ],
+  "a": 3,
+  "e": "เร้าเตอร์ (router) ใช้ดอกกัดหลายรูปทรงสำหรับทำขอบ เซาะร่อง และทำลวดลายบนไม้ ส่วนเครื่องขัดกระดาษทรายสายพาน (belt sander) ทำได้แค่ขัดผิวให้เรียบ สร้างขอบเป็นรูปทรงไม่ได้ ระวังสับสน: router ในงานช่างไม่ใช่เราเตอร์อินเทอร์เน็ต"
+ },
+ {
+  "id": "w-si1-025",
+  "cat": "SI",
+  "q": "On which machine does the workpiece itself spin while a cutting tool is held against it to produce a round shape such as a chair leg or a baseball bat?",
+  "qt": "เครื่องจักรชนิดใดที่ตัวชิ้นงานเป็นฝ่ายหมุน แล้วนำเครื่องมือตัดเข้าไปแตะเพื่อทำรูปทรงกลม เช่น ขาเก้าอี้หรือไม้เบสบอล",
+  "c": [
+   "Lathe",
+   "Router",
+   "Band saw",
+   "Drill press"
+  ],
+  "ct": [
+   "เครื่องกลึง (lathe)",
+   "เร้าเตอร์ (router)",
+   "เลื่อยสายพาน (band saw)",
+   "สว่านแท่น (drill press)"
+  ],
+  "a": 0,
+  "e": "เครื่องกลึง (lathe) ต่างจากเครื่องอื่นตรงที่ชิ้นงานหมุน ส่วนเครื่องมือตัดอยู่กับที่ จึงได้ชิ้นงานทรงกระบอก ในสว่านแท่น (drill press) ตัวดอกสว่านเป็นฝ่ายหมุนและชิ้นงานอยู่นิ่ง"
+ },
+ {
+  "id": "w-si1-026",
+  "cat": "SI",
+  "q": "A machinist must drill a row of holes in a steel bracket, each exactly perpendicular to the surface and all to the same depth. Which tool gives the most accurate results?",
+  "qt": "ช่างต้องเจาะรูเรียงเป็นแถวบนฉากยึดเหล็ก ทุกรูต้องตั้งฉากกับผิวงานพอดีและลึกเท่ากันทั้งหมด เครื่องมือใดให้ผลแม่นยำที่สุด",
+  "c": [
+   "Hand brace",
+   "Drill press",
+   "Portable electric drill",
+   "Router"
+  ],
+  "ct": [
+   "สว่านข้อเสือ (brace)",
+   "สว่านแท่น (drill press)",
+   "สว่านไฟฟ้ามือถือ (portable electric drill)",
+   "เร้าเตอร์ (router)"
+  ],
+  "a": 1,
+  "e": "สว่านแท่น (drill press) ยึดอยู่กับเสา หัวเจาะเคลื่อนขึ้นลงเป็นแนวดิ่งและมีตัวหยุดตั้งความลึก รูจึงตั้งฉากและลึกเท่ากันทุกครั้ง ส่วนสว่านไฟฟ้ามือถือ (portable electric drill) พกสะดวกแต่ต้องเล็งมุมเอง จึงเอียงได้ง่าย"
+ },
+ {
+  "id": "w-si1-027",
+  "cat": "SI",
+  "q": "A welder wants to grind down a rough weld bead on a steel gate that is already installed outdoors. Which power tool is most practical?",
+  "qt": "ช่างเชื่อมต้องการเจียรแนวเชื่อมที่ขรุขระบนประตูรั้วเหล็กซึ่งติดตั้งอยู่กลางแจ้งแล้ว เครื่องมือไฟฟ้าใดใช้งานได้เหมาะที่สุด",
+  "c": [
+   "Bench grinder",
+   "Orbital sander",
+   "Portable angle grinder",
+   "Wood lathe"
+  ],
+  "ct": [
+   "หินเจียรตั้งโต๊ะ (bench grinder)",
+   "เครื่องขัดกระดาษทรายแบบสั่น (orbital sander)",
+   "เครื่องเจียรมือ (angle grinder)",
+   "เครื่องกลึงไม้ (wood lathe)"
+  ],
+  "a": 2,
+  "e": "เครื่องเจียรมือ (angle grinder) หรือที่ช่างไทยเรียก 'ลูกหมู' ถือไปเจียรที่หน้างานได้ ส่วนหินเจียรตั้งโต๊ะ (bench grinder) ยึดอยู่กับโต๊ะ ต้องเอาชิ้นงานมาหา จึงใช้กับประตูที่ติดตั้งแล้วไม่ได้"
+ },
+ {
+  "id": "w-si1-028",
+  "cat": "SI",
+  "q": "A worker needs to remove a thick layer of old finish from a large, flat hardwood floor board as quickly as possible. Which power sander removes material fastest?",
+  "qt": "คนงานต้องขัดชั้นสีเคลือบเก่าหนา ๆ ออกจากแผ่นไม้พื้นเนื้อแข็งขนาดใหญ่ที่เรียบ ให้เร็วที่สุด เครื่องขัดไฟฟ้าชนิดใดขัดเนื้อออกได้เร็วที่สุด",
+  "c": [
+   "Orbital finishing sander",
+   "Detail sander",
+   "Hand sanding block",
+   "Belt sander"
+  ],
+  "ct": [
+   "เครื่องขัดกระดาษทรายแบบสั่น (orbital finishing sander)",
+   "เครื่องขัดซอกมุม (detail sander)",
+   "แท่นขัดกระดาษทรายมือ (hand sanding block)",
+   "เครื่องขัดกระดาษทรายสายพาน (belt sander)"
+  ],
+  "a": 3,
+  "e": "เครื่องขัดกระดาษทรายสายพาน (belt sander) ใช้กระดาษทรายเป็นวงวิ่งทางเดียวต่อเนื่อง จึงกินเนื้อเร็วที่สุด เหมาะกับงานขัดหยาบ ส่วนเครื่องขัดแบบสั่น (orbital finishing sander) กินเนื้อช้า ใช้ขัดละเอียดขั้นสุดท้าย"
+ },
+ {
+  "id": "w-si1-029",
+  "cat": "SI",
+  "q": "After rough sanding, a cabinetmaker wants a very smooth surface on a cabinet door just before applying varnish. Which power sander, whose pad moves in tiny circles, is the proper choice?",
+  "qt": "หลังขัดหยาบแล้ว ช่างทำตู้ต้องการผิวบานตู้ที่เรียบมากก่อนทาวานิช เครื่องขัดไฟฟ้าชนิดใดซึ่งแป้นขัดเคลื่อนเป็นวงเล็ก ๆ เป็นตัวเลือกที่ถูกต้อง",
+  "c": [
+   "Orbital finishing sander",
+   "Belt sander",
+   "Angle grinder",
+   "Bench grinder"
+  ],
+  "ct": [
+   "เครื่องขัดกระดาษทรายแบบสั่น (orbital finishing sander)",
+   "เครื่องขัดกระดาษทรายสายพาน (belt sander)",
+   "เครื่องเจียรมือ (angle grinder)",
+   "หินเจียรตั้งโต๊ะ (bench grinder)"
+  ],
+  "a": 0,
+  "e": "เครื่องขัดแบบสั่น (orbital finishing sander) แป้นสั่นเป็นวงเล็ก ๆ กินเนื้อน้อย ให้ผิวเนียนพร้อมทำสี ส่วนเครื่องขัดสายพาน (belt sander) แรงเกินไปสำหรับงานเก็บผิว อาจขัดจนเป็นร่อง"
+ },
+ {
+  "id": "w-si1-030",
+  "cat": "SI",
+  "q": "Compared with a sheet of 80-grit sandpaper, a sheet of 220-grit sandpaper has",
+  "qt": "เมื่อเทียบกับกระดาษทราย (sandpaper) เบอร์ 80 กระดาษทรายเบอร์ 220 จะมี",
+  "c": [
+   "larger abrasive particles and cuts faster",
+   "smaller abrasive particles and leaves a smoother surface",
+   "the same particles but a thicker paper backing",
+   "particles made only for sanding metal"
+  ],
+  "ct": [
+   "เม็ดทรายใหญ่กว่าและขัดกินเนื้อเร็วกว่า",
+   "เม็ดทรายเล็กกว่าและให้ผิวเรียบกว่า",
+   "เม็ดทรายเท่ากันแต่กระดาษรองหนากว่า",
+   "เม็ดทรายที่ทำมาสำหรับขัดโลหะเท่านั้น"
+  ],
+  "a": 1,
+  "e": "เบอร์กระดาษทราย (grit) ยิ่งมาก เม็ดทรายยิ่งเล็กและผิวยิ่งเรียบ เบอร์น้อยอย่าง 80 เม็ดหยาบ ใช้ขัดกินเนื้อเร็ว ลำดับการขัดจึงเริ่มจากเบอร์น้อยไปเบอร์มาก จำว่า 'เลขมาก = ละเอียดมาก'"
+ },
+ {
+  "id": "w-si1-031",
+  "cat": "SI",
+  "q": "Which hand tool is a thin, flat rectangle of hardened steel whose edge is pushed or pulled across hardwood to remove very fine shavings and leave a smooth surface?",
+  "qt": "เครื่องมือมือชนิดใดเป็นแผ่นเหล็กชุบแข็งบาง ๆ รูปสี่เหลี่ยมผืนผ้า ใช้ขอบดันหรือลากไปบนไม้เนื้อแข็งเพื่อขูดขี้กบบางมากออกและทำให้ผิวเรียบ",
+  "c": [
+   "Wood rasp",
+   "Cold chisel",
+   "Cabinet scraper",
+   "Putty knife"
+  ],
+  "ct": [
+   "บุ้ง (wood rasp)",
+   "สกัดเหล็ก (cold chisel)",
+   "เหล็กขูดไม้ (cabinet scraper)",
+   "เกรียงโป๊ว (putty knife)"
+  ],
+  "a": 2,
+  "e": "เหล็กขูดไม้ (cabinet scraper) เป็นแผ่นเหล็กบางที่ขอบมีคมเล็ก ๆ ขูดผิวไม้ได้ละเอียดกว่ากบ ส่วนบุ้ง (wood rasp) มีฟันหยาบ กินเนื้อไม้เร็วและทิ้งผิวหยาบ ตรงข้ามกับงานเก็บผิว"
+ },
+ {
+  "id": "w-si1-032",
+  "cat": "SI",
+  "q": "Which plane is small enough to be held in one hand and is especially suited to trimming the end grain of a board?",
+  "qt": "กบไสไม้ (plane) ชนิดใดเล็กพอจะจับด้วยมือเดียว และเหมาะเป็นพิเศษกับการไสแต่งหัวไม้ (end grain)",
+  "c": [
+   "Jointer plane",
+   "Jack plane",
+   "Fore plane",
+   "Block plane"
+  ],
+  "ct": [
+   "กบบรรทัดยาว (jointer plane)",
+   "กบล้างกลาง (jack plane)",
+   "กบผิวยาว (fore plane)",
+   "กบบล็อกขนาดเล็ก (block plane)"
+  ],
+  "a": 3,
+  "e": "กบบล็อก (block plane) ตัวสั้น จับมือเดียว ใบตั้งมุมต่ำ จึงตัดเสี้ยนหัวไม้ได้เรียบ ส่วนกบบรรทัดยาว (jointer plane) เป็นกบที่ยาวที่สุด ต้องจับสองมือ ใช้ไสขอบไม้ยาว ๆ ให้ตรง"
+ },
+ {
+  "id": "w-si1-033",
+  "cat": "SI",
+  "q": "Two long boards will be glued edge to edge, so each edge must first be made perfectly straight along its whole length. Which hand plane is best for this?",
+  "qt": "จะนำไม้กระดานยาวสองแผ่นมาทากาวต่อขอบชนขอบ จึงต้องไสขอบแต่ละแผ่นให้ตรงสนิทตลอดความยาวก่อน ควรใช้กบไสไม้มือ (hand plane) ชนิดใด",
+  "c": [
+   "Jointer plane",
+   "Block plane",
+   "Cabinet scraper",
+   "Wood rasp"
+  ],
+  "ct": [
+   "กบบรรทัดยาว (jointer plane)",
+   "กบบล็อกขนาดเล็ก (block plane)",
+   "เหล็กขูดไม้ (cabinet scraper)",
+   "บุ้ง (wood rasp)"
+  ],
+  "a": 0,
+  "e": "กบบรรทัดยาว (jointer plane) มีท้องกบยาวมาก จึงพาดข้ามส่วนที่เป็นแอ่งและไสเฉพาะส่วนที่นูน ทำให้ขอบตรงตลอดแนว ส่วนกบบล็อก (block plane) ตัวสั้น จะไสตามคลื่นของขอบไม้ไปด้วย ขอบจึงไม่ตรง"
+ },
+ {
+  "id": "w-si1-034",
+  "cat": "SI",
+  "q": "A file whose face has a single set of parallel diagonal teeth, with no second set crossing them, is called a",
+  "qt": "ตะไบที่หน้าตะไบมีฟันเฉียงขนานกันเพียงชุดเดียว ไม่มีฟันอีกชุดตัดขวาง เรียกว่า",
+  "c": [
+   "double-cut file",
+   "single-cut file",
+   "wood rasp",
+   "half-round file"
+  ],
+  "ct": [
+   "ตะไบลายตัดคู่ (double-cut file)",
+   "ตะไบลายเดี่ยว (single-cut file)",
+   "บุ้ง (wood rasp)",
+   "ตะไบท้องปลิง (half-round file)"
+  ],
+  "a": 1,
+  "e": "ตะไบลายเดี่ยว (single-cut file) มีฟันแนวเดียว กินเนื้อน้อย ให้ผิวเรียบ ใช้เก็บผิวและลับคม ส่วนตะไบลายตัดคู่ (double-cut file) มีฟันสองชุดไขว้กันเป็นตาข้าวหลามตัด กินเนื้อเร็วแต่ผิวหยาบกว่า"
+ },
+ {
+  "id": "w-si1-035",
+  "cat": "SI",
+  "q": "When filing a steel part held in a vise, how should pressure be applied to the file?",
+  "qt": "เมื่อตะไบชิ้นงานเหล็กที่จับอยู่ในปากกา ควรออกแรงกดตะไบ (file) อย่างไร",
+  "c": [
+   "On the return stroke only",
+   "Equally on both strokes",
+   "Only at the very tip of the file",
+   "On the forward stroke only"
+  ],
+  "ct": [
+   "กดเฉพาะจังหวะดึงกลับ",
+   "กดเท่ากันทั้งสองจังหวะ",
+   "กดเฉพาะที่ปลายสุดของตะไบ",
+   "กดเฉพาะจังหวะดันไปข้างหน้า"
+  ],
+  "a": 3,
+  "e": "ฟันตะไบ (file) เอียงไปข้างหน้า จึงตัดเฉพาะตอนดันออก ตอนดึงกลับให้ยกหรือผ่อนแรง ไม่เช่นนั้นฟันจะทื่อเร็ว หลักเดียวกับเลื่อยตัดเหล็ก (hacksaw) ที่ตัดในจังหวะดันเช่นกัน"
+ },
+ {
+  "id": "w-si1-036",
+  "cat": "SI",
+  "q": "A drilled hole in a metal plate must be made slightly larger and kept round using a hand tool. Which file is the right shape for the job?",
+  "qt": "ต้องขยายรูที่เจาะไว้บนแผ่นโลหะให้ใหญ่ขึ้นเล็กน้อยและยังคงกลมอยู่ โดยใช้เครื่องมือมือ ตะไบรูปทรงใดเหมาะกับงานนี้",
+  "c": [
+   "Round (rat-tail) file",
+   "Flat file",
+   "Triangular file",
+   "Square file"
+  ],
+  "ct": [
+   "ตะไบกลมหางหนู (round / rat-tail file)",
+   "ตะไบแบน (flat file)",
+   "ตะไบสามเหลี่ยม (triangular file)",
+   "ตะไบสี่เหลี่ยม (square file)"
+  ],
+  "a": 0,
+  "e": "ตะไบกลม (round file) หรือตะไบหางหนู มีหน้าตัดกลมเรียวเหมือนหางหนู จึงเข้าไปขยายรูกลมได้ ส่วนตะไบสี่เหลี่ยม (square file) ใช้แต่งรูหรือร่องที่เป็นเหลี่ยม เลือกรูปตะไบให้ตรงกับรูปของงาน"
+ },
+ {
+  "id": "w-si1-037",
+  "cat": "SI",
+  "q": "A file is flat on one face and curved on the other. The curved face is intended for",
+  "qt": "ตะไบชนิดหนึ่งมีหน้าหนึ่งแบนและอีกหน้าหนึ่งโค้ง หน้าที่โค้งมีไว้สำหรับ",
+  "c": [
+   "cleaning the teeth of other files",
+   "smoothing concave (inward-curving) surfaces",
+   "cutting threads on a rod",
+   "sharpening the teeth of a handsaw"
+  ],
+  "ct": [
+   "ทำความสะอาดฟันของตะไบอันอื่น",
+   "แต่งผิวโค้งเว้า (ผิวที่โค้งเข้าด้านใน)",
+   "ตัดเกลียวบนเหล็กเส้น",
+   "ลับฟันเลื่อยลันดา"
+  ],
+  "a": 1,
+  "e": "นี่คือตะไบท้องปลิง (half-round file) หน้าโค้งใช้กับผิวเว้าหรือรูขนาดใหญ่ หน้าแบนใช้กับผิวเรียบ ส่วนการลับฟันเลื่อยใช้ตะไบสามเหลี่ยม (triangular file) และการล้างฟันตะไบใช้แปรงตะไบ (file card)"
+ },
+ {
+  "id": "w-si1-038",
+  "cat": "SI",
+  "q": "A maintenance worker has lost the key to a padlock and must cut through its hardened steel shackle. Which long-handled tool, which multiplies hand force through compound leverage, is designed for this?",
+  "qt": "พนักงานซ่อมบำรุงทำกุญแจของแม่กุญแจหาย และต้องตัดห่วงเหล็กชุบแข็งของแม่กุญแจ เครื่องมือด้ามยาวชนิดใดซึ่งทดแรงมือด้วยคานหลายชั้น ออกแบบมาเพื่องานนี้",
+  "c": [
+   "Tin snips",
+   "Diagonal cutting pliers",
+   "Bolt cutters",
+   "Tubing cutter"
+  ],
+  "ct": [
+   "กรรไกรตัดสังกะสี (tin snips)",
+   "คีมตัดปากเฉียง (diagonal cutting pliers)",
+   "กรรไกรตัดเหล็กเส้น (bolt cutters)",
+   "คัตเตอร์ตัดท่อ (tubing cutter)"
+  ],
+  "a": 2,
+  "e": "กรรไกรตัดเหล็กเส้น (bolt cutters) ด้ามยาวและมีจุดหมุนหลายชั้น จึงตัดสลัก โซ่ และห่วงกุญแจเหล็กหนาได้ ส่วนกรรไกรตัดสังกะสี (tin snips) ตัดได้เฉพาะโลหะแผ่นบาง ตัดเหล็กเส้นหนาไม่ได้"
+ },
+ {
+  "id": "w-si1-039",
+  "cat": "SI",
+  "q": "Which tool makes a clean, square cut on copper tubing by being clamped around the tube, rotated, and tightened a little more after each turn?",
+  "qt": "เครื่องมือใดตัดท่อทองแดงได้เรียบและได้ฉาก โดยหนีบรอบท่อ หมุนไปรอบ ๆ แล้วขันให้แน่นขึ้นทีละนิดหลังหมุนแต่ละรอบ",
+  "c": [
+   "Hacksaw",
+   "Pipe wrench",
+   "Bolt cutters",
+   "Tubing cutter"
+  ],
+  "ct": [
+   "เลื่อยตัดเหล็ก (hacksaw)",
+   "ประแจจับท่อ (pipe wrench)",
+   "กรรไกรตัดเหล็กเส้น (bolt cutters)",
+   "คัตเตอร์ตัดท่อ (tubing cutter)"
+  ],
+  "a": 3,
+  "e": "คัตเตอร์ตัดท่อ (tubing cutter) มีล้อคมกดกรีดรอบท่อจนขาด รอยตัดจึงได้ฉากและไม่มีเศษเลื่อย ส่วนเลื่อยตัดเหล็ก (hacksaw) ตัดท่อได้ก็จริง แต่รอยตัดมักเบี้ยวและมีเสี้ยนโลหะ"
+ },
+ {
+  "id": "w-si1-040",
+  "cat": "SI",
+  "q": "To cut a sheet of drywall to size, the usual method is to score the paper face along a straightedge and then snap the sheet along the score. Which tool is used to make the score?",
+  "qt": "การตัดแผ่นยิปซัมให้ได้ขนาด วิธีปกติคือกรีดกระดาษผิวหน้าไปตามไม้บรรทัด แล้วหักแผ่นตามรอยกรีด เครื่องมือใดใช้กรีดรอยนี้",
+  "c": [
+   "Utility knife",
+   "Tin snips",
+   "Wood chisel",
+   "Coping saw"
+  ],
+  "ct": [
+   "มีดคัตเตอร์ (utility knife)",
+   "กรรไกรตัดสังกะสี (tin snips)",
+   "สิ่ว (wood chisel)",
+   "เลื่อยฉลุ (coping saw)"
+  ],
+  "a": 0,
+  "e": "มีดคัตเตอร์ (utility knife) ใบคมเปลี่ยนได้ ใช้กรีดวัสดุบางอย่างยิปซัม กระดาษมุงหลังคา และพรม ส่วนเลื่อยฉลุ (coping saw) ใช้ตัดโค้งละเอียดในไม้บาง ช้าและไม่เหมาะกับการตัดตรงยาว ๆ"
+ },
+ {
+  "id": "w-si1-041",
+  "cat": "SI",
+  "q": "Which wood-boring bit has a threaded screw point that pulls it into the wood and deep spiral flutes that lift the chips out, making it suitable for deep holes in heavy timber?",
+  "qt": "ดอกเจาะไม้ชนิดใดมีปลายเป็นเกลียวสกรูที่ดึงดอกเข้าเนื้อไม้เอง และมีร่องเกลียวลึกคายเศษไม้ออก จึงเหมาะกับการเจาะรูลึกในไม้หน้าใหญ่",
+  "c": [
+   "Countersink bit",
+   "Auger bit",
+   "Forstner bit",
+   "Hole saw"
+  ],
+  "ct": [
+   "ดอกผายปากรู (countersink bit)",
+   "ดอกสว่านเกลียวเจาะไม้ (auger bit)",
+   "ดอกฟอสเนอร์ (Forstner bit)",
+   "โฮลซอว์ (hole saw)"
+  ],
+  "a": 1,
+  "e": "ดอกสว่านเกลียวเจาะไม้ (auger bit) มีสกรูนำที่ปลายช่วยดึงดอกเข้าไปเองและมีเกลียวลึกคายขี้ไม้ จึงเจาะรูลึกได้ดี ส่วนดอกฟอสเนอร์ (Forstner bit) เจาะรูตื้นก้นเรียบ ไม่มีสกรูนำ"
+ },
+ {
+  "id": "w-si1-042",
+  "cat": "SI",
+  "q": "A hand tool has a U-shaped crank in the middle of its shaft, a round knob at the top to lean on, and a chuck at the bottom that holds auger bits. What is it?",
+  "qt": "เครื่องมือมือชนิดหนึ่งมีข้อเหวี่ยงรูปตัว U อยู่กลางแกน มีหัวกลมด้านบนไว้ออกแรงกด และมีหัวจับด้านล่างสำหรับจับดอกสว่านเกลียวเจาะไม้ (auger bit) เครื่องมือนี้คืออะไร",
+  "c": [
+   "Drill press",
+   "Ratchet handle",
+   "Brace",
+   "Tap wrench"
+  ],
+  "ct": [
+   "สว่านแท่น (drill press)",
+   "ด้ามขันกรอกแกรก (ratchet handle)",
+   "สว่านข้อเสือ (brace)",
+   "ด้ามต๊าป (tap wrench)"
+  ],
+  "a": 2,
+  "e": "สว่านข้อเสือ (brace) ใช้มือหมุนข้อเหวี่ยงเพื่อเจาะไม้ มักเรียกคู่กันว่า brace and bit ส่วนด้ามต๊าป (tap wrench) เป็นด้ามสองแขนสำหรับหมุนต๊าปตัดเกลียวใน ไม่มีข้อเหวี่ยง"
+ },
+ {
+  "id": "w-si1-043",
+  "cat": "SI",
+  "q": "A cabinetmaker must bore a wide, shallow recess with a flat bottom and clean sides to accept a cup-style cabinet hinge. Which bit should be used?",
+  "qt": "ช่างทำตู้ต้องเจาะหลุมกว้างและตื้นที่ก้นเรียบและขอบคม เพื่อฝังบานพับถ้วย ควรใช้ดอกเจาะชนิดใด",
+  "c": [
+   "Twist bit",
+   "Masonry bit",
+   "Auger bit",
+   "Forstner bit"
+  ],
+  "ct": [
+   "ดอกสว่านเกลียว (twist bit)",
+   "ดอกเจาะปูน (masonry bit)",
+   "ดอกสว่านเกลียวเจาะไม้ (auger bit)",
+   "ดอกฟอสเนอร์ (Forstner bit)"
+  ],
+  "a": 3,
+  "e": "ดอกฟอสเนอร์ (Forstner bit) เจาะรูก้นเรียบและขอบคม โดยไม่ต้องเจาะทะลุ ช่างไทยจึงเรียกว่าดอกเจาะบานพับถ้วย ส่วนดอกสว่านเกลียวเจาะไม้ (auger bit) มีสกรูนำที่แทงทะลุก้นรู ก้นจึงไม่เรียบ"
+ },
+ {
+  "id": "w-si1-044",
+  "cat": "SI",
+  "q": "A locksmith must cut a hole about 2 inches across through a wooden door for a new doorknob. Which drill attachment, shaped like a cup with saw teeth on its rim and a pilot bit in the center, is used?",
+  "qt": "ช่างกุญแจต้องเจาะรูกว้างประมาณ 2 นิ้วทะลุประตูไม้เพื่อใส่ลูกบิดใหม่ ควรใช้อุปกรณ์ต่อสว่านชนิดใด ซึ่งมีรูปทรงเหมือนถ้วย มีฟันเลื่อยที่ขอบ และมีดอกนำอยู่ตรงกลาง",
+  "c": [
+   "Hole saw",
+   "Countersink bit",
+   "Reamer",
+   "Spade bit"
+  ],
+  "ct": [
+   "โฮลซอว์ (hole saw)",
+   "ดอกผายปากรู (countersink bit)",
+   "รีมเมอร์ (reamer)",
+   "ดอกสว่านใบพาย (spade bit)"
+  ],
+  "a": 0,
+  "e": "โฮลซอว์ (hole saw) ตัดเฉพาะเส้นรอบวงแล้วได้แกนไม้กลมหลุดออกมา จึงเจาะรูใหญ่ได้โดยใช้แรงน้อย ส่วนดอกผายปากรู (countersink bit) แค่ผายปากรูเป็นทรงกรวยให้หัวสกรูจม ไม่ได้เจาะรูใหญ่"
+ },
+ {
+  "id": "w-si1-045",
+  "cat": "SI",
+  "q": "Which tool has a small curved, notched claw that is driven under an embedded nail head with a hammer so the nail can be pried out?",
+  "qt": "เครื่องมือใดมีปลายงอเล็ก ๆ เป็นร่องง่าม ใช้ค้อนตอกให้จิกเข้าใต้หัวตะปูที่จมอยู่ในเนื้อไม้ แล้วงัดตะปูออก",
+  "c": [
+   "Nail set",
+   "Cat's paw",
+   "Center punch",
+   "Cold chisel"
+  ],
+  "ct": [
+   "เหล็กส่งตะปู (nail set)",
+   "เหล็กงัดตะปู (cat's paw)",
+   "เหล็กตอกนำศูนย์ (center punch)",
+   "สิ่วตัดเหล็ก (cold chisel)"
+  ],
+  "a": 1,
+  "e": "Cat's paw คือเหล็กงัดตะปูขนาดเล็ก ปลายเป็นง่ามโค้ง ตอกให้จิกลงใต้หัวตะปูแล้วงัดขึ้น ส่วน nail set ทำหน้าที่ตรงข้าม คือ \"ส่ง\" หัวตะปูให้จมลงใต้ผิวไม้ อย่าสลับกัน"
+ },
+ {
+  "id": "w-si1-046",
+  "cat": "SI",
+  "q": "When drilling steel on a drill press, how should the spindle speed be changed when switching from a 1/8-inch bit to a 1/2-inch bit?",
+  "qt": "เมื่อเจาะเหล็กด้วยสว่านแท่น (drill press) ควรปรับความเร็วรอบอย่างไรเมื่อเปลี่ยนจากดอกสว่าน (bit) ขนาด 1/8 นิ้ว เป็น 1/2 นิ้ว",
+  "c": [
+   "Increase the speed",
+   "Keep the speed the same",
+   "Reduce the speed",
+   "Use the fastest speed and no cutting oil"
+  ],
+  "ct": [
+   "เพิ่มความเร็วรอบ",
+   "ใช้ความเร็วรอบเท่าเดิม",
+   "ลดความเร็วรอบ",
+   "ใช้ความเร็วสูงสุดและไม่ใช้น้ำมันหล่อเย็น"
+  ],
+  "a": 2,
+  "e": "ดอกสว่าน (bit) ยิ่งใหญ่ ขอบคมตัดยิ่งวิ่งเร็วที่รอบเท่ากัน จึงต้องลดรอบลงเพื่อไม่ให้ดอกร้อนจนไหม้และทื่อ หลักจำ: ดอกใหญ่/วัสดุแข็ง = รอบช้า, ดอกเล็ก/วัสดุอ่อน = รอบเร็ว"
+ },
+ {
+  "id": "w-si1-047",
+  "cat": "SI",
+  "q": "A tire shop technician removes the lug nuts from a truck wheel in seconds with an air-powered tool that delivers rapid rotary hammering blows. This tool is",
+  "qt": "ช่างร้านยางถอดน็อตล้อรถบรรทุกได้ในไม่กี่วินาที ด้วยเครื่องมือลมที่ส่งแรงกระแทกแบบหมุนถี่ ๆ เครื่องมือนี้คือ",
+  "c": [
+   "a torque wrench",
+   "a breaker bar",
+   "a nut driver",
+   "an impact wrench"
+  ],
+  "ct": [
+   "ประแจวัดแรงบิด (torque wrench)",
+   "ด้ามขันแรง (breaker bar)",
+   "ไขควงบล็อก (nut driver)",
+   "บล็อกลม (impact wrench)"
+  ],
+  "a": 3,
+  "e": "บล็อกลม (impact wrench) ให้แรงบิดสูงเป็นจังหวะกระแทก จึงคลายน็อตแน่น ๆ ได้เร็ว ส่วนประแจวัดแรงบิด (torque wrench) เป็นเครื่องมือวัดสำหรับขันให้ได้ค่าที่กำหนด ไม่ควรใช้คลายน็อต"
+ },
+ {
+  "id": "w-si1-048",
+  "cat": "SI",
+  "q": "Compared with a 12-point socket, a 6-point socket of the same size",
+  "qt": "เมื่อเทียบกับลูกบล็อก 12 เหลี่ยม (12-point socket) ลูกบล็อก 6 เหลี่ยม (6-point socket) ขนาดเดียวกัน",
+  "c": [
+   "grips the flats of the nut more fully and is less likely to round its corners",
+   "fits onto the nut in twice as many positions",
+   "can be used on square nuts",
+   "is intended only for hand-tightening small screws"
+  ],
+  "ct": [
+   "จับด้านแบนของน็อตได้เต็มกว่า และมีโอกาสทำให้มุมน็อตรูดน้อยกว่า",
+   "สวมลงบนน็อตได้หลายตำแหน่งกว่าเป็นสองเท่า",
+   "ใช้กับน็อตสี่เหลี่ยมได้",
+   "มีไว้สำหรับขันสกรูตัวเล็กด้วยมือเท่านั้น"
+  ],
+  "a": 0,
+  "e": "ลูกบล็อก 6 เหลี่ยม (6-point socket) มีผนังสัมผัสด้านแบนของน็อตมาก จึงเหมาะกับน็อตที่แน่นหรือเป็นสนิม ส่วนลูกบล็อก 12 เหลี่ยม (12-point socket) ได้เปรียบตรงสวมได้หลายตำแหน่งในที่แคบ แต่รูดมุมน็อตง่ายกว่า"
+ },
+ {
+  "id": "w-si1-049",
+  "cat": "SI",
+  "q": "A bolt is tucked behind an engine bracket, so a socket and extension cannot reach it in a straight line. Which socket-set accessory lets the socket be driven at an angle?",
+  "qt": "สลักเกลียวตัวหนึ่งซ่อนอยู่หลังฉากยึดเครื่องยนต์ ลูกบล็อกกับข้อต่อยาวจึงเข้าไปถึงเป็นแนวตรงไม่ได้ อุปกรณ์เสริมชุดบล็อกชิ้นใดช่วยให้ขันลูกบล็อกแบบทำมุมได้",
+  "c": [
+   "Deep socket",
+   "Universal joint",
+   "Breaker bar",
+   "Torque wrench"
+  ],
+  "ct": [
+   "ลูกบล็อกยาว (deep socket)",
+   "ข้ออ่อน (universal joint)",
+   "ด้ามขันแรง (breaker bar)",
+   "ประแจวัดแรงบิด (torque wrench)"
+  ],
+  "a": 1,
+  "e": "ข้ออ่อน (universal joint) พับงอได้ จึงส่งแรงหมุนผ่านมุมได้ ส่วนลูกบล็อกยาว (deep socket) ช่วยแค่เรื่องความลึก เช่น น็อตที่อยู่บนสตัดยาว ไม่ได้ช่วยเรื่องมุม"
+ },
+ {
+  "id": "w-si1-050",
+  "cat": "SI",
+  "q": "Which socket-set handle is extra long, has a hinged head, contains no ratchet mechanism, and is used to loosen fasteners that are extremely tight?",
+  "qt": "ด้ามในชุดบล็อกชนิดใดยาวเป็นพิเศษ มีหัวพับได้ ไม่มีกลไกกรอกแกรก และใช้คลายสลักเกลียวที่แน่นมาก",
+  "c": [
+   "Speed handle",
+   "Torque wrench",
+   "Breaker bar",
+   "Nut driver"
+  ],
+  "ct": [
+   "ด้ามบล็อกหมุนเร็ว (speed handle)",
+   "ประแจวัดแรงบิด (torque wrench)",
+   "ด้ามขันแรง (breaker bar)",
+   "ไขควงบล็อก (nut driver)"
+  ],
+  "a": 2,
+  "e": "ด้ามขันแรง (breaker bar) ยาวจึงได้แรงงัดมาก และไม่มีเฟืองกรอกแกรกให้พัง จึงรับแรงสูงได้ ชื่อมาจากการ 'break loose' คือทำให้น็อตคลายตัว ส่วนด้ามหมุนเร็ว (speed handle) ใช้หมุนน็อตที่หลวมแล้วให้เร็ว รับแรงมากไม่ได้"
+ },
+ {
+  "id": "w-si1-051",
+  "cat": "SI",
+  "q": "When loosening the tubing nut on a steel brake line, which wrench should be used so the soft nut is not rounded off?",
+  "qt": "เมื่อคลายน็อตหัวท่อของท่อน้ำมันเบรกเหล็ก ควรใช้ประแจชนิดใดเพื่อไม่ให้น็อตซึ่งเนื้ออ่อนถูกรูดจนมน",
+  "c": [
+   "Standard open-end wrench",
+   "Pipe wrench",
+   "Slip-joint pliers",
+   "Flare-nut wrench"
+  ],
+  "ct": [
+   "ประแจปากตาย (open-end wrench)",
+   "ประแจจับท่อ (pipe wrench)",
+   "คีมปากขยาย (slip-joint pliers)",
+   "ประแจแหวนผ่า (flare-nut wrench)"
+  ],
+  "a": 3,
+  "e": "ประแจแหวนผ่า (flare-nut wrench) คือประแจแหวนที่บากช่องไว้ให้สวมผ่านท่อได้ จึงโอบน็อตเกือบรอบและไม่รูดมุม ส่วนประแจปากตาย (open-end wrench) จับน็อตแค่สองด้าน น็อตท่อเนื้ออ่อนจึงรูดง่าย"
+ },
+ {
+  "id": "w-si1-052",
+  "cat": "SI",
+  "q": "A screw sits so close under a shelf that there is almost no space above its head. Which screwdriver, whose tips are bent at right angles to its shank, can still turn it?",
+  "qt": "สกรูตัวหนึ่งอยู่ชิดใต้ชั้นวางมากจนแทบไม่มีที่ว่างเหนือหัวสกรู ไขควงชนิดใดซึ่งปลายงอตั้งฉากกับก้าน ยังสามารถขันได้",
+  "c": [
+   "Offset screwdriver",
+   "Phillips screwdriver",
+   "Nut driver",
+   "Torx driver"
+  ],
+  "ct": [
+   "ไขควงงอ (offset screwdriver)",
+   "ไขควงปากแฉก (Phillips screwdriver)",
+   "ไขควงบล็อก (nut driver)",
+   "ไขควงหัวดาว (Torx driver)"
+  ],
+  "a": 0,
+  "e": "ไขควงงอ (offset screwdriver) ปลายตั้งฉากกับก้าน จึงสอดเข้าด้านข้างแล้วโยกเหมือนประแจได้ในที่ที่ไขควงตรงเข้าไม่ถึง ส่วนไขควงบล็อก (nut driver) เป็นไขควงด้ามตรงที่ปลายเป็นลูกบล็อก ใช้ขันน็อตหกเหลี่ยมตัวเล็ก"
+ },
+ {
+  "id": "w-si1-053",
+  "cat": "SI",
+  "q": "A plumber must tighten a polished chrome shower pipe without leaving tooth marks on it. Which wrench should be used?",
+  "qt": "ช่างประปาต้องขันท่อฝักบัวชุบโครเมียมขัดเงาให้แน่น โดยไม่ทิ้งรอยฟันไว้บนท่อ ควรใช้ประแจชนิดใด",
+  "c": [
+   "Pipe wrench",
+   "Strap wrench",
+   "Locking pliers",
+   "Tongue-and-groove pliers"
+  ],
+  "ct": [
+   "ประแจจับท่อ (pipe wrench)",
+   "ประแจสายพาน (strap wrench)",
+   "คีมล็อก (locking pliers)",
+   "คีมคอม้า (tongue-and-groove pliers)"
+  ],
+  "a": 1,
+  "e": "ประแจสายพาน (strap wrench) ใช้สายผ้าหรือยางรัดรอบท่อ จึงจับแน่นโดยไม่กัดผิว ส่วนประแจจับท่อ (pipe wrench) มีฟันคมที่กัดเข้าเนื้อท่อ ใช้ได้กับท่อเหล็กดำแต่จะทำให้โครเมียมเป็นรอย"
+ },
+ {
+  "id": "w-si1-054",
+  "cat": "SI",
+  "q": "Which tool looks like a screwdriver but has a hex socket at the end of its shaft, and is used to turn small nuts and hex-head screws?",
+  "qt": "เครื่องมือใดหน้าตาเหมือนไขควง แต่ปลายก้านเป็นลูกบล็อกหกเหลี่ยม ใช้ขันน็อตตัวเล็กและสกรูหัวหกเหลี่ยม",
+  "c": [
+   "Allen wrench",
+   "Offset screwdriver",
+   "Nut driver",
+   "Center punch"
+  ],
+  "ct": [
+   "ประแจหกเหลี่ยม (Allen wrench)",
+   "ไขควงงอ (offset screwdriver)",
+   "ไขควงบล็อก (nut driver)",
+   "เหล็กตอกนำศูนย์ (center punch)"
+  ],
+  "a": 2,
+  "e": "ไขควงบล็อก (nut driver) ครอบ 'ด้านนอก' ของหัวหกเหลี่ยม ส่วนประแจหกเหลี่ยม (Allen wrench) เป็นแท่งหกเหลี่ยมที่เสียบ 'ด้านใน' รูหกเหลี่ยมของหัวสกรู สองอย่างนี้สลับกันบ่อย"
+ },
+ {
+  "id": "w-si1-055",
+  "cat": "SI",
+  "q": "When an adjustable wrench is used on a tight nut, it should be placed on the nut so that the pulling force is applied mainly to",
+  "qt": "เมื่อใช้ประแจเลื่อน (adjustable wrench) ขันน็อตที่แน่น ควรวางประแจบนน็อตให้แรงดึงตกอยู่ที่ส่วนใดเป็นหลัก",
+  "c": [
+   "the movable jaw",
+   "the thumbscrew",
+   "the tip of the handle only",
+   "the fixed jaw"
+  ],
+  "ct": [
+   "ปากเลื่อน (movable jaw)",
+   "เกลียวปรับ (thumbscrew)",
+   "ปลายด้ามเท่านั้น",
+   "ปากตาย (fixed jaw)"
+  ],
+  "a": 3,
+  "e": "ปากตาย (fixed jaw) เป็นเนื้อเดียวกับด้ามจึงแข็งแรงที่สุด ให้หันประแจเลื่อน (adjustable wrench) เพื่อให้แรงกดลงที่ปากตาย ถ้าแรงไปลงที่ปากเลื่อน (movable jaw) ปากจะอ้าออก ประแจหลุดและรูดมุมน็อต"
+ },
+ {
+  "id": "w-si1-056",
+  "cat": "SI",
+  "q": "Which pliers have long handles and angled jaws that can be set to many different openings by moving one jaw along a series of curved grooves, and are widely used on plumbing nuts and pipes?",
+  "qt": "คีมชนิดใดมีด้ามยาวและปากเอียง ปรับความกว้างของปากได้หลายระดับโดยเลื่อนปากข้างหนึ่งไปตามร่องโค้งที่เรียงกันหลายร่อง และนิยมใช้กับน็อตและท่อในงานประปา",
+  "c": [
+   "Tongue-and-groove pliers",
+   "Needle-nose pliers",
+   "Diagonal cutting pliers",
+   "Lineman's pliers"
+  ],
+  "ct": [
+   "คีมคอม้า (tongue-and-groove pliers)",
+   "คีมปากแหลม (needle-nose pliers)",
+   "คีมตัดปากเฉียง (diagonal cutting pliers)",
+   "คีมปากจิ้งจก (lineman's pliers)"
+  ],
+  "a": 0,
+  "e": "คีมคอม้า (tongue-and-groove pliers) หรือที่เรียกตามยี่ห้อว่า Channellock ปรับปากได้หลายร่องและปากยังขนานกัน จึงจับของใหญ่ได้แน่น ส่วนคีมปากแหลม (needle-nose pliers) ปากเรียวเล็ก ใช้จับของชิ้นเล็กในที่แคบ"
+ },
+ {
+  "id": "w-si1-057",
+  "cat": "SI",
+  "q": "A welder needs to hold a small steel plate flat against the edge of a workbench while working on it. Which clamp, with a rigid C-shaped frame and a single threaded screw, is commonly used?",
+  "qt": "ช่างเชื่อมต้องยึดแผ่นเหล็กเล็ก ๆ ให้แนบกับขอบโต๊ะทำงานระหว่างทำงาน ที่หนีบชนิดใดซึ่งมีโครงแข็งรูปตัว C และมีสกรูเกลียวตัวเดียว นิยมใช้กับงานนี้",
+  "c": [
+   "Bar clamp",
+   "C-clamp",
+   "Hand screw clamp",
+   "Spring clamp"
+  ],
+  "ct": [
+   "แคลมป์ตัวเอฟ (bar clamp)",
+   "ปากกาตัวซี (C-clamp)",
+   "แคลมป์ไม้มือหมุน (hand screw clamp)",
+   "ตัวหนีบสปริง (spring clamp)"
+  ],
+  "a": 1,
+  "e": "ปากกาตัวซี (C-clamp) ตั้งชื่อตามรูปโครงตัว C บีบแน่นด้วยสกรูตัวเดียว ทนแรงสูงและทนความร้อนงานโลหะ ส่วนแคลมป์ไม้มือหมุน (hand screw clamp) มีปากไม้และสกรูสองตัว ใช้กับงานไม้ที่กลัวเป็นรอย"
+ },
+ {
+  "id": "w-si1-058",
+  "cat": "SI",
+  "q": "Which clamp has two long wooden jaws drawn together by two separate threaded spindles, allowing the jaws to be set at an angle to hold tapered work without marring it?",
+  "qt": "ที่หนีบชนิดใดมีปากไม้ยาวสองข้างซึ่งบีบเข้าหากันด้วยแกนเกลียวสองตัวแยกกัน ทำให้ตั้งปากเป็นมุมเพื่อจับชิ้นงานทรงเรียวได้โดยไม่ทำให้เป็นรอย",
+  "c": [
+   "C-clamp",
+   "Pipe vise",
+   "Hand screw clamp",
+   "Locking pliers"
+  ],
+  "ct": [
+   "ปากกาตัวซี (C-clamp)",
+   "ปากกาจับท่อ (pipe vise)",
+   "แคลมป์ไม้มือหมุน (hand screw clamp)",
+   "คีมล็อก (locking pliers)"
+  ],
+  "a": 2,
+  "e": "แคลมป์ไม้มือหมุน (hand screw clamp) มีสกรูสองตัว ปรับแต่ละตัวไม่เท่ากันได้ ปากไม้จึงเอียงรับชิ้นงานที่ไม่ขนานและไม่กัดผิวไม้ ส่วนปากกาตัวซี (C-clamp) มีสกรูตัวเดียวและหน้าสัมผัสเป็นเหล็ก ต้องมีไม้รองกันรอย"
+ },
+ {
+  "id": "w-si1-059",
+  "cat": "SI",
+  "q": "A length of steel pipe must be held firmly, without rotating, while threads are cut on its end. Which holding device, with V-shaped toothed jaws or a chain, is made for round stock?",
+  "qt": "ต้องจับท่อเหล็กท่อนหนึ่งให้แน่นไม่ให้หมุน ระหว่างตัดเกลียวที่ปลายท่อ อุปกรณ์จับยึดชนิดใดซึ่งมีปากรูปตัว V มีฟัน หรือใช้โซ่รัด ทำมาสำหรับชิ้นงานกลม",
+  "c": [
+   "Hand screw clamp",
+   "Woodworking bench vise",
+   "C-clamp",
+   "Pipe vise"
+  ],
+  "ct": [
+   "แคลมป์ไม้มือหมุน (hand screw clamp)",
+   "ปากกาหัวโต๊ะช่างไม้ (woodworking bench vise)",
+   "ปากกาตัวซี (C-clamp)",
+   "ปากกาจับท่อ (pipe vise)"
+  ],
+  "a": 3,
+  "e": "ปากกาจับท่อ (pipe vise) มีปากรูปตัว V หรือโซ่ที่โอบรอบท่อ จึงจับของกลมได้ไม่หมุน ส่วนปากกาหัวโต๊ะช่างไม้ (woodworking bench vise) ปากเรียบแบน จับท่อกลมจะลื่นหมุนเมื่อออกแรงบิด"
+ },
+ {
+  "id": "w-si1-060",
+  "cat": "SI",
+  "q": "A carpenter needs to remove a long strip of baseboard from a wall and pull out the large nails left behind. Which flat steel tool, with a curved, notched end that gives strong leverage, is best?",
+  "qt": "ช่างไม้ต้องงัดบัวเชิงผนังเส้นยาวออกจากผนัง แล้วถอนตะปูตัวใหญ่ที่ค้างอยู่ เครื่องมือเหล็กแบนชนิดใดซึ่งมีปลายโค้งบากร่องและให้แรงงัดมาก เหมาะที่สุด",
+  "c": [
+   "Nail set",
+   "Pry bar",
+   "Cold chisel",
+   "Scratch awl"
+  ],
+  "ct": [
+   "เหล็กส่งหัวตะปู (nail set)",
+   "ชะแลง (pry bar)",
+   "สกัดเหล็ก (cold chisel)",
+   "เหล็กหมาด (scratch awl)"
+  ],
+  "a": 1,
+  "e": "ชะแลง (pry bar) ยาวและมีปลายโค้งบากร่อง จึงได้แรงงัดมากกว่าหงอนค้อน ใช้งัดไม้และถอนตะปูใหญ่ ส่วนเหล็กส่งหัวตะปู (nail set) ทำตรงกันข้าม คือใช้ตอกหัวตะปูให้จมลงไปในเนื้อไม้"
+ }
+]

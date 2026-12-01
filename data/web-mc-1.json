@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "w-mc1-001",
+  "cat": "MC",
+  "q": "A screw is best described as which simple machine in another form?",
+  "qt": "สกรู (screw) คือเครื่องกลอย่างง่ายชนิดใดที่เปลี่ยนรูปร่างไป",
+  "c": [
+   "A lever bent into a circle",
+   "An inclined plane wrapped around a cylinder",
+   "A wheel and axle with a very small wheel",
+   "Two pulleys joined on one shaft"
+  ],
+  "ct": [
+   "คาน (lever) ที่ดัดเป็นวงกลม",
+   "พื้นเอียง (inclined plane) ที่พันรอบแกนทรงกระบอก",
+   "ล้อและเพลา (wheel and axle) ที่ล้อเล็กมาก",
+   "รอกสองตัวที่ต่ออยู่บนเพลาเดียวกัน"
+  ],
+  "a": 1,
+  "e": "เกลียวของสกรูคือพื้นเอียงที่พันเป็นเกลียวรอบแกน หมุนหลายรอบ (ระยะทางมาก) เพื่อให้สกรูเคลื่อนเข้าไปทีละนิดด้วยแรงมหาศาล ไม่ใช่คานหรือล้อและเพลา จำง่าย ๆ: screw = ทางลาดวนขึ้นเขา"
+ },
+ {
+  "id": "w-mc1-002",
+  "cat": "MC",
+  "q": "Two splitting wedges are the same width at the thick end, but wedge X is twice as long (more slender) as wedge Y. Ignoring friction, compared with wedge Y, wedge X",
+  "qt": "ลิ่ม (wedge) ผ่าไม้สองอันมีความหนาที่ปลายด้านหนาเท่ากัน แต่ลิ่ม X ยาวเป็นสองเท่า (เรียวกว่า) ของลิ่ม Y ถ้าไม่คิดแรงเสียดทาน เมื่อเทียบกับลิ่ม Y แล้ว ลิ่ม X จะ",
+  "c": [
+   "needs less driving force but must be driven farther",
+   "needs more driving force but less distance",
+   "needs the same force and the same distance",
+   "needs less force and less distance"
+  ],
+  "ct": [
+   "ใช้แรงตอกน้อยกว่า แต่ต้องตอกเข้าไปเป็นระยะทางมากกว่า",
+   "ใช้แรงตอกมากกว่า แต่ระยะทางน้อยกว่า",
+   "ใช้แรงและระยะทางเท่ากัน",
+   "ใช้ทั้งแรงและระยะทางน้อยกว่า"
+  ],
+  "a": 0,
+  "e": "การได้เปรียบเชิงกลของลิ่ม = ความยาว ÷ ความหนา ลิ่มที่ยาวเรียวจึงผ่อนแรงมากกว่า แต่ต้องตอกลึกกว่าเพื่อให้ไม้แยกเท่าเดิม ไม่มีเครื่องกลใดที่ลดทั้งแรงและระยะทางพร้อมกันได้"
+ },
+ {
+  "id": "w-mc1-003",
+  "cat": "MC",
+  "q": "A wheelbarrow is a compound machine. Which two simple machines does it combine?",
+  "qt": "รถเข็นล้อเดียว (wheelbarrow) เป็นเครื่องกลผสม (compound machine) ประกอบด้วยเครื่องกลอย่างง่ายสองชนิดใด",
+  "c": [
+   "A lever and a wheel and axle",
+   "A pulley and a wedge",
+   "A screw and an inclined plane",
+   "A wedge and a wheel and axle"
+  ],
+  "ct": [
+   "คาน (lever) กับล้อและเพลา (wheel and axle)",
+   "รอก (pulley) กับลิ่ม (wedge)",
+   "สกรู (screw) กับพื้นเอียง (inclined plane)",
+   "ลิ่ม (wedge) กับล้อและเพลา (wheel and axle)"
+  ],
+  "a": 0,
+  "e": "ด้ามจับกับกระบะทำหน้าที่เป็นคานอันดับ 2 (จุดหมุนอยู่ที่ล้อ) ส่วนล้อที่หมุนรอบเพลาคือล้อและเพลา รถเข็นไม่มีส่วนใดทำหน้าที่ตัดแยกแบบลิ่ม"
+ },
+ {
+  "id": "w-mc1-004",
+  "cat": "MC",
+  "q": "A compound machine is made of a lever with a mechanical advantage of 3 that operates a pulley system with a mechanical advantage of 4. Ignoring friction, the total mechanical advantage is",
+  "qt": "เครื่องกลผสมประกอบด้วยคานที่มีการได้เปรียบเชิงกล (mechanical advantage) เท่ากับ 3 ซึ่งไปดึงระบบรอกที่มีการได้เปรียบเชิงกลเท่ากับ 4 ถ้าไม่คิดแรงเสียดทาน การได้เปรียบเชิงกลรวมเท่ากับ",
+  "c": [
+   "1",
+   "7",
+   "12",
+   "34"
+  ],
+  "ct": [
+   "1",
+   "7",
+   "12",
+   "34"
+  ],
+  "a": 2,
+  "e": "เครื่องกลผสม: นำการได้เปรียบเชิงกลของแต่ละส่วนมา \"คูณ\" กัน 3 × 4 = 12 คำตอบ 7 ผิดเพราะเอามาบวกกัน จำไว้: MA ต่อกันเป็นทอด ๆ ให้คูณ ไม่ใช่บวก"
+ },
+ {
+  "id": "w-mc1-005",
+  "cat": "MC",
+  "q": "Which of the following can NO simple machine do, even if it has no friction at all?",
+  "qt": "ข้อใดเป็นสิ่งที่เครื่องกลอย่างง่าย \"ทำไม่ได้\" แม้จะไม่มีแรงเสียดทานเลยก็ตาม",
+  "c": [
+   "Put out more force than is put into it",
+   "Change the direction of a force",
+   "Make the load move faster than the effort",
+   "Put out more work than is put into it"
+  ],
+  "ct": [
+   "ให้แรงออกมามากกว่าแรงที่ใส่เข้าไป",
+   "เปลี่ยนทิศทางของแรง",
+   "ทำให้ภาระเคลื่อนที่เร็วกว่าแรงพยายาม",
+   "ให้งาน (work) ออกมามากกว่างานที่ใส่เข้าไป"
+  ],
+  "a": 3,
+  "e": "เครื่องกลเพิ่มแรงได้ เปลี่ยนทิศได้ หรือเพิ่มความเร็วได้ แต่สร้างพลังงานเองไม่ได้ งานที่ได้ออกมา (แรง × ระยะทาง) จึงไม่มีทางมากกว่างานที่ใส่เข้าไป การเพิ่มแรงทำได้เสมอโดยแลกกับระยะทาง"
+ },
+ {
+  "id": "w-mc1-006",
+  "cat": "MC",
+  "q": "Which of these is a first-class lever?",
+  "qt": "ข้อใดเป็นคานอันดับ 1 (first-class lever)",
+  "c": [
+   "A claw hammer pulling a nail out of a board",
+   "A wheelbarrow carrying sand",
+   "Tweezers picking up a splinter",
+   "A bottle opener lifting a cap"
+  ],
+  "ct": [
+   "ค้อนหงอนที่กำลังงัดตะปูออกจากไม้",
+   "รถเข็นล้อเดียวที่บรรทุกทราย",
+   "แหนบที่กำลังคีบเสี้ยน",
+   "ที่เปิดขวดที่กำลังงัดฝา"
+  ],
+  "a": 0,
+  "e": "คานอันดับ 1 มีจุดหมุน (fulcrum) อยู่ตรงกลางระหว่างแรงพยายามกับภาระ ค้อนหงอนหมุนรอบหัวค้อนโดยมือกับตะปูอยู่คนละฝั่ง ส่วนรถเข็นและที่เปิดขวดเป็นอันดับ 2 แหนบเป็นอันดับ 3 สูตรจำ F-L-E: อันดับ 1-2-3 คือสิ่งที่อยู่ตรงกลาง = Fulcrum, Load, Effort"
+ },
+ {
+  "id": "w-mc1-007",
+  "cat": "MC",
+  "q": "When you hold a weight in your hand and bend your elbow, the biceps muscle pulls on the forearm at a point close to the elbow joint. The forearm is acting as a",
+  "qt": "เมื่อถือของหนักไว้ในมือแล้วงอข้อศอก กล้ามเนื้อไบเซปส์จะดึงปลายแขนที่จุดใกล้ข้อศอก ปลายแขนทำหน้าที่เป็น",
+  "c": [
+   "first-class lever",
+   "second-class lever",
+   "wheel and axle",
+   "third-class lever"
+  ],
+  "ct": [
+   "คานอันดับ 1 (first-class lever)",
+   "คานอันดับ 2 (second-class lever)",
+   "ล้อและเพลา (wheel and axle)",
+   "คานอันดับ 3 (third-class lever)"
+  ],
+  "a": 3,
+  "e": "จุดหมุนคือข้อศอก ภาระอยู่ที่มือ (ปลายสุด) และแรงพยายามจากกล้ามเนื้ออยู่ตรงกลางระหว่างสองจุดนั้น จึงเป็นคานอันดับ 3 ซึ่งเสียแรงแต่ได้ระยะและความเร็วของมือ ไม่ใช่อันดับ 2 เพราะอันดับ 2 ภาระต้องอยู่ตรงกลาง"
+ },
+ {
+  "id": "w-mc1-008",
+  "cat": "MC",
+  "q": "A gardener loads a wheelbarrow with bricks. To make the handles as easy as possible to lift, the bricks should be stacked",
+  "qt": "คนสวนบรรทุกอิฐบนรถเข็นล้อเดียว ถ้าต้องการยกด้ามจับให้เบาแรงที่สุด ควรวางอิฐไว้ตรงไหน",
+  "c": [
+   "as close to the wheel as possible",
+   "as close to the handles as possible",
+   "exactly halfway between the wheel and the handles",
+   "anywhere, because the position makes no difference"
+  ],
+  "ct": [
+   "ใกล้ล้อให้มากที่สุด",
+   "ใกล้ด้ามจับให้มากที่สุด",
+   "กึ่งกลางระหว่างล้อกับด้ามจับพอดี",
+   "ตรงไหนก็ได้ เพราะตำแหน่งไม่มีผล"
+  ],
+  "a": 0,
+  "e": "รถเข็นเป็นคานอันดับ 2 ที่มีล้อเป็นจุดหมุน ยิ่งภาระอยู่ใกล้จุดหมุน แขนของภาระ (load arm) ยิ่งสั้น แรงยกที่ด้ามจับจึงยิ่งน้อย ถ้าวางใกล้ด้ามจับ มือจะต้องรับน้ำหนักเกือบทั้งหมด"
+ },
+ {
+  "id": "w-mc1-009",
+  "cat": "MC",
+  "q": "A heavy door is hinged along its left edge. Where should you push, at right angles to the door, to open it with the least force?",
+  "qt": "ประตูบานหนักมีบานพับอยู่ที่ขอบซ้าย ควรผลักตั้งฉากกับบานประตูที่ตำแหน่งใดจึงจะเปิดได้โดยใช้แรงน้อยที่สุด",
+  "c": [
+   "At the right edge, farthest from the hinges",
+   "At the center of the door",
+   "Close to the hinges",
+   "It takes the same force anywhere on the door"
+  ],
+  "ct": [
+   "ที่ขอบขวา ซึ่งไกลจากบานพับที่สุด",
+   "ที่กึ่งกลางบานประตู",
+   "ใกล้บานพับ",
+   "ผลักตรงไหนก็ใช้แรงเท่ากัน"
+  ],
+  "a": 0,
+  "e": "ทอร์ก (torque) = แรง × ระยะจากจุดหมุน ยิ่งผลักไกลจากบานพับ ระยะยิ่งมาก จึงใช้แรงน้อยลงเพื่อให้ได้ทอร์กเท่าเดิม นี่คือเหตุผลที่ลูกบิดประตูอยู่ฝั่งตรงข้ามกับบานพับ"
+ },
+ {
+  "id": "w-mc1-010",
+  "cat": "MC",
+  "q": "A bolt must be tightened to a torque of 90 lb-ft. If you pull at right angles on the end of a wrench that is 18 inches long, how hard must you pull?",
+  "qt": "ต้องขันโบลต์ให้ได้ทอร์ก (torque) 90 ปอนด์-ฟุต ถ้าดึงตั้งฉากที่ปลายประแจยาว 18 นิ้ว ต้องออกแรงดึงเท่าใด",
+  "c": [
+   "5 lb",
+   "60 lb",
+   "135 lb",
+   "1,620 lb"
+  ],
+  "ct": [
+   "5 ปอนด์",
+   "60 ปอนด์",
+   "135 ปอนด์",
+   "1,620 ปอนด์"
+  ],
+  "a": 1,
+  "e": "ต้องแปลงหน่วยก่อน: 18 นิ้ว = 1.5 ฟุต แล้วใช้ ทอร์ก = แรง × ความยาว → แรง = 90 ÷ 1.5 = 60 ปอนด์ คำตอบ 5 ปอนด์ผิดเพราะหาร 90 ด้วย 18 โดยไม่แปลงนิ้วเป็นฟุต"
+ },
+ {
+  "id": "w-mc1-011",
+  "cat": "MC",
+  "q": "You push with the same force on the end of a wrench handle. In which direction should you push to get the greatest turning effect on the nut?",
+  "qt": "ออกแรงเท่าเดิมที่ปลายด้ามประแจ ควรออกแรงในทิศทางใดจึงจะได้ผลการหมุนน็อต (ทอร์ก) มากที่สุด",
+  "c": [
+   "At a 45° angle to the handle",
+   "Along the handle, toward the nut",
+   "At a right angle (90°) to the handle",
+   "Along the handle, away from the nut"
+  ],
+  "ct": [
+   "ทำมุม 45° กับด้ามประแจ",
+   "ตามแนวด้ามประแจ เข้าหาน็อต",
+   "ตั้งฉาก (90°) กับด้ามประแจ",
+   "ตามแนวด้ามประแจ ออกจากน็อต"
+  ],
+  "a": 2,
+  "e": "ทอร์กขึ้นกับแรงส่วนที่ตั้งฉากกับด้าม ผลักตั้งฉาก 90° จึงได้ทอร์กเต็มที่ ผลัก 45° ได้เพียงบางส่วน ส่วนแรงที่ดันหรือดึงตามแนวด้ามไม่ทำให้เกิดการหมุนเลย"
+ },
+ {
+  "id": "w-mc1-012",
+  "cat": "MC",
+  "q": "A worker pulls 30 ft of rope through a block and tackle, and the load rises 5 ft. Ignoring friction, what is the mechanical advantage of the system?",
+  "qt": "คนงานดึงเชือกผ่านชุดรอกพวง (block and tackle) เป็นระยะ 30 ฟุต แล้วภาระยกขึ้นสูง 5 ฟุต ถ้าไม่คิดแรงเสียดทาน การได้เปรียบเชิงกลของระบบนี้เป็นเท่าใด",
+  "c": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "ct": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "a": 3,
+  "e": "การได้เปรียบเชิงกล = ระยะที่แรงพยายามเคลื่อน ÷ ระยะที่ภาระเคลื่อน = 30 ÷ 5 = 6 แปลว่าใช้แรงเพียง 1/6 ของน้ำหนัก แต่ต้องดึงเชือกยาวเป็น 6 เท่า อย่าตอบ 5 ซึ่งเป็นแค่ระยะที่ภาระขึ้น"
+ },
+ {
+  "id": "w-mc1-013",
+  "cat": "MC",
+  "q": "A block and tackle supports its load on 4 rope segments. It should ideally take 100 lb of pull to lift a 400-lb load, but because of friction the worker actually has to pull with 125 lb. What is the efficiency of the system?",
+  "qt": "ชุดรอกพวงมีเชือกรับภาระ 4 เส้น ตามอุดมคติควรใช้แรงดึง 100 ปอนด์เพื่อยกภาระ 400 ปอนด์ แต่เพราะแรงเสียดทาน คนงานต้องดึงจริง 125 ปอนด์ ประสิทธิภาพ (efficiency) ของระบบเป็นเท่าใด",
+  "c": [
+   "25%",
+   "64%",
+   "80%",
+   "125%"
+  ],
+  "ct": [
+   "25%",
+   "64%",
+   "80%",
+   "125%"
+  ],
+  "a": 2,
+  "e": "ประสิทธิภาพ = แรงตามอุดมคติ ÷ แรงที่ใช้จริง = 100 ÷ 125 = 0.80 = 80% (หรือ MA จริง 400÷125 = 3.2 หารด้วย MA อุดมคติ 4) คำตอบ 125% เป็นไปไม่ได้ เพราะประสิทธิภาพไม่มีทางเกิน 100%"
+ },
+ {
+  "id": "w-mc1-014",
+  "cat": "MC",
+  "q": "Adding more pulleys to a block and tackle lets a worker lift the same load with less force. What is the main drawback?",
+  "qt": "การเพิ่มจำนวนรอกในชุดรอกพวง (block and tackle) ช่วยให้ยกภาระเท่าเดิมด้วยแรงที่น้อยลง ข้อเสียหลักคืออะไร",
+  "c": [
+   "The load becomes heavier",
+   "The rope tension becomes greater than the load",
+   "The load rises faster than the rope is pulled",
+   "More rope must be pulled, and friction losses increase"
+  ],
+  "ct": [
+   "ภาระหนักขึ้น",
+   "แรงตึงเชือกมากกว่าน้ำหนักภาระ",
+   "ภาระขึ้นเร็วกว่าความเร็วที่ดึงเชือก",
+   "ต้องดึงเชือกยาวขึ้น และสูญเสียจากแรงเสียดทานมากขึ้น"
+  ],
+  "a": 3,
+  "e": "ยิ่งผ่อนแรงมาก ยิ่งต้องแลกด้วยระยะทาง: MA เท่าไร ก็ต้องดึงเชือกยาวเป็นเท่านั้นของความสูงที่ยก และรอกทุกตัวมีแรงเสียดทานเพิ่ม ภาระจึงขึ้นช้าลง ไม่ใช่เร็วขึ้น"
+ },
+ {
+  "id": "w-mc1-015",
+  "cat": "MC",
+  "q": "A 180-lb motor hangs from the lower (movable) block of a block and tackle. The lower block itself weighs 20 lb, and 4 rope segments support it. Ignoring friction, how much pull is needed to raise the motor?",
+  "qt": "มอเตอร์หนัก 180 ปอนด์แขวนอยู่กับรอกชุดล่าง (รอกเคลื่อนที่) ของชุดรอกพวง ตัวรอกชุดล่างหนัก 20 ปอนด์ และมีเชือก 4 เส้นรับน้ำหนัก ถ้าไม่คิดแรงเสียดทาน ต้องออกแรงดึงเท่าใดจึงจะยกมอเตอร์ขึ้นได้",
+  "c": [
+   "45 lb",
+   "50 lb",
+   "100 lb",
+   "200 lb"
+  ],
+  "ct": [
+   "45 ปอนด์",
+   "50 ปอนด์",
+   "100 ปอนด์",
+   "200 ปอนด์"
+  ],
+  "a": 1,
+  "e": "เชือกต้องรับทั้งมอเตอร์และรอกชุดล่างที่เคลื่อนที่ไปด้วย: 180 + 20 = 200 ปอนด์ หารด้วยเชือก 4 เส้น = 50 ปอนด์ คำตอบ 45 ปอนด์ผิดเพราะลืมน้ำหนักของตัวรอก"
+ },
+ {
+  "id": "w-mc1-016",
+  "cat": "MC",
+  "q": "A worker stands on the ground and pulls DOWN on the free end of a rope that comes off a pulley fixed to the ceiling. When counting rope segments to find the mechanical advantage, this pulled segment is not counted because it",
+  "qt": "คนงานยืนบนพื้นแล้วดึงปลายเชือก \"ลง\" โดยเชือกเส้นนี้ออกมาจากรอกที่ยึดติดกับเพดาน เวลานับจำนวนเส้นเชือกเพื่อหาการได้เปรียบเชิงกล จะไม่นับเชือกเส้นที่ดึงนี้ เพราะเชือกเส้นนี้",
+  "c": [
+   "does not help hold up the load",
+   "has no tension in it",
+   "carries twice the tension of the other segments",
+   "is longer than the other segments"
+  ],
+  "ct": [
+   "ไม่ได้ช่วยพยุงภาระไว้",
+   "ไม่มีแรงตึงอยู่เลย",
+   "มีแรงตึงเป็นสองเท่าของเส้นอื่น",
+   "ยาวกว่าเส้นอื่น"
+  ],
+  "a": 0,
+  "e": "นับเฉพาะเส้นเชือกที่ดึงภาระ (หรือรอกเคลื่อนที่) ขึ้นโดยตรง เชือกที่ออกจากรอกตายตัวแล้วดึงลงทำหน้าที่แค่เปลี่ยนทิศของแรง เชือกเส้นนี้ยังมีแรงตึงเท่ากับเส้นอื่น จึงไม่ใช่ว่าไม่มีแรงตึง"
+ },
+ {
+  "id": "w-mc1-017",
+  "cat": "MC",
+  "q": "A crate can be raised to a platform using either a short, steep ramp or a long, gentle ramp. Ignoring friction, the work needed to get the crate onto the platform is",
+  "qt": "การยกลังขึ้นชานชาลาทำได้โดยใช้ทางลาดสั้นและชัน หรือทางลาดยาวและลาดน้อย ถ้าไม่คิดแรงเสียดทาน งาน (work) ที่ต้องใช้เพื่อนำลังขึ้นไปบนชานชาลาจะ",
+  "c": [
+   "greater on the long ramp",
+   "greater on the steep ramp",
+   "the same for both ramps",
+   "zero on the long ramp"
+  ],
+  "ct": [
+   "มากกว่าเมื่อใช้ทางลาดยาว",
+   "มากกว่าเมื่อใช้ทางลาดชัน",
+   "เท่ากันทั้งสองทางลาด",
+   "เป็นศูนย์เมื่อใช้ทางลาดยาว"
+  ],
+  "a": 2,
+  "e": "งานที่ต้องทำ = น้ำหนัก × ความสูงที่ยก ซึ่งเท่ากันทั้งสองกรณี ทางลาดยาวใช้แรงน้อยกว่าแต่ต้องดันไกลกว่า ผลคูณแรง × ระยะทางจึงเท่าเดิม ทางลาดลดแรง ไม่ได้ลดงาน"
+ },
+ {
+  "id": "w-mc1-018",
+  "cat": "MC",
+  "q": "A 200-lb crate is pushed up a 10-ft ramp onto a dock 4 ft high. Because of friction, the push needed along the ramp is 125 lb. What is the efficiency of the ramp?",
+  "qt": "ดันลังหนัก 200 ปอนด์ขึ้นทางลาดยาว 10 ฟุตไปยังท่าเทียบสูง 4 ฟุต เนื่องจากแรงเสียดทาน ต้องใช้แรงดันตามทางลาด 125 ปอนด์ ประสิทธิภาพ (efficiency) ของทางลาดเป็นเท่าใด",
+  "c": [
+   "40%",
+   "64%",
+   "80%",
+   "156%"
+  ],
+  "ct": [
+   "40%",
+   "64%",
+   "80%",
+   "156%"
+  ],
+  "a": 1,
+  "e": "งานที่ได้ = 200 × 4 = 800 ฟุต-ปอนด์ งานที่ใส่ = 125 × 10 = 1,250 ฟุต-ปอนด์ ประสิทธิภาพ = 800 ÷ 1,250 = 0.64 = 64% คำตอบ 40% เป็นแค่อัตราส่วนความสูงต่อความยาวของทางลาด (4÷10) ไม่ใช่ประสิทธิภาพ"
+ },
+ {
+  "id": "w-mc1-019",
+  "cat": "MC",
+  "q": "A road up a steep mountain is built with many switchbacks (zigzags) instead of going straight up the slope. The zigzag road works on the principle of the",
+  "qt": "ถนนขึ้นภูเขาสูงชันมักสร้างเป็นทางคดเคี้ยวซิกแซ็ก (switchback) แทนที่จะตัดตรงขึ้นไป ถนนซิกแซ็กใช้หลักการของเครื่องกลอย่างง่ายชนิดใด",
+  "c": [
+   "lever",
+   "inclined plane",
+   "pulley",
+   "wheel and axle"
+  ],
+  "ct": [
+   "คาน (lever)",
+   "พื้นเอียง (inclined plane)",
+   "รอก (pulley)",
+   "ล้อและเพลา (wheel and axle)"
+  ],
+  "a": 1,
+  "e": "ถนนซิกแซ็กคือพื้นเอียงที่ยาวขึ้นและชันน้อยลง รถจึงใช้แรงขับน้อยกว่าในการไต่ความสูงเท่าเดิม แต่ต้องวิ่งเป็นระยะทางไกลขึ้น (แรงน้อยลง = ระยะทางมากขึ้น)"
+ },
+ {
+  "id": "w-mc1-020",
+  "cat": "MC",
+  "q": "A bolt has 20 threads per inch. If a nut on this bolt is turned 5 complete turns, how far does the nut move along the bolt?",
+  "qt": "โบลต์ตัวหนึ่งมีเกลียว 20 เกลียวต่อนิ้ว ถ้าหมุนน็อตบนโบลต์นี้ครบ 5 รอบ น็อตจะเคลื่อนที่ไปตามโบลต์เป็นระยะเท่าใด",
+  "c": [
+   "1/20 inch",
+   "1/4 inch",
+   "4 inches",
+   "1/5 inch"
+  ],
+  "ct": [
+   "1/20 นิ้ว",
+   "1/4 นิ้ว",
+   "4 นิ้ว",
+   "1/5 นิ้ว"
+  ],
+  "a": 1,
+  "e": "20 เกลียวต่อนิ้ว แปลว่าระยะพิตช์ (pitch) = 1/20 นิ้วต่อรอบ หมุน 5 รอบ = 5 × 1/20 = 5/20 = 1/4 นิ้ว คำตอบ 4 นิ้วผิดเพราะเอา 20 ÷ 5 แทนที่จะเอา 5 ÷ 20"
+ },
+ {
+  "id": "w-mc1-021",
+  "cat": "MC",
+  "q": "A screw jack can lift a car with only a small force on its handle. The main reason is that",
+  "qt": "แม่แรงเกลียว (screw jack) ยกรถยนต์ได้ด้วยแรงเพียงเล็กน้อยที่ด้ามหมุน เหตุผลหลักคือ",
+  "c": [
+   "the screw threads create extra energy as they turn",
+   "the handle travels a long circle while the car rises only one thread pitch per turn",
+   "the car weighs less once it is off the ground",
+   "friction in the threads adds to the lifting force"
+  ],
+  "ct": [
+   "เกลียวสกรูสร้างพลังงานเพิ่มขึ้นขณะหมุน",
+   "ด้ามหมุนเคลื่อนที่เป็นวงกลมระยะไกล ในขณะที่รถยกขึ้นเพียงหนึ่งระยะพิตช์ต่อรอบ",
+   "รถมีน้ำหนักน้อยลงเมื่อลอยพ้นพื้น",
+   "แรงเสียดทานในเกลียวช่วยเพิ่มแรงยก"
+  ],
+  "a": 1,
+  "e": "การได้เปรียบเชิงกลของสกรู = เส้นรอบวงที่มือหมุน ÷ ระยะพิตช์ (pitch) มือเคลื่อนที่ไกลมากเมื่อเทียบกับระยะที่รถขึ้น แรงจึงถูกขยายมหาศาล แรงเสียดทานมีแต่ทำให้เสียแรง (แม้จะช่วยไม่ให้แม่แรงคลายเอง) และไม่มีเครื่องกลใดสร้างพลังงานได้"
+ },
+ {
+  "id": "w-mc1-022",
+  "cat": "MC",
+  "q": "A round doorknob that turns a small spindle to pull back the latch is an example of a",
+  "qt": "ลูกบิดประตูทรงกลมที่หมุนแกนเล็ก ๆ เพื่อดึงกลอนกลับ เป็นตัวอย่างของ",
+  "c": [
+   "wedge",
+   "third-class lever",
+   "wheel and axle",
+   "movable pulley"
+  ],
+  "ct": [
+   "ลิ่ม (wedge)",
+   "คานอันดับ 3 (third-class lever)",
+   "ล้อและเพลา (wheel and axle)",
+   "รอกเคลื่อนที่ (movable pulley)"
+  ],
+  "a": 2,
+  "e": "ลูกบิดคือ \"ล้อ\" รัศมีใหญ่ ส่วนแกนคือ \"เพลา\" รัศมีเล็ก ทั้งสองหมุนไปด้วยกัน แรงน้อยที่ขอบลูกบิดจึงกลายเป็นแรงมากที่แกน ตัวอย่างอื่น: พวงมาลัยรถ ไขควง ก๊อกน้ำ"
+ },
+ {
+  "id": "w-mc1-023",
+  "cat": "MC",
+  "q": "In a car, the engine applies its turning force to the axle, and the axle turns the much larger wheel. Used this way, a wheel and axle",
+  "qt": "ในรถยนต์ เครื่องยนต์ส่งแรงบิดไปที่เพลา แล้วเพลาไปหมุนล้อที่ใหญ่กว่ามาก เมื่อใช้งานแบบนี้ ล้อและเพลาจะ",
+  "c": [
+   "gains force at the rim but gives up speed",
+   "gains speed and distance at the rim but gives up force",
+   "gains both force and speed at the rim",
+   "changes neither force nor speed"
+  ],
+  "ct": [
+   "ได้แรงที่ขอบล้อเพิ่มขึ้น แต่เสียความเร็ว",
+   "ได้ความเร็วและระยะทางที่ขอบล้อเพิ่มขึ้น แต่เสียแรง",
+   "ได้ทั้งแรงและความเร็วที่ขอบล้อเพิ่มขึ้น",
+   "ไม่เปลี่ยนทั้งแรงและความเร็ว"
+  ],
+  "a": 1,
+  "e": "ถ้าออกแรงที่ล้อ (เช่น ลูกบิด ไขควง) จะได้แรงเพิ่มที่เพลา แต่ถ้าออกแรงที่เพลา ผลจะกลับกัน: ขอบล้อเคลื่อนที่ได้ไกลและเร็วขึ้น แต่แรงที่ขอบล้อน้อยกว่าแรงที่เพลา ไม่มีทางได้ทั้งแรงและความเร็วพร้อมกัน"
+ },
+ {
+  "id": "w-mc1-024",
+  "cat": "MC",
+  "q": "A well has a hand crank whose handle moves in a circle of radius 15 inches. The crank turns a drum of radius 5 inches that winds up the bucket rope. For the bucket to rise 2 ft, how far must the hand travel around its circle?",
+  "qt": "บ่อน้ำมีมือหมุนซึ่งด้ามจับเคลื่อนที่เป็นวงกลมรัศมี 15 นิ้ว มือหมุนนี้หมุนกว้าน (drum) รัศมี 5 นิ้วที่ม้วนเชือกถังน้ำ ถ้าต้องการให้ถังน้ำขึ้นสูง 2 ฟุต มือต้องเคลื่อนที่ตามแนววงกลมเป็นระยะทางเท่าใด",
+  "c": [
+   "2 ft",
+   "3 ft",
+   "6 ft",
+   "10 ft"
+  ],
+  "ct": [
+   "2 ฟุต",
+   "3 ฟุต",
+   "6 ฟุต",
+   "10 ฟุต"
+  ],
+  "a": 2,
+  "e": "อัตราส่วนรัศมี = 15 ÷ 5 = 3 มือจึงต้องเคลื่อนที่ไกลเป็น 3 เท่าของเชือกที่ม้วนขึ้น: 3 × 2 = 6 ฟุต (แลกกับการใช้แรงเพียง 1/3 ของน้ำหนักถัง) คำตอบ 2 ฟุตผิดเพราะคิดว่ามือกับถังเคลื่อนที่เท่ากัน"
+ },
+ {
+  "id": "w-mc1-025",
+  "cat": "MC",
+  "q": "A 15-tooth driver gear meshes with a 45-tooth driven gear. How many turns must the driver gear make for the driven gear to make 2 complete turns?",
+  "qt": "เฟืองขับ (driver gear) 15 ฟันขบกับเฟืองตาม (driven gear) 45 ฟัน เฟืองขับต้องหมุนกี่รอบ เฟืองตามจึงจะหมุนครบ 2 รอบ",
+  "c": [
+   "2/3 of a turn",
+   "3 turns",
+   "30 turns",
+   "6 turns"
+  ],
+  "ct": [
+   "2/3 รอบ",
+   "3 รอบ",
+   "30 รอบ",
+   "6 รอบ"
+  ],
+  "a": 3,
+  "e": "อัตราทดเฟือง (gear ratio) = 45 ÷ 15 = 3 ต่อ 1 คือเฟืองเล็กต้องหมุน 3 รอบต่อเฟืองใหญ่ 1 รอบ ดังนั้น 2 รอบ × 3 = 6 รอบ คำตอบ 2/3 รอบผิดเพราะกลับอัตราส่วน เฟืองเล็กต้องหมุนมากรอบกว่าเสมอ"
+ },
+ {
+  "id": "w-mc1-026",
+  "cat": "MC",
+  "q": "A truck driver shifts into low gear to climb a steep hill. In low gear, a small gear on the engine side drives a larger gear on the wheel side, so the wheels get",
+  "qt": "คนขับรถบรรทุกเปลี่ยนเป็นเกียร์ต่ำเพื่อขึ้นเนินชัน ในเกียร์ต่ำ เฟืองเล็กฝั่งเครื่องยนต์จะขับเฟืองใหญ่ฝั่งล้อ ดังนั้นล้อจะได้",
+  "c": [
+   "more speed but less torque",
+   "more torque and more speed",
+   "more torque but less speed",
+   "less torque and less speed"
+  ],
+  "ct": [
+   "ความเร็วมากขึ้น แต่แรงบิดลดลง",
+   "ทั้งแรงบิดและความเร็วมากขึ้น",
+   "แรงบิด (torque) มากขึ้น แต่ความเร็วลดลง",
+   "ทั้งแรงบิดและความเร็วลดลง"
+  ],
+  "a": 2,
+  "e": "เฟืองเล็กขับเฟืองใหญ่ = ทดรอบลง: เฟืองใหญ่หมุนช้ากว่าแต่ได้แรงบิดมากขึ้นในสัดส่วนเดียวกัน เหมาะกับการขึ้นเนินหรือออกตัว เฟืองไม่สามารถเพิ่มทั้งแรงบิดและความเร็วพร้อมกันได้"
+ },
+ {
+  "id": "w-mc1-027",
+  "cat": "MC",
+  "q": "Three gears are meshed in a row: a 20-tooth driver, a 50-tooth idler in the middle, and a 40-tooth driven gear. If the driver turns at 300 rpm, how fast does the driven gear turn?",
+  "qt": "เฟืองสามตัวขบกันเป็นแถว: เฟืองขับ 20 ฟัน เฟืองตัวกลาง (idler) 50 ฟันอยู่ตรงกลาง และเฟืองตาม 40 ฟัน ถ้าเฟืองขับหมุน 300 รอบต่อนาที เฟืองตามหมุนเร็วเท่าใด",
+  "c": [
+   "150 rpm",
+   "240 rpm",
+   "375 rpm",
+   "600 rpm"
+  ],
+  "ct": [
+   "150 rpm",
+   "240 rpm",
+   "375 rpm",
+   "600 rpm"
+  ],
+  "a": 0,
+  "e": "เฟืองตัวกลาง (idler) ไม่มีผลต่ออัตราทด ให้คิดเฉพาะเฟืองตัวแรกกับตัวสุดท้าย: 300 × 20 ÷ 40 = 150 rpm คำตอบ 240 rpm ผิดเพราะเอาจำนวนฟันของเฟืองตัวกลาง 50 ฟันมาคิดด้วย"
+ },
+ {
+  "id": "w-mc1-028",
+  "cat": "MC",
+  "q": "Two shafts meet at a right angle, like the two arms of the letter L. Which type of gear is designed to carry rotation from one of these shafts to the other?",
+  "qt": "เพลาสองเพลามาบรรจบกันเป็นมุมฉากเหมือนขาสองข้างของตัว L เฟืองชนิดใดออกแบบมาเพื่อส่งการหมุนจากเพลาหนึ่งไปยังอีกเพลาหนึ่ง",
+  "c": [
+   "Spur gears",
+   "Bevel gears",
+   "A rack and pinion",
+   "An idler gear"
+  ],
+  "ct": [
+   "เฟืองตรง (spur gears)",
+   "เฟืองดอกจอก (bevel gears)",
+   "แร็คแอนด์พิเนียน (rack and pinion)",
+   "เฟืองตัวกลาง (idler gear)"
+  ],
+  "a": 1,
+  "e": "เฟืองดอกจอก (bevel gear) มีรูปทรงกรวย ฟันเอียง จึงขบกันได้เมื่อเพลาทำมุมกัน (มักเป็น 90°) เช่น ในสว่านมือหรือเฟืองท้ายรถ ส่วนเฟืองตรง (spur) ใช้กับเพลาที่ขนานกันเท่านั้น"
+ },
+ {
+  "id": "w-mc1-029",
+  "cat": "MC",
+  "q": "A worm with a single thread drives a worm wheel that has 40 teeth. If the worm turns at 1,200 rpm, how fast does the worm wheel turn?",
+  "qt": "เฟืองตัวหนอน (worm) แบบเกลียวเดียวขับล้อเฟืองหนอน (worm wheel) ที่มี 40 ฟัน ถ้าเฟืองตัวหนอนหมุน 1,200 รอบต่อนาที ล้อเฟืองหนอนหมุนเร็วเท่าใด",
+  "c": [
+   "30 rpm",
+   "40 rpm",
+   "300 rpm",
+   "1,160 rpm"
+  ],
+  "ct": [
+   "30 rpm",
+   "40 rpm",
+   "300 rpm",
+   "1,160 rpm"
+  ],
+  "a": 0,
+  "e": "เฟืองตัวหนอนเกลียวเดียวหมุน 1 รอบ จะดันล้อเฟืองไปเพียง 1 ฟัน จึงต้องหมุน 40 รอบต่อล้อ 1 รอบ: 1,200 ÷ 40 = 30 rpm คำตอบ 1,160 ผิดเพราะเอาไปลบกัน เฟืองตัวหนอนให้อัตราทดสูงมากในชุดเดียว"
+ },
+ {
+  "id": "w-mc1-030",
+  "cat": "MC",
+  "q": "Besides giving a very large speed reduction, what is a well-known feature of most worm gear drives?",
+  "qt": "นอกจากให้อัตราทดรอบที่สูงมากแล้ว ลักษณะเด่นที่รู้จักกันดีของชุดเฟืองตัวหนอน (worm gear) ส่วนใหญ่คืออะไร",
+  "c": [
+   "The worm can turn the wheel, but the wheel usually cannot turn the worm",
+   "The wheel always turns faster than the worm",
+   "The two shafts must be parallel to each other",
+   "They work without any sliding friction"
+  ],
+  "ct": [
+   "ตัวหนอนหมุนล้อเฟืองได้ แต่ล้อเฟืองมักหมุนตัวหนอนย้อนกลับไม่ได้",
+   "ล้อเฟืองหมุนเร็วกว่าตัวหนอนเสมอ",
+   "เพลาทั้งสองต้องขนานกัน",
+   "ทำงานโดยไม่มีแรงเสียดทานแบบไถลเลย"
+  ],
+  "a": 0,
+  "e": "ชุดเฟืองตัวหนอนส่วนใหญ่ \"ล็อกตัวเอง\" (self-locking) ภาระจึงไม่หมุนย้อนกลับ เหมาะกับกว้านและลูกบิดตั้งสายกีตาร์ เพลาของมันตั้งฉากกันไม่ใช่ขนาน และฟันไถลกันมากจึงมีแรงเสียดทานสูง"
+ },
+ {
+  "id": "w-mc1-031",
+  "cat": "MC",
+  "q": "In a rack-and-pinion steering system, turning the steering wheel rotates a small round gear that moves a straight toothed bar from side to side. The job of a rack and pinion is to",
+  "qt": "ในระบบพวงมาลัยแบบแร็คแอนด์พิเนียน (rack and pinion) การหมุนพวงมาลัยจะหมุนเฟืองกลมเล็ก ๆ ซึ่งไปเลื่อนแท่งฟันตรงให้ขยับซ้ายขวา หน้าที่ของแร็คแอนด์พิเนียนคือ",
+  "c": [
+   "change rotary motion into straight-line motion",
+   "store energy from the engine",
+   "connect two shafts that meet at an angle",
+   "let a shaft turn in only one direction"
+  ],
+  "ct": [
+   "เปลี่ยนการหมุนให้เป็นการเคลื่อนที่เป็นเส้นตรง",
+   "เก็บสะสมพลังงานจากเครื่องยนต์",
+   "เชื่อมเพลาสองเพลาที่ทำมุมกัน",
+   "ทำให้เพลาหมุนได้ทิศทางเดียว"
+  ],
+  "a": 0,
+  "e": "พิเนียน (pinion) คือเฟืองกลม แร็ค (rack) คือแท่งฟันตรง เมื่อพิเนียนหมุน แร็คจะเลื่อนเป็นเส้นตรง (และทำกลับกันได้) การเชื่อมเพลาที่ทำมุมกันเป็นหน้าที่ของเฟืองดอกจอก ส่วนการหมุนทางเดียวเป็นหน้าที่ของเฟืองกันกลับ (ratchet)"
+ },
+ {
+  "id": "w-mc1-032",
+  "cat": "MC",
+  "q": "A pinion gear with 12 teeth meshes with a straight rack that has 4 teeth per inch. How far does the rack move when the pinion makes one complete turn?",
+  "qt": "เฟืองพิเนียน (pinion) 12 ฟันขบกับแร็ค (rack) ตรงที่มีฟัน 4 ฟันต่อนิ้ว เมื่อพิเนียนหมุนครบ 1 รอบ แร็คจะเลื่อนไปเป็นระยะเท่าใด",
+  "c": [
+   "3 inches",
+   "4 inches",
+   "16 inches",
+   "48 inches"
+  ],
+  "ct": [
+   "3 นิ้ว",
+   "4 นิ้ว",
+   "16 นิ้ว",
+   "48 นิ้ว"
+  ],
+  "a": 0,
+  "e": "พิเนียนหมุน 1 รอบจะดันแร็คไป 12 ฟัน และแร็คมี 4 ฟันต่อนิ้ว ระยะที่เลื่อน = 12 ÷ 4 = 3 นิ้ว คำตอบ 48 นิ้วผิดเพราะเอา 12 × 4 แทนที่จะหาร"
+ },
+ {
+  "id": "w-mc1-033",
+  "cat": "MC",
+  "q": "A small gear sits INSIDE a large ring gear whose teeth point inward, and the two are meshed. If the small gear turns clockwise, the ring gear turns",
+  "qt": "เฟืองเล็กอยู่ \"ด้านใน\" เฟืองวงแหวน (ring gear) ขนาดใหญ่ที่มีฟันชี้เข้าด้านใน และเฟืองทั้งสองขบกัน ถ้าเฟืองเล็กหมุนตามเข็มนาฬิกา เฟืองวงแหวนจะหมุน",
+  "c": [
+   "counterclockwise, but more slowly",
+   "clockwise, but faster",
+   "counterclockwise, at the same speed",
+   "clockwise, but more slowly"
+  ],
+  "ct": [
+   "ทวนเข็มนาฬิกา แต่ช้ากว่า",
+   "ตามเข็มนาฬิกา แต่เร็วกว่า",
+   "ทวนเข็มนาฬิกา ด้วยความเร็วเท่ากัน",
+   "ตามเข็มนาฬิกา แต่ช้ากว่า"
+  ],
+  "a": 3,
+  "e": "เฟืองฟันนอกสองตัวที่ขบกันจะหมุนสวนทางกัน แต่เฟืองฟันใน (internal gear) หมุน \"ทิศเดียวกัน\" กับเฟืองเล็กที่อยู่ข้างใน และเพราะเฟืองวงแหวนมีฟันมากกว่าจึงหมุนช้ากว่า ข้อนี้เป็นข้อยกเว้นของกฎ \"ขบกัน = สวนทาง\""
+ },
+ {
+  "id": "w-mc1-034",
+  "cat": "MC",
+  "q": "A small gear and a large gear are meshed and turning. Which of the following is the same for both gears?",
+  "qt": "เฟืองเล็กและเฟืองใหญ่ขบกันและกำลังหมุนอยู่ ข้อใดมีค่าเท่ากันสำหรับเฟืองทั้งสองตัว",
+  "c": [
+   "The number of revolutions per minute",
+   "The torque on each shaft",
+   "The number of teeth passing the meshing point each second",
+   "The time taken for one revolution"
+  ],
+  "ct": [
+   "จำนวนรอบต่อนาที (rpm)",
+   "แรงบิด (torque) บนเพลาแต่ละตัว",
+   "จำนวนฟันที่ผ่านจุดขบกันในแต่ละวินาที",
+   "เวลาที่ใช้หมุนครบหนึ่งรอบ"
+  ],
+  "a": 2,
+  "e": "ฟันขบกันทีละซี่ต่อซี่ ดังนั้นจำนวนฟันที่ผ่านจุดขบ (และความเร็วที่ขอบเฟือง) จึงเท่ากัน แต่เฟืองเล็กมีฟันน้อยกว่าจึงต้องหมุนหลายรอบกว่า rpm จึงไม่เท่ากัน และเฟืองใหญ่ได้แรงบิดมากกว่า"
+ },
+ {
+  "id": "w-mc1-035",
+  "cat": "MC",
+  "q": "Compared with a smooth flat belt running on smooth pulleys, a chain running on toothed sprockets has the advantage that it",
+  "qt": "เมื่อเทียบกับสายพานแบนเรียบที่วิ่งบนพูลเลย์เรียบ โซ่ที่วิ่งบนเฟืองโซ่ (sprocket) มีข้อดีคือ",
+  "c": [
+   "runs more quietly",
+   "cannot slip, so the speed ratio stays exact",
+   "needs no lubrication",
+   "reverses the direction of rotation"
+  ],
+  "ct": [
+   "ทำงานเงียบกว่า",
+   "ไม่ลื่นไถล อัตราส่วนความเร็วจึงคงที่แม่นยำ",
+   "ไม่ต้องหล่อลื่น",
+   "กลับทิศทางการหมุน"
+  ],
+  "a": 1,
+  "e": "ฟันของเฟืองโซ่เกี่ยวกับข้อโซ่ จึงไม่มีการลื่นไถล (positive drive) ส่งแรงได้มากและรักษาจังหวะได้แม่น แต่โซ่เสียงดังกว่าและต้องหล่อลื่น และเฟืองโซ่ทั้งสองยังหมุนทิศเดียวกันเหมือนสายพานแบบไม่ไขว้"
+ },
+ {
+  "id": "w-mc1-036",
+  "cat": "MC",
+  "q": "A motor with a 3-inch pulley turns at 1,200 rpm and drives a 9-inch pulley by belt. A 4-inch pulley fixed on the same shaft as the 9-inch pulley drives an 8-inch pulley with a second belt. How fast does the 8-inch pulley turn?",
+  "qt": "มอเตอร์ที่มีพูลเลย์ขนาด 3 นิ้วหมุน 1,200 รอบต่อนาที ขับพูลเลย์ขนาด 9 นิ้วด้วยสายพาน พูลเลย์ขนาด 4 นิ้วซึ่งยึดอยู่บนเพลาเดียวกับพูลเลย์ 9 นิ้ว ขับพูลเลย์ขนาด 8 นิ้วด้วยสายพานเส้นที่สอง พูลเลย์ 8 นิ้วหมุนเร็วเท่าใด",
+  "c": [
+   "100 rpm",
+   "200 rpm",
+   "400 rpm",
+   "7,200 rpm"
+  ],
+  "ct": [
+   "100 rpm",
+   "200 rpm",
+   "400 rpm",
+   "7,200 rpm"
+  ],
+  "a": 1,
+  "e": "ช่วงแรก: 1,200 × 3 ÷ 9 = 400 rpm พูลเลย์ 4 นิ้วอยู่บนเพลาเดียวกันจึงหมุน 400 rpm เท่ากัน ช่วงที่สอง: 400 × 4 ÷ 8 = 200 rpm คำตอบ 400 rpm ผิดเพราะคิดแค่ช่วงแรก ของที่อยู่บนเพลาเดียวกันหมุนเร็วเท่ากันเสมอ"
+ },
+ {
+  "id": "w-mc1-037",
+  "cat": "MC",
+  "q": "An electric motor drives a fan through a belt and two pulleys. Without changing the motor's speed, which change would make the fan turn faster?",
+  "qt": "มอเตอร์ไฟฟ้าขับพัดลมผ่านสายพานและพูลเลย์สองตัว ถ้าไม่เปลี่ยนความเร็วของมอเตอร์ การเปลี่ยนแปลงข้อใดทำให้พัดลมหมุนเร็วขึ้น",
+  "c": [
+   "Fitting a larger pulley on the fan",
+   "Fitting a smaller pulley on the motor",
+   "Fitting a larger pulley on the motor",
+   "Using a longer belt with the same two pulleys"
+  ],
+  "ct": [
+   "ใส่พูลเลย์ที่ใหญ่ขึ้นที่พัดลม",
+   "ใส่พูลเลย์ที่เล็กลงที่มอเตอร์",
+   "ใส่พูลเลย์ที่ใหญ่ขึ้นที่มอเตอร์",
+   "ใช้สายพานที่ยาวขึ้นกับพูลเลย์สองตัวเดิม"
+  ],
+  "a": 2,
+  "e": "ความเร็วตัวตาม = ความเร็วตัวขับ × (เส้นผ่านศูนย์กลางตัวขับ ÷ เส้นผ่านศูนย์กลางตัวตาม) จะให้ตัวตามเร็วขึ้นต้องเพิ่มขนาดพูลเลย์ตัวขับหรือลดขนาดพูลเลย์ตัวตาม ความยาวสายพานไม่มีผลต่ออัตราส่วนความเร็ว"
+ },
+ {
+  "id": "w-mc1-038",
+  "cat": "MC",
+  "q": "A drill press has a stepped (cone) pulley on the motor and a matching stepped pulley on the spindle, joined by one belt that can be moved from step to step. The spindle turns fastest when the belt is on the",
+  "qt": "สว่านแท่นมีพูลเลย์แบบขั้นบันได (stepped pulley) ที่มอเตอร์และอีกชุดที่แกนสว่าน (spindle) ต่อกันด้วยสายพานเส้นเดียวที่ย้ายไปมาระหว่างขั้นได้ แกนสว่านจะหมุนเร็วที่สุดเมื่อสายพานอยู่ที่",
+  "c": [
+   "smallest motor step and the largest spindle step",
+   "largest step on both pulleys",
+   "smallest step on both pulleys",
+   "largest motor step and the smallest spindle step"
+  ],
+  "ct": [
+   "ขั้นเล็กที่สุดของมอเตอร์ และขั้นใหญ่ที่สุดของแกนสว่าน",
+   "ขั้นใหญ่ที่สุดของทั้งสองพูลเลย์",
+   "ขั้นเล็กที่สุดของทั้งสองพูลเลย์",
+   "ขั้นใหญ่ที่สุดของมอเตอร์ และขั้นเล็กที่สุดของแกนสว่าน"
+  ],
+  "a": 3,
+  "e": "พูลเลย์ขับใหญ่ + พูลเลย์ตามเล็ก = ตัวตามหมุนเร็วที่สุด ถ้ากลับกัน (ขับเล็ก ตามใหญ่) จะได้ความเร็วต่ำสุดแต่แรงบิดสูงสุด ซึ่งเหมาะกับการเจาะโลหะแข็งด้วยดอกใหญ่"
+ },
+ {
+  "id": "w-mc1-039",
+  "cat": "MC",
+  "q": "A cyclist is about to climb a very steep hill and wants pedaling to be as easy as possible. Which gear combination should the cyclist choose?",
+  "qt": "นักปั่นจักรยานกำลังจะขึ้นเนินที่ชันมาก และอยากให้ถีบบันไดเบาแรงที่สุด ควรเลือกเกียร์แบบใด",
+  "c": [
+   "Large front chainring and small rear sprocket",
+   "Small front chainring and large rear sprocket",
+   "Large front chainring and large rear sprocket",
+   "Small front chainring and small rear sprocket"
+  ],
+  "ct": [
+   "จานหน้าใหญ่ และเฟืองหลังเล็ก",
+   "จานหน้าเล็ก และเฟืองหลังใหญ่",
+   "จานหน้าใหญ่ และเฟืองหลังใหญ่",
+   "จานหน้าเล็ก และเฟืองหลังเล็ก"
+  ],
+  "a": 1,
+  "e": "จานหน้าเล็กขับเฟืองหลังใหญ่ = ทดรอบลง ล้อหลังหมุนน้อยรอบต่อการถีบหนึ่งรอบ แต่ได้แรงบิดที่ล้อมากที่สุด จึงเบาแรงที่สุด จานหน้าใหญ่ + เฟืองหลังเล็กคือเกียร์สูงสำหรับทำความเร็วบนทางราบ"
+ },
+ {
+  "id": "w-mc1-040",
+  "cat": "MC",
+  "q": "A bicycle has a 42-tooth front chainring and a 14-tooth rear sprocket. The rear wheel travels 7 ft along the ground for each turn it makes. How far does the bicycle travel for one complete turn of the pedals?",
+  "qt": "จักรยานคันหนึ่งมีจานหน้า 42 ฟัน และเฟืองหลัง 14 ฟัน ล้อหลังเคลื่อนที่ไปตามพื้นได้ 7 ฟุตต่อการหมุนหนึ่งรอบ เมื่อถีบบันไดครบหนึ่งรอบ จักรยานจะเคลื่อนที่ไปได้ไกลเท่าใด",
+  "c": [
+   "3 ft",
+   "7 ft",
+   "14 ft",
+   "21 ft"
+  ],
+  "ct": [
+   "3 ฟุต",
+   "7 ฟุต",
+   "14 ฟุต",
+   "21 ฟุต"
+  ],
+  "a": 3,
+  "e": "ถีบ 1 รอบ โซ่เคลื่อนไป 42 ฟัน เฟืองหลัง (และล้อหลัง) จึงหมุน 42 ÷ 14 = 3 รอบ ระยะทาง = 3 × 7 = 21 ฟุต คำตอบ 7 ฟุตผิดเพราะคิดว่าถีบ 1 รอบ ล้อหมุน 1 รอบ"
+ },
+ {
+  "id": "w-mc1-041",
+  "cat": "MC",
+  "q": "On a bicycle, the front chainring and the rear sprocket are joined by a chain. Compared with the front chainring, the rear sprocket turns",
+  "qt": "ในจักรยาน จานหน้าและเฟืองหลังเชื่อมกันด้วยโซ่ เมื่อเทียบกับจานหน้าแล้ว เฟืองหลังจะหมุน",
+  "c": [
+   "in the same direction",
+   "in the opposite direction",
+   "in the opposite direction only in high gear",
+   "first one way and then the other"
+  ],
+  "ct": [
+   "ไปทิศทางเดียวกัน",
+   "ไปทิศทางตรงข้าม",
+   "ไปทิศทางตรงข้ามเฉพาะตอนเกียร์สูง",
+   "สลับไปมาสองทิศทาง"
+  ],
+  "a": 0,
+  "e": "เฟืองโซ่ที่ต่อกันด้วยโซ่ (เหมือนพูลเลย์กับสายพานที่ไม่ไขว้) หมุนทิศเดียวกัน เฉพาะเฟืองที่ฟันขบกันโดยตรงเท่านั้นที่หมุนสวนทางกัน อย่าสับสนระหว่างโซ่กับเฟืองขบ"
+ },
+ {
+  "id": "w-mc1-042",
+  "cat": "MC",
+  "q": "While riding on level ground, a cyclist shifts the chain to a LARGER rear sprocket and keeps pedaling at the same rate. What happens?",
+  "qt": "ขณะปั่นบนทางราบ นักปั่นเปลี่ยนโซ่ไปที่เฟืองหลังที่ \"ใหญ่ขึ้น\" แล้วถีบบันไดด้วยอัตราเท่าเดิม จะเกิดอะไรขึ้น",
+  "c": [
+   "Pedaling gets harder, and the bicycle speeds up",
+   "Pedaling gets easier, and the bicycle speeds up",
+   "Pedaling gets harder, and the bicycle slows down",
+   "Pedaling gets easier, and the bicycle slows down"
+  ],
+  "ct": [
+   "ถีบหนักขึ้น และจักรยานเร็วขึ้น",
+   "ถีบเบาลง และจักรยานเร็วขึ้น",
+   "ถีบหนักขึ้น และจักรยานช้าลง",
+   "ถีบเบาลง และจักรยานช้าลง"
+  ],
+  "a": 3,
+  "e": "เฟืองหลังใหญ่ขึ้น = ล้อหลังหมุนน้อยรอบลงต่อการถีบหนึ่งรอบ จึงเคลื่อนที่ได้ระยะน้อยลง (ช้าลง) แต่ใช้แรงถีบน้อยลง เป็นการแลกเปลี่ยน แรงน้อยลง = ระยะทางน้อยลงต่อรอบ จะได้ทั้งเบาและเร็วพร้อมกันไม่ได้"
+ },
+ {
+  "id": "w-mc1-043",
+  "cat": "MC",
+  "q": "A cam on a rotating shaft measures 2.5 inches from the shaft center to the tip of its lobe and 1.5 inches from the shaft center to its lowest point. How far does a follower resting on the cam rise and fall during each revolution?",
+  "qt": "ลูกเบี้ยว (cam) บนเพลาหมุนวัดจากศูนย์กลางเพลาถึงยอดลูกเบี้ยวได้ 2.5 นิ้ว และจากศูนย์กลางเพลาถึงจุดต่ำสุดได้ 1.5 นิ้ว ตัวตาม (follower) ที่วางอยู่บนลูกเบี้ยวจะเคลื่อนขึ้นลงเป็นระยะเท่าใดในแต่ละรอบ",
+  "c": [
+   "0.5 inch",
+   "1 inch",
+   "2.5 inches",
+   "4 inches"
+  ],
+  "ct": [
+   "0.5 นิ้ว",
+   "1 นิ้ว",
+   "2.5 นิ้ว",
+   "4 นิ้ว"
+  ],
+  "a": 1,
+  "e": "ระยะยก (lift) ของลูกเบี้ยว = รัศมีมากสุด − รัศมีน้อยสุด = 2.5 − 1.5 = 1 นิ้ว คำตอบ 2.5 นิ้วผิดเพราะตัวตามไม่ได้เริ่มจากศูนย์กลางเพลา แต่เริ่มจากจุดต่ำสุดของลูกเบี้ยว"
+ },
+ {
+  "id": "w-mc1-044",
+  "cat": "MC",
+  "q": "In a cam mechanism, the part that rests against the edge of the rotating cam and is pushed up and down by it is called the",
+  "qt": "ในกลไกลูกเบี้ยว (cam) ชิ้นส่วนที่แตะอยู่กับขอบของลูกเบี้ยวที่หมุน และถูกดันให้เคลื่อนขึ้นลง เรียกว่า",
+  "c": [
+   "idler",
+   "follower",
+   "pawl",
+   "pinion"
+  ],
+  "ct": [
+   "เฟืองตัวกลาง (idler)",
+   "ตัวตาม (follower)",
+   "กระเดื่องกันกลับ (pawl)",
+   "เฟืองพิเนียน (pinion)"
+  ],
+  "a": 1,
+  "e": "ตัวตาม (follower) จะ \"ตาม\" รูปทรงของลูกเบี้ยว เปลี่ยนการหมุนเป็นการเคลื่อนขึ้นลง เช่น ก้านกระทุ้งวาล์วในเครื่องยนต์ ส่วน pawl คือกระเดื่องที่ใช้คู่กับเฟืองกันกลับ (ratchet) และ pinion คือเฟืองตัวเล็ก"
+ },
+ {
+  "id": "w-mc1-045",
+  "cat": "MC",
+  "q": "A piston is driven by a crank through a connecting rod. The crank pin is 2 inches from the center of the crankshaft. How far does the piston travel from one end of its stroke to the other?",
+  "qt": "ลูกสูบถูกขับด้วยข้อเหวี่ยง (crank) ผ่านก้านสูบ สลักข้อเหวี่ยงอยู่ห่างจากศูนย์กลางเพลาข้อเหวี่ยง 2 นิ้ว ลูกสูบเคลื่อนที่จากปลายช่วงชักด้านหนึ่งไปอีกด้านหนึ่งเป็นระยะเท่าใด",
+  "c": [
+   "2 inches",
+   "4 inches",
+   "8 inches",
+   "12.6 inches"
+  ],
+  "ct": [
+   "2 นิ้ว",
+   "4 นิ้ว",
+   "8 นิ้ว",
+   "12.6 นิ้ว"
+  ],
+  "a": 1,
+  "e": "ระยะชัก (stroke) = 2 × รัศมีข้อเหวี่ยง = 2 × 2 = 4 นิ้ว เพราะสลักข้อเหวี่ยงเคลื่อนจากด้านหนึ่งของวงกลมไปด้านตรงข้าม (เท่ากับเส้นผ่านศูนย์กลาง) คำตอบ 12.6 นิ้วคือเส้นรอบวง ซึ่งไม่ใช่ระยะที่ลูกสูบเคลื่อน"
+ },
+ {
+  "id": "w-mc1-046",
+  "cat": "MC",
+  "q": "The short crank handle on a boat-trailer winch is replaced with a longer one. Lifting the same load with the longer handle will take",
+  "qt": "เปลี่ยนด้ามมือหมุนสั้นของกว้านลากเรือเป็นด้ามที่ยาวขึ้น การยกภาระเท่าเดิมด้วยด้ามที่ยาวขึ้นจะต้องใช้",
+  "c": [
+   "more force on the handle, but the hand moves around a smaller circle",
+   "less force on the handle and fewer turns",
+   "less force on the handle, but the hand moves around a bigger circle",
+   "the same force, but fewer turns"
+  ],
+  "ct": [
+   "แรงที่ด้ามมากขึ้น แต่มือเคลื่อนเป็นวงกลมที่เล็กลง",
+   "แรงที่ด้ามน้อยลง และหมุนน้อยรอบลง",
+   "แรงที่ด้ามน้อยลง แต่มือต้องเคลื่อนเป็นวงกลมที่ใหญ่ขึ้น",
+   "แรงเท่าเดิม แต่หมุนน้อยรอบลง"
+  ],
+  "a": 2,
+  "e": "ด้ามยาวขึ้น = รัศมีของ \"ล้อ\" มากขึ้น ทอร์กเท่าเดิมจึงใช้แรงน้อยลง แต่จำนวนรอบที่ต้องหมุนยังเท่าเดิม (ขึ้นกับขนาดกว้าน) และมือต้องเคลื่อนที่เป็นวงกลมใหญ่ขึ้น ระยะทางรวมจึงมากขึ้น"
+ },
+ {
+  "id": "w-mc1-047",
+  "cat": "MC",
+  "q": "An L-shaped lever pivots at its corner. A push rod moves one arm, and a second rod attached to the other arm is driven in a direction at 90° to the first. This part is called a",
+  "qt": "คานรูปตัว L หมุนรอบจุดหมุนที่มุมของมัน ก้านดันตัวหนึ่งขยับแขนข้างหนึ่ง ทำให้ก้านอีกตัวที่ต่อกับแขนอีกข้างเคลื่อนที่ในทิศทำมุม 90° กับก้านแรก ชิ้นส่วนนี้เรียกว่า",
+  "c": [
+   "flywheel",
+   "worm gear",
+   "ratchet",
+   "bell crank"
+  ],
+  "ct": [
+   "ล้อช่วยแรง (flywheel)",
+   "เฟืองตัวหนอน (worm gear)",
+   "เฟืองกันกลับ (ratchet)",
+   "เบลล์แครงก์ (bell crank)"
+  ],
+  "a": 3,
+  "e": "เบลล์แครงก์ (bell crank) คือคานงอที่ใช้เปลี่ยนทิศทางการเคลื่อนที่ของก้านต่อ (linkage) มักเป็น 90° พบในระบบเบรกจักรยานและก้านบังคับเครื่องบิน ชิ้นส่วนอื่นในตัวเลือกเป็นชิ้นส่วนหมุน ไม่ใช่ก้านต่อเปลี่ยนทิศ"
+ },
+ {
+  "id": "w-mc1-048",
+  "cat": "MC",
+  "q": "A straight link is pinned to a fixed pivot. The input rod is attached 2 inches from the pivot on one side, and the output rod is attached 6 inches from the pivot on the other side. If the input rod moves 1 inch to the right, the output rod moves",
+  "qt": "ก้านตรงอันหนึ่งยึดด้วยสลักกับจุดหมุนตายตัว ก้านขาเข้าต่ออยู่ห่างจากจุดหมุน 2 นิ้วด้านหนึ่ง และก้านขาออกต่ออยู่ห่างจากจุดหมุน 6 นิ้วอีกด้านหนึ่ง ถ้าก้านขาเข้าเคลื่อนไปทางขวา 1 นิ้ว ก้านขาออกจะเคลื่อนที่",
+  "c": [
+   "3 inches to the right",
+   "1/3 inch to the left",
+   "1 inch to the left",
+   "3 inches to the left"
+  ],
+  "ct": [
+   "ไปทางขวา 3 นิ้ว",
+   "ไปทางซ้าย 1/3 นิ้ว",
+   "ไปทางซ้าย 1 นิ้ว",
+   "ไปทางซ้าย 3 นิ้ว"
+  ],
+  "a": 3,
+  "e": "จุดหมุนอยู่ระหว่างสองก้าน ปลายทั้งสองจึงเคลื่อนสวนทางกัน (ขวา → ซ้าย) และระยะเคลื่อนเป็นสัดส่วนกับระยะจากจุดหมุน: 6 ÷ 2 = 3 เท่า → 3 นิ้วไปทางซ้าย แลกกับแรงที่เหลือเพียง 1/3"
+ },
+ {
+  "id": "w-mc1-049",
+  "cat": "MC",
+  "q": "A socket wrench clicks freely when swung one way but grips and turns the bolt when swung the other way. The mechanism that allows rotation in only one direction is a",
+  "qt": "ประแจบล็อกมีเสียงคลิกและหมุนฟรีเมื่อเหวี่ยงไปทางหนึ่ง แต่จับและหมุนโบลต์เมื่อเหวี่ยงอีกทางหนึ่ง กลไกที่ยอมให้หมุนได้ทิศทางเดียวคือ",
+  "c": [
+   "rack and pinion",
+   "cam and follower",
+   "ratchet and pawl",
+   "crank and connecting rod"
+  ],
+  "ct": [
+   "แร็คแอนด์พิเนียน (rack and pinion)",
+   "ลูกเบี้ยวและตัวตาม (cam and follower)",
+   "เฟืองกันกลับและกระเดื่อง (ratchet and pawl)",
+   "ข้อเหวี่ยงและก้านสูบ (crank and connecting rod)"
+  ],
+  "a": 2,
+  "e": "เฟืองกันกลับ (ratchet) มีฟันเอียงด้านเดียว กระเดื่อง (pawl) จะไถลข้ามฟันเมื่อหมุนทางหนึ่ง (เสียงคลิก) แต่จะขัดฟันไว้เมื่อหมุนอีกทาง พบในประแจบล็อก กว้าน และสายรัดของ"
+ },
+ {
+  "id": "w-mc1-050",
+  "cat": "MC",
+  "q": "A heavy flywheel is fitted to the crankshaft of a single-cylinder engine. Its main purpose is to",
+  "qt": "ล้อช่วยแรง (flywheel) ที่หนักถูกติดตั้งกับเพลาข้อเหวี่ยงของเครื่องยนต์สูบเดียว จุดประสงค์หลักของมันคือ",
+  "c": [
+   "store rotational energy and keep the shaft turning smoothly between power strokes",
+   "increase the total energy the engine produces",
+   "reverse the direction of the crankshaft",
+   "disconnect the engine from the load"
+  ],
+  "ct": [
+   "เก็บพลังงานการหมุน และทำให้เพลาหมุนเรียบสม่ำเสมอระหว่างจังหวะระเบิด",
+   "เพิ่มพลังงานรวมที่เครื่องยนต์ผลิตได้",
+   "กลับทิศทางการหมุนของเพลาข้อเหวี่ยง",
+   "ตัดการเชื่อมต่อเครื่องยนต์ออกจากภาระ"
+  ],
+  "a": 0,
+  "e": "ล้อช่วยแรงมีมวลมากจึงมีความเฉื่อยในการหมุนสูง มันสะสมพลังงานในจังหวะระเบิดแล้วคายออกในจังหวะอื่น ทำให้รอบเครื่องไม่กระตุก มันไม่ได้สร้างพลังงานเพิ่ม และการตัดต่อกำลังเป็นหน้าที่ของคลัตช์ (clutch)"
+ },
+ {
+  "id": "w-mc1-051",
+  "cat": "MC",
+  "q": "A drive shaft must keep transmitting rotation to an axle even though the angle between them changes as the vehicle bounces. The coupling that allows this is a",
+  "qt": "เพลาขับต้องส่งการหมุนไปยังเพลาล้ออย่างต่อเนื่อง แม้ว่ามุมระหว่างเพลาทั้งสองจะเปลี่ยนไปเมื่อรถกระเด้งขึ้นลง ข้อต่อที่ทำให้ทำเช่นนี้ได้คือ",
+  "c": [
+   "ratchet",
+   "flywheel",
+   "universal joint",
+   "fixed pulley"
+  ],
+  "ct": [
+   "เฟืองกันกลับ (ratchet)",
+   "ล้อช่วยแรง (flywheel)",
+   "ข้อต่ออ่อน / ยูนิเวอร์แซลจอยต์ (universal joint)",
+   "รอกตายตัว (fixed pulley)"
+  ],
+  "a": 2,
+  "e": "ยูนิเวอร์แซลจอยต์ (U-joint) เป็นข้อต่อรูปกากบาทที่งอได้ ทำให้เพลาสองท่อนที่ไม่อยู่ในแนวเดียวกันส่งการหมุนถึงกันได้แม้มุมจะเปลี่ยน ส่วนเฟืองกันกลับมีไว้ให้หมุนทางเดียว ไม่เกี่ยวกับมุมของเพลา"
+ },
+ {
+  "id": "w-mc1-052",
+  "cat": "MC",
+  "q": "In a vehicle with a manual transmission, the part that lets the driver connect the spinning engine to the gearbox or disconnect it is the",
+  "qt": "ในรถเกียร์ธรรมดา ชิ้นส่วนที่ให้คนขับเชื่อมต่อหรือตัดการเชื่อมต่อระหว่างเครื่องยนต์ที่กำลังหมุนกับกระปุกเกียร์คือ",
+  "c": [
+   "cam",
+   "bell crank",
+   "idler gear",
+   "clutch"
+  ],
+  "ct": [
+   "ลูกเบี้ยว (cam)",
+   "เบลล์แครงก์ (bell crank)",
+   "เฟืองตัวกลาง (idler gear)",
+   "คลัตช์ (clutch)"
+  ],
+  "a": 3,
+  "e": "คลัตช์ (clutch) ใช้แรงเสียดทานระหว่างแผ่นจานเพื่อต่อหรือตัดกำลังจากเครื่องยนต์ ทำให้เปลี่ยนเกียร์หรือหยุดรถได้โดยเครื่องไม่ดับ เฟืองตัวกลาง (idler) เพียงเปลี่ยนทิศการหมุน ไม่ได้ตัดต่อกำลัง"
+ },
+ {
+  "id": "w-mc1-053",
+  "cat": "MC",
+  "q": "A worker uses a frictionless lever to raise a 300-lb rock by 0.5 ft. To do this, the worker's end of the lever moves down 3 ft. How much force does the worker apply?",
+  "qt": "คนงานใช้คานที่ไม่มีแรงเสียดทานยกก้อนหินหนัก 300 ปอนด์ขึ้น 0.5 ฟุต โดยปลายคานด้านคนงานเคลื่อนลง 3 ฟุต คนงานออกแรงเท่าใด",
+  "c": [
+   "10 lb",
+   "25 lb",
+   "50 lb",
+   "150 lb"
+  ],
+  "ct": [
+   "10 ปอนด์",
+   "25 ปอนด์",
+   "50 ปอนด์",
+   "150 ปอนด์"
+  ],
+  "a": 2,
+  "e": "งานเข้า = งานออก: แรง × 3 = 300 × 0.5 = 150 ฟุต-ปอนด์ → แรง = 150 ÷ 3 = 50 ปอนด์ คำตอบ 150 ผิดเพราะนั่นคืองาน (ฟุต-ปอนด์) ไม่ใช่แรง ปลายคานเคลื่อนไกล 6 เท่า แรงจึงเหลือ 1/6"
+ },
+ {
+  "id": "w-mc1-054",
+  "cat": "MC",
+  "q": "An electric hoist raises a 550-lb load 20 ft in 10 seconds. One horsepower equals 550 ft-lb per second. What is the hoist's power output?",
+  "qt": "รอกไฟฟ้ายกภาระหนัก 550 ปอนด์ขึ้นสูง 20 ฟุตในเวลา 10 วินาที โดย 1 แรงม้า (horsepower) เท่ากับ 550 ฟุต-ปอนด์ต่อวินาที กำลัง (power) ของรอกเป็นเท่าใด",
+  "c": [
+   "0.5 hp",
+   "1 hp",
+   "2 hp",
+   "20 hp"
+  ],
+  "ct": [
+   "0.5 แรงม้า",
+   "1 แรงม้า",
+   "2 แรงม้า",
+   "20 แรงม้า"
+  ],
+  "a": 2,
+  "e": "กำลัง = งาน ÷ เวลา = (550 × 20) ÷ 10 = 1,100 ฟุต-ปอนด์/วินาที แล้วหารด้วย 550 = 2 แรงม้า คำตอบ 20 แรงม้าผิดเพราะลืมหารด้วยเวลา 10 วินาที"
+ },
+ {
+  "id": "w-mc1-055",
+  "cat": "MC",
+  "q": "A motor lifts a 500-newton load straight up 6 meters in 10 seconds. What is its power output?",
+  "qt": "มอเตอร์ยกภาระ 500 นิวตันขึ้นในแนวดิ่ง 6 เมตรในเวลา 10 วินาที กำลัง (power) ที่ได้เป็นเท่าใด",
+  "c": [
+   "30 W",
+   "50 W",
+   "83 W",
+   "300 W"
+  ],
+  "ct": [
+   "30 วัตต์",
+   "50 วัตต์",
+   "83 วัตต์",
+   "300 วัตต์"
+  ],
+  "a": 3,
+  "e": "งาน = แรง × ระยะทาง = 500 × 6 = 3,000 จูล กำลัง = งาน ÷ เวลา = 3,000 ÷ 10 = 300 วัตต์ คำตอบ 50 วัตต์ผิดเพราะเอาแรงหารเวลาโดยไม่คูณระยะทาง จำไว้: วัตต์ = จูลต่อวินาที"
+ },
+ {
+  "id": "w-mc1-056",
+  "cat": "MC",
+  "q": "One horsepower is approximately equal to",
+  "qt": "หนึ่งแรงม้า (horsepower) มีค่าประมาณเท่ากับ",
+  "c": [
+   "100 watts",
+   "550 watts",
+   "1,000 watts",
+   "746 watts"
+  ],
+  "ct": [
+   "100 วัตต์",
+   "550 วัตต์",
+   "1,000 วัตต์",
+   "746 วัตต์"
+  ],
+  "a": 3,
+  "e": "1 แรงม้า ≈ 746 วัตต์ (ประมาณ 3/4 กิโลวัตต์) ตัวเลข 550 มักทำให้สับสน เพราะ 1 แรงม้า = 550 ฟุต-ปอนด์ต่อวินาที ซึ่งเป็นหน่วยอังกฤษ ไม่ใช่วัตต์"
+ },
+ {
+  "id": "w-mc1-057",
+  "cat": "MC",
+  "q": "A 1,000-watt motor lifts a 2,000-newton load at steady speed. Ignoring losses, how high does it raise the load in 4 seconds?",
+  "qt": "มอเตอร์กำลัง 1,000 วัตต์ยกภาระ 2,000 นิวตันด้วยความเร็วคงที่ ถ้าไม่คิดการสูญเสีย ภายใน 4 วินาทีจะยกภาระขึ้นได้สูงเท่าใด",
+  "c": [
+   "2 m",
+   "4 m",
+   "8 m",
+   "500 m"
+  ],
+  "ct": [
+   "2 เมตร",
+   "4 เมตร",
+   "8 เมตร",
+   "500 เมตร"
+  ],
+  "a": 0,
+  "e": "งานที่ทำได้ = กำลัง × เวลา = 1,000 × 4 = 4,000 จูล ความสูง = งาน ÷ แรง = 4,000 ÷ 2,000 = 2 เมตร คำตอบ 8 เมตรผิดเพราะเอา 2,000 ÷ 1,000 แล้วคูณ 4 (กลับเศษส่วน)"
+ },
+ {
+  "id": "w-mc1-058",
+  "cat": "MC",
+  "q": "Why is the efficiency of a real machine always less than 100%?",
+  "qt": "ทำไมประสิทธิภาพ (efficiency) ของเครื่องกลจริงจึงน้อยกว่า 100% เสมอ",
+  "c": [
+   "The load always moves farther than the effort",
+   "The machine increases the weight of the load",
+   "Some of the input work is used up overcoming friction",
+   "Mechanical advantage is always less than 1"
+  ],
+  "ct": [
+   "ภาระเคลื่อนที่ไกลกว่าแรงพยายามเสมอ",
+   "เครื่องกลทำให้ภาระหนักขึ้น",
+   "งานที่ใส่เข้าไปบางส่วนถูกใช้ไปในการเอาชนะแรงเสียดทาน",
+   "การได้เปรียบเชิงกลน้อยกว่า 1 เสมอ"
+  ],
+  "a": 2,
+  "e": "ประสิทธิภาพ = งานที่ได้ ÷ งานที่ใส่ × 100% เครื่องกลจริงมีแรงเสียดทานเสมอ งานที่ได้จึงน้อยกว่างานที่ใส่ การได้เปรียบเชิงกลมากกว่า 1 ได้ตามปกติ จึงไม่เกี่ยวกับการที่ประสิทธิภาพต่ำกว่า 100%"
+ },
+ {
+  "id": "w-mc1-059",
+  "cat": "MC",
+  "q": "A hand winch is 75% efficient. How much work must be put into the winch to get 300 ft-lb of useful work out of it?",
+  "qt": "กว้านมือมีประสิทธิภาพ 75% ต้องใส่งานเข้าไปเท่าใดจึงจะได้งานที่เป็นประโยชน์ออกมา 300 ฟุต-ปอนด์",
+  "c": [
+   "225 ft-lb",
+   "300 ft-lb",
+   "375 ft-lb",
+   "400 ft-lb"
+  ],
+  "ct": [
+   "225 ฟุต-ปอนด์",
+   "300 ฟุต-ปอนด์",
+   "375 ฟุต-ปอนด์",
+   "400 ฟุต-ปอนด์"
+  ],
+  "a": 3,
+  "e": "งานที่ใส่ = งานที่ได้ ÷ ประสิทธิภาพ = 300 ÷ 0.75 = 400 ฟุต-ปอนด์ คำตอบ 225 ผิดเพราะเอา 300 × 0.75 ซึ่งทำให้งานที่ใส่น้อยกว่างานที่ได้ (เป็นไปไม่ได้) งานที่ใส่ต้องมากกว่างานที่ได้เสมอ"
+ },
+ {
+  "id": "w-mc1-060",
+  "cat": "MC",
+  "q": "A machine takes in 1,000 joules of work and delivers 850 joules of useful work. What happens to most of the other 150 joules?",
+  "qt": "เครื่องกลรับงานเข้า 1,000 จูล และให้งานที่เป็นประโยชน์ออกมา 850 จูล อีก 150 จูลที่เหลือส่วนใหญ่หายไปไหน",
+  "c": [
+   "It is destroyed inside the machine",
+   "It is changed into heat by friction",
+   "It is stored as extra mechanical advantage",
+   "It is returned to the person operating the machine"
+  ],
+  "ct": [
+   "ถูกทำลายหายไปภายในเครื่องกล",
+   "ถูกเปลี่ยนเป็นความร้อนเนื่องจากแรงเสียดทาน",
+   "ถูกเก็บไว้เป็นการได้เปรียบเชิงกลเพิ่มเติม",
+   "ถูกส่งคืนให้ผู้ใช้เครื่องกล"
+  ],
+  "a": 1,
+  "e": "พลังงานไม่สูญหายและไม่ถูกทำลาย (กฎการอนุรักษ์พลังงาน) ส่วนที่ไม่ได้เป็นงานที่มีประโยชน์จะกลายเป็นความร้อน (และเสียงเล็กน้อย) จากแรงเสียดทาน นี่คือเหตุผลที่ชิ้นส่วนเครื่องจักรร้อนขึ้นและต้องหล่อลื่น"
+ },
+ {
+  "id": "w-mc1-061",
+  "cat": "MC",
+  "q": "A frictionless machine allows a 40-lb effort to lift a 200-lb load. How far must the effort move to raise the load 2 ft?",
+  "qt": "เครื่องกลที่ไม่มีแรงเสียดทานทำให้แรงพยายาม 40 ปอนด์ยกภาระ 200 ปอนด์ได้ แรงพยายามต้องเคลื่อนที่เป็นระยะเท่าใดเพื่อยกภาระขึ้น 2 ฟุต",
+  "c": [
+   "10 ft",
+   "40 ft",
+   "80 ft",
+   "400 ft"
+  ],
+  "ct": [
+   "10 ฟุต",
+   "40 ฟุต",
+   "80 ฟุต",
+   "400 ฟุต"
+  ],
+  "a": 0,
+  "e": "การได้เปรียบเชิงกล = 200 ÷ 40 = 5 แรงลดลง 5 เท่า ระยะทางจึงต้องเพิ่ม 5 เท่า: 5 × 2 = 10 ฟุต (ตรวจสอบ: 40 × 10 = 200 × 2 = 400 ฟุต-ปอนด์) คำตอบ 400 คืองาน ไม่ใช่ระยะทาง"
+ },
+ {
+  "id": "w-mc1-062",
+  "cat": "MC",
+  "q": "A 6-ft steel bar is used as a first-class lever to pry up a concrete slab. The fulcrum is placed 1 ft from the end that is under the slab, and the worker pushes down on the other end. Ignoring friction, what is the mechanical advantage?",
+  "qt": "ใช้เหล็กเส้นยาว 6 ฟุตเป็นคานอันดับ 1 งัดแผ่นคอนกรีต โดยวางจุดหมุน (fulcrum) ห่างจากปลายที่สอดใต้แผ่นคอนกรีต 1 ฟุต และคนงานกดปลายอีกด้านลง ถ้าไม่คิดแรงเสียดทาน การได้เปรียบเชิงกลเป็นเท่าใด",
+  "c": [
+   "5",
+   "6",
+   "7",
+   "12"
+  ],
+  "ct": [
+   "5",
+   "6",
+   "7",
+   "12"
+  ],
+  "a": 0,
+  "e": "แขนของภาระ = 1 ฟุต แขนของแรงพยายาม = 6 − 1 = 5 ฟุต การได้เปรียบเชิงกล = 5 ÷ 1 = 5 คำตอบ 6 ผิดเพราะใช้ความยาวทั้งเส้น ต้องวัดระยะจากจุดหมุนเสมอ ไม่ใช่จากปลายคาน"
+ },
+ {
+  "id": "w-mc1-063",
+  "cat": "MC",
+  "q": "The center of a 120-lb load in a wheelbarrow is 1 ft behind the wheel's axle. The worker lifts on the handles at a point 4 ft behind the axle. About how much upward force must the worker apply to hold the handles up?",
+  "qt": "ศูนย์กลางของภาระหนัก 120 ปอนด์ในรถเข็นล้อเดียวอยู่ห่างจากเพลาล้อไปด้านหลัง 1 ฟุต คนงานยกด้ามจับที่จุดซึ่งห่างจากเพลาล้อไปด้านหลัง 4 ฟุต คนงานต้องออกแรงยกขึ้นประมาณเท่าใดเพื่อพยุงด้ามจับไว้",
+  "c": [
+   "30 lb",
+   "40 lb",
+   "90 lb",
+   "480 lb"
+  ],
+  "ct": [
+   "30 ปอนด์",
+   "40 ปอนด์",
+   "90 ปอนด์",
+   "480 ปอนด์"
+  ],
+  "a": 0,
+  "e": "คานอันดับ 2 มีเพลาล้อเป็นจุดหมุน: แรง × 4 = 120 × 1 → แรง = 30 ปอนด์ คำตอบ 40 ปอนด์ผิดเพราะใช้ระยะ 3 ฟุต (ระหว่างภาระกับมือ) แทนที่จะวัดทั้งสองระยะจากจุดหมุน"
+ },
+ {
+  "id": "w-mc1-064",
+  "cat": "MC",
+  "q": "A person holds a 10-lb weight in the hand, 12 inches from the elbow joint, with the forearm level. The biceps muscle pulls straight up on the forearm 2 inches from the elbow. Ignoring the weight of the arm, about how much force must the muscle provide?",
+  "qt": "คนหนึ่งถือน้ำหนัก 10 ปอนด์ไว้ในมือ ห่างจากข้อศอก 12 นิ้ว โดยปลายแขนอยู่ในแนวระดับ กล้ามเนื้อไบเซปส์ดึงปลายแขนขึ้นตรง ๆ ที่จุดห่างจากข้อศอก 2 นิ้ว ถ้าไม่คิดน้ำหนักของแขน กล้ามเนื้อต้องออกแรงประมาณเท่าใด",
+  "c": [
+   "2 lb",
+   "10 lb",
+   "20 lb",
+   "60 lb"
+  ],
+  "ct": [
+   "2 ปอนด์",
+   "10 ปอนด์",
+   "20 ปอนด์",
+   "60 ปอนด์"
+  ],
+  "a": 3,
+  "e": "สมดุลทอร์กรอบข้อศอก: แรงกล้ามเนื้อ × 2 = 10 × 12 → แรง = 120 ÷ 2 = 60 ปอนด์ คานอันดับ 3 ต้องใช้แรงพยายาม \"มากกว่า\" ภาระเสมอ คำตอบที่น้อยกว่า 10 ปอนด์จึงผิดแน่นอน สิ่งที่ได้แลกมาคือมือเคลื่อนที่ได้ไกลและเร็ว"
+ },
+ {
+  "id": "w-mc1-065",
+  "cat": "MC",
+  "q": "In a hand-cranked egg beater, a large gear on the crank drives small gears on the beater shafts. This arrangement makes the beaters",
+  "qt": "ในเครื่องตีไข่แบบมือหมุน เฟืองใหญ่ที่มือหมุนจะขับเฟืองเล็กที่แกนหัวตี การจัดเรียงแบบนี้ทำให้หัวตี",
+  "c": [
+   "turn slower than the crank, with more torque",
+   "turn at the same speed as the crank",
+   "turn faster than the crank, with less torque",
+   "turn faster than the crank, with more torque"
+  ],
+  "ct": [
+   "หมุนช้ากว่ามือหมุน โดยมีแรงบิดมากขึ้น",
+   "หมุนเร็วเท่ากับมือหมุน",
+   "หมุนเร็วกว่ามือหมุน โดยมีแรงบิดน้อยลง",
+   "หมุนเร็วกว่ามือหมุน โดยมีแรงบิดมากขึ้น"
+  ],
+  "a": 2,
+  "e": "เฟืองใหญ่ขับเฟืองเล็ก = ทดรอบขึ้น: เฟืองเล็กหมุนหลายรอบต่อเฟืองใหญ่หนึ่งรอบ จึงได้ความเร็วเพิ่มแต่แรงบิดลดลงในสัดส่วนเดียวกัน ได้ความเร็วก็ต้องเสียแรงบิด จะได้ทั้งสองอย่างไม่ได้"
+ }
+]

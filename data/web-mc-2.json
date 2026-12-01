@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "w-mc2-001",
+  "cat": "MC",
+  "q": "A performer quickly yanks a smooth tablecloth out from under a set of plates, and the plates stay almost exactly where they were. The plates stay put mainly because of",
+  "qt": "นักแสดงกระตุกผ้าปูโต๊ะผิวลื่นออกจากใต้จานอย่างรวดเร็ว แล้วจานยังอยู่เกือบตำแหน่งเดิม จานอยู่กับที่ได้เป็นเพราะอะไรเป็นหลัก",
+  "c": [
+   "the extra friction created by the fast pull",
+   "their inertia",
+   "an increase in the pull of gravity",
+   "air pressure pushing them sideways"
+  ],
+  "ct": [
+   "แรงเสียดทานที่เพิ่มขึ้นจากการดึงเร็ว",
+   "ความเฉื่อย (inertia) ของจาน",
+   "แรงโน้มถ่วงที่เพิ่มขึ้น",
+   "ความดันอากาศดันจานไปด้านข้าง"
+  ],
+  "a": 1,
+  "e": "วัตถุที่อยู่นิ่งมีแนวโน้มจะอยู่นิ่งต่อไป (กฎข้อ 1 ของนิวตัน) ดึงผ้าเร็วมาก แรงเสียดทานจึงกระทำกับจานแค่ช่วงสั้น ๆ ไม่พอจะทำให้จานเคลื่อนตาม การดึงเร็วไม่ได้ทำให้แรงเสียดทานมากขึ้น จำ: inertia = ขี้เกียจเปลี่ยนสภาพการเคลื่อนที่"
+ },
+ {
+  "id": "w-mc2-002",
+  "cat": "MC",
+  "q": "Which of these objects has the greatest inertia?",
+  "qt": "วัตถุใดต่อไปนี้มีความเฉื่อย (inertia) มากที่สุด",
+  "c": [
+   "A baseball thrown at 90 mph",
+   "A bicycle coasting at 20 mph",
+   "An empty shopping cart rolling downhill",
+   "A fully loaded dump truck that is parked"
+  ],
+  "ct": [
+   "ลูกเบสบอลที่ถูกขว้างด้วยความเร็ว 90 ไมล์/ชม.",
+   "จักรยานที่ไหลไปด้วยความเร็ว 20 ไมล์/ชม.",
+   "รถเข็นเปล่าที่ไหลลงเนิน",
+   "รถดัมพ์บรรทุกเต็มคันที่จอดอยู่"
+  ],
+  "a": 3,
+  "e": "ความเฉื่อยขึ้นกับมวล (mass) อย่างเดียว ไม่เกี่ยวกับความเร็ว รถดัมพ์มีมวลมากที่สุดจึงมีความเฉื่อยมากที่สุดแม้จอดนิ่ง ลูกเบสบอลเร็วก็จริงแต่มวลน้อย อย่าสับสนกับโมเมนตัมซึ่งต้องใช้ความเร็วด้วย"
+ },
+ {
+  "id": "w-mc2-003",
+  "cat": "MC",
+  "q": "A crate has a mass of 30 kg. Taking g = 10 m/s², about how much upward force is needed to lift it straight up at a steady speed?",
+  "qt": "ลังใบหนึ่งมีมวล 30 กก. ให้ g = 10 m/s² ต้องใช้แรงยกขึ้นประมาณเท่าใดเพื่อยกลังขึ้นตรง ๆ ด้วยความเร็วคงที่",
+  "c": [
+   "300 N",
+   "30 N",
+   "3 N",
+   "3,000 N"
+  ],
+  "ct": [
+   "300 N",
+   "30 N",
+   "3 N",
+   "3,000 N"
+  ],
+  "a": 0,
+  "e": "ความเร็วคงที่แปลว่าแรงลัพธ์เป็นศูนย์ แรงยกจึงเท่ากับน้ำหนัก W = mg = 30 × 10 = 300 N คำตอบ 30 N ผิดเพราะเอามวล (กก.) มาเป็นน้ำหนัก (นิวตัน) มวลกับน้ำหนักไม่ใช่สิ่งเดียวกัน"
+ },
+ {
+  "id": "w-mc2-004",
+  "cat": "MC",
+  "q": "A rocket can speed up in outer space, where there is no air, because",
+  "qt": "จรวดสามารถเร่งความเร็วในอวกาศซึ่งไม่มีอากาศได้ เพราะ",
+  "c": [
+   "its exhaust pushes against the air left behind it",
+   "there is no gravity anywhere in space",
+   "the gases it throws backward push the rocket forward",
+   "the vacuum of space pulls the rocket ahead"
+  ],
+  "ct": [
+   "ไอพ่นดันกับอากาศที่อยู่ด้านหลัง",
+   "ในอวกาศไม่มีแรงโน้มถ่วงเลย",
+   "แก๊สที่จรวดพ่นไปข้างหลังดันจรวดไปข้างหน้า",
+   "สุญญากาศในอวกาศดูดจรวดไปข้างหน้า"
+  ],
+  "a": 2,
+  "e": "กฎข้อ 3 ของนิวตัน: จรวดออกแรงดันแก๊สไปข้างหลัง แก๊สก็ออกแรงเท่ากันดันจรวดไปข้างหน้า (action–reaction) ไม่จำเป็นต้องมีอากาศให้ดัน ตัวเลือกแรกจึงเป็นความเข้าใจผิดที่พบบ่อย"
+ },
+ {
+  "id": "w-mc2-005",
+  "cat": "MC",
+  "q": "A book weighing 12 N rests motionless on a level table. How large is the upward force that the table exerts on the book?",
+  "qt": "หนังสือหนัก 12 N วางนิ่งบนโต๊ะราบ โต๊ะออกแรงดันหนังสือขึ้นขนาดเท่าใด",
+  "c": [
+   "0 N",
+   "6 N",
+   "12 N",
+   "24 N"
+  ],
+  "ct": [
+   "0 N",
+   "6 N",
+   "12 N",
+   "24 N"
+  ],
+  "a": 2,
+  "e": "หนังสืออยู่นิ่ง = สมดุล (equilibrium) แรงลัพธ์ต้องเป็นศูนย์ โต๊ะจึงดันขึ้น 12 N เท่ากับน้ำหนักที่กดลง ถ้าเป็น 0 N หนังสือจะตกทะลุโต๊ะ ถ้าเป็น 24 N หนังสือจะลอยขึ้น"
+ },
+ {
+  "id": "w-mc2-006",
+  "cat": "MC",
+  "q": "A 5-kg box is pushed across a floor with a horizontal force of 30 N. Friction on the box is 10 N. What is the box's acceleration?",
+  "qt": "กล่องมวล 5 กก. ถูกผลักไปบนพื้นด้วยแรงแนวราบ 30 N โดยมีแรงเสียดทาน 10 N กระทำกับกล่อง กล่องมีความเร่งเท่าใด",
+  "c": [
+   "2 m/s²",
+   "4 m/s²",
+   "6 m/s²",
+   "8 m/s²"
+  ],
+  "ct": [
+   "2 m/s²",
+   "4 m/s²",
+   "6 m/s²",
+   "8 m/s²"
+  ],
+  "a": 1,
+  "e": "ต้องใช้แรงลัพธ์ (net force) ก่อน: 30 − 10 = 20 N แล้ว a = F/m = 20 ÷ 5 = 4 m/s² คำตอบ 6 m/s² ผิดเพราะลืมหักแรงเสียดทาน (30 ÷ 5)"
+ },
+ {
+  "id": "w-mc2-007",
+  "cat": "MC",
+  "q": "A person stands on a bathroom scale inside an elevator. The scale shows its highest reading when the elevator is",
+  "qt": "คนหนึ่งยืนบนตาชั่งในลิฟต์ ตาชั่งจะอ่านค่าได้สูงสุดเมื่อลิฟต์",
+  "c": [
+   "moving upward at a steady speed",
+   "moving downward at a steady speed",
+   "just starting to move downward",
+   "just starting to move upward"
+  ],
+  "ct": [
+   "เคลื่อนที่ขึ้นด้วยความเร็วคงที่",
+   "เคลื่อนที่ลงด้วยความเร็วคงที่",
+   "เพิ่งเริ่มเคลื่อนที่ลง",
+   "เพิ่งเริ่มเคลื่อนที่ขึ้น"
+  ],
+  "a": 3,
+  "e": "ตอนเริ่มขึ้น ลิฟต์เร่งขึ้น พื้นต้องดันคนด้วยแรงมากกว่าน้ำหนักเพื่อให้เกิดความเร่ง ตาชั่งจึงอ่านค่ามากขึ้น ถ้าความเร็วคงที่ (ไม่ว่าขึ้นหรือลง) แรงลัพธ์เป็นศูนย์ ตาชั่งอ่านเท่าน้ำหนักปกติ"
+ },
+ {
+  "id": "w-mc2-008",
+  "cat": "MC",
+  "q": "A skydiver has been falling long enough to reach a steady speed (terminal velocity). At that moment, the air resistance on the skydiver is",
+  "qt": "นักดิ่งพสุธาตกลงมานานจนมีความเร็วคงที่ (terminal velocity) ขณะนั้นแรงต้านอากาศที่กระทำกับนักดิ่งพสุธา",
+  "c": [
+   "equal to the skydiver's weight",
+   "greater than the skydiver's weight",
+   "less than the skydiver's weight",
+   "zero"
+  ],
+  "ct": [
+   "เท่ากับน้ำหนักของนักดิ่งพสุธา",
+   "มากกว่าน้ำหนักของนักดิ่งพสุธา",
+   "น้อยกว่าน้ำหนักของนักดิ่งพสุธา",
+   "เป็นศูนย์"
+  ],
+  "a": 0,
+  "e": "ความเร็วคงที่ = ไม่มีความเร่ง = แรงลัพธ์เป็นศูนย์ แรงต้านอากาศ (ขึ้น) จึงเท่ากับน้ำหนัก (ลง) พอดี ถ้าแรงต้านมากกว่าน้ำหนัก ความเร็วจะลดลง ไม่ใช่คงที่"
+ },
+ {
+  "id": "w-mc2-009",
+  "cat": "MC",
+  "q": "A truck covers the first 60 miles of a trip in 1 hour and the next 60 miles in 2 hours. What is its average speed for the whole trip?",
+  "qt": "รถบรรทุกวิ่ง 60 ไมล์แรกใช้เวลา 1 ชั่วโมง และ 60 ไมล์ถัดไปใช้เวลา 2 ชั่วโมง อัตราเร็วเฉลี่ยตลอดการเดินทางเป็นเท่าใด",
+  "c": [
+   "30 mph",
+   "40 mph",
+   "45 mph",
+   "60 mph"
+  ],
+  "ct": [
+   "30 ไมล์/ชม.",
+   "40 ไมล์/ชม.",
+   "45 ไมล์/ชม.",
+   "60 ไมล์/ชม."
+  ],
+  "a": 1,
+  "e": "อัตราเร็วเฉลี่ย = ระยะทางรวม ÷ เวลารวม = 120 ÷ 3 = 40 mph คำตอบ 45 mph ผิดเพราะเอา 60 กับ 30 มาเฉลี่ยกันตรง ๆ ซึ่งใช้ไม่ได้เมื่อเวลาแต่ละช่วงไม่เท่ากัน"
+ },
+ {
+  "id": "w-mc2-010",
+  "cat": "MC",
+  "q": "A car moving at 20 m/s brakes at a steady rate and stops in 4 seconds. How far does it travel while braking?",
+  "qt": "รถวิ่งด้วยความเร็ว 20 m/s เบรกด้วยอัตราคงที่และหยุดใน 4 วินาที รถเคลื่อนที่ได้ระยะทางเท่าใดระหว่างเบรก",
+  "c": [
+   "5 m",
+   "20 m",
+   "40 m",
+   "80 m"
+  ],
+  "ct": [
+   "5 ม.",
+   "20 ม.",
+   "40 ม.",
+   "80 ม."
+  ],
+  "a": 2,
+  "e": "เมื่อความเร็วลดลงสม่ำเสมอ ใช้ความเร็วเฉลี่ย = (20 + 0) ÷ 2 = 10 m/s ระยะทาง = 10 × 4 = 40 ม. คำตอบ 80 ม. ผิดเพราะคิดว่ารถวิ่ง 20 m/s ตลอด 4 วินาที"
+ },
+ {
+  "id": "w-mc2-011",
+  "cat": "MC",
+  "q": "A car drives around a circular track at a constant 30 mph. Which statement about its motion is correct?",
+  "qt": "รถวิ่งรอบสนามวงกลมด้วยอัตราเร็วคงที่ 30 ไมล์/ชม. ข้อใดกล่าวถึงการเคลื่อนที่ของรถได้ถูกต้อง",
+  "c": [
+   "Both its speed and its velocity are constant",
+   "Its velocity is constant but its speed is changing",
+   "It is not accelerating because the speedometer reading does not change",
+   "Its speed is constant but its velocity is changing"
+  ],
+  "ct": [
+   "ทั้งอัตราเร็วและความเร็วคงที่",
+   "ความเร็วคงที่แต่อัตราเร็วเปลี่ยน",
+   "รถไม่มีความเร่งเพราะเข็มไมล์ไม่เปลี่ยน",
+   "อัตราเร็ว (speed) คงที่ แต่ความเร็ว (velocity) เปลี่ยนตลอด"
+  ],
+  "a": 3,
+  "e": "ความเร็ว (velocity) รวมทิศทางด้วย เมื่อรถเลี้ยวตลอดเวลา ทิศเปลี่ยน ความเร็วจึงเปลี่ยนแม้อัตราเร็ว (speed) เท่าเดิม และการเปลี่ยนทิศถือเป็นความเร่ง ตัวเลือกที่บอกว่าไม่มีความเร่งจึงผิด"
+ },
+ {
+  "id": "w-mc2-012",
+  "cat": "MC",
+  "q": "Which object has the same momentum as a 2-kg ball moving at 6 m/s?",
+  "qt": "วัตถุใดมีโมเมนตัม (momentum) เท่ากับลูกบอลมวล 2 กก. ที่เคลื่อนที่ด้วยความเร็ว 6 m/s",
+  "c": [
+   "A 4-kg ball moving at 3 m/s",
+   "A 4-kg ball moving at 6 m/s",
+   "A 1-kg ball moving at 6 m/s",
+   "A 6-kg ball moving at 6 m/s"
+  ],
+  "ct": [
+   "ลูกบอล 4 กก. ความเร็ว 3 m/s",
+   "ลูกบอล 4 กก. ความเร็ว 6 m/s",
+   "ลูกบอล 1 กก. ความเร็ว 6 m/s",
+   "ลูกบอล 6 กก. ความเร็ว 6 m/s"
+  ],
+  "a": 0,
+  "e": "โมเมนตัม p = m × v ลูกแรก = 2 × 6 = 12 kg·m/s ลูก 4 กก. ที่ 3 m/s = 4 × 3 = 12 เท่ากันพอดี ความเร็วเท่ากันไม่ได้แปลว่าโมเมนตัมเท่ากัน ต้องคูณมวลด้วยเสมอ"
+ },
+ {
+  "id": "w-mc2-013",
+  "cat": "MC",
+  "q": "A 1,000-kg railroad car rolling at 4 m/s bumps into an identical car that is standing still, and the two lock together. Ignoring friction, how fast do the joined cars move just after the collision?",
+  "qt": "ตู้รถไฟมวล 1,000 กก. วิ่งด้วยความเร็ว 4 m/s ชนกับตู้ที่เหมือนกันซึ่งจอดนิ่ง แล้วทั้งสองตู้เกี่ยวติดกัน ถ้าไม่คิดแรงเสียดทาน หลังชนตู้ทั้งสองเคลื่อนที่ด้วยความเร็วเท่าใด",
+  "c": [
+   "4 m/s",
+   "2 m/s",
+   "1 m/s",
+   "0 m/s"
+  ],
+  "ct": [
+   "4 m/s",
+   "2 m/s",
+   "1 m/s",
+   "0 m/s"
+  ],
+  "a": 1,
+  "e": "โมเมนตัมก่อนชน = หลังชน: 1,000 × 4 = (1,000 + 1,000) × v ดังนั้น v = 4,000 ÷ 2,000 = 2 m/s มวลเพิ่มเป็นสองเท่า ความเร็วจึงเหลือครึ่งหนึ่ง ไม่ใช่ 4 m/s เท่าเดิม"
+ },
+ {
+  "id": "w-mc2-014",
+  "cat": "MC",
+  "q": "Air bags and padded dashboards reduce injuries in a crash mainly because they",
+  "qt": "ถุงลมนิรภัยและแผงหน้าปัดบุนวมช่วยลดการบาดเจ็บเมื่อเกิดการชน เพราะเหตุใดเป็นหลัก",
+  "c": [
+   "reduce the total change in the passenger's momentum",
+   "make the passenger's body lighter",
+   "lengthen the time it takes the passenger to stop, so the force is smaller",
+   "speed up the stop so the force acts for less time"
+  ],
+  "ct": [
+   "ลดการเปลี่ยนโมเมนตัมทั้งหมดของผู้โดยสาร",
+   "ทำให้ร่างกายผู้โดยสารเบาลง",
+   "ยืดเวลาที่ผู้โดยสารใช้ในการหยุด ทำให้แรงที่กระทำน้อยลง",
+   "ทำให้หยุดเร็วขึ้น แรงจึงกระทำในเวลาสั้นลง"
+  ],
+  "a": 2,
+  "e": "การเปลี่ยนโมเมนตัมเท่าเดิม (จากความเร็วเดิมจนหยุด) แต่แรง × เวลา = การเปลี่ยนโมเมนตัม ถ้าเวลาหยุดนานขึ้น แรงก็น้อยลง การหยุดเร็วกลับทำให้แรงมากขึ้น จำ: หยุดนุ่ม ๆ นาน ๆ = แรงน้อย"
+ },
+ {
+  "id": "w-mc2-015",
+  "cat": "MC",
+  "q": "A wooden crate is being dragged across a concrete floor. Which change would increase the friction force on the crate the most?",
+  "qt": "กำลังลากลังไม้ไปบนพื้นคอนกรีต การเปลี่ยนแปลงใดจะทำให้แรงเสียดทานที่กระทำกับลังเพิ่มขึ้นมากที่สุด",
+  "c": [
+   "Stacking a second identical crate on top of it",
+   "Turning the crate so a smaller face touches the floor",
+   "Dragging the crate more slowly",
+   "Sweeping the floor clean and waxing it"
+  ],
+  "ct": [
+   "วางลังแบบเดียวกันอีกใบซ้อนไว้ข้างบน",
+   "พลิกลังให้ด้านที่เล็กกว่าสัมผัสพื้น",
+   "ลากลังให้ช้าลง",
+   "กวาดพื้นให้สะอาดแล้วลงแว็กซ์"
+  ],
+  "a": 0,
+  "e": "แรงเสียดทานขึ้นกับแรงกดระหว่างผิว (น้ำหนัก) และความหยาบของผิว การซ้อนลังอีกใบทำให้แรงกดเป็นสองเท่า แรงเสียดทานจึงเพิ่มเป็นประมาณสองเท่า ส่วนขนาดพื้นที่สัมผัสแทบไม่มีผลต่อแรงเสียดทาน"
+ },
+ {
+  "id": "w-mc2-016",
+  "cat": "MC",
+  "q": "A 100-lb crate sits on a level floor. It takes a horizontal push of 40 lb to start the crate sliding. If a worker pushes horizontally with only 25 lb, the friction force on the crate is",
+  "qt": "ลังหนัก 100 ปอนด์วางบนพื้นราบ ต้องใช้แรงผลักแนวราบ 40 ปอนด์จึงจะเริ่มไถล ถ้าคนงานผลักแนวราบด้วยแรงเพียง 25 ปอนด์ แรงเสียดทานที่กระทำกับลังเป็นเท่าใด",
+  "c": [
+   "0 lb",
+   "25 lb",
+   "40 lb",
+   "100 lb"
+  ],
+  "ct": [
+   "0 ปอนด์",
+   "25 ปอนด์",
+   "40 ปอนด์",
+   "100 ปอนด์"
+  ],
+  "a": 1,
+  "e": "ลังยังไม่ขยับ แรงเสียดทานสถิต (static friction) จึงเท่ากับแรงผลักพอดีคือ 25 ปอนด์ เพื่อให้แรงลัพธ์เป็นศูนย์ ค่า 40 ปอนด์เป็นแค่ค่าสูงสุดที่แรงเสียดทานสถิตทำได้ ไม่ใช่ค่าที่เกิดขึ้นตลอด"
+ },
+ {
+  "id": "w-mc2-017",
+  "cat": "MC",
+  "q": "When a driver presses the brake pedal and the car slows down, most of the car's kinetic energy is changed into",
+  "qt": "เมื่อคนขับเหยียบเบรกและรถช้าลง พลังงานจลน์ของรถส่วนใหญ่เปลี่ยนไปเป็น",
+  "c": [
+   "potential energy stored in the tires",
+   "chemical energy in the fuel",
+   "heat in the brakes",
+   "electrical energy in the battery"
+  ],
+  "ct": [
+   "พลังงานศักย์ที่เก็บไว้ในยาง",
+   "พลังงานเคมีในน้ำมันเชื้อเพลิง",
+   "ความร้อนที่เบรก",
+   "พลังงานไฟฟ้าในแบตเตอรี่"
+  ],
+  "a": 2,
+  "e": "เบรกธรรมดาใช้แรงเสียดทานระหว่างผ้าเบรกกับจาน เปลี่ยนพลังงานจลน์ (kinetic energy) เป็นความร้อน เบรกจึงร้อนหลังใช้งานหนัก พลังงานไม่ได้หายไป แต่เปลี่ยนรูป และไม่ได้กลับไปเป็นน้ำมันเชื้อเพลิง"
+ },
+ {
+  "id": "w-mc2-018",
+  "cat": "MC",
+  "q": "A box sits on a tilted ramp without sliding down. The force that keeps the box from sliding is",
+  "qt": "กล่องวางอยู่บนทางลาดเอียงโดยไม่ไถลลง แรงที่ทำให้กล่องไม่ไถลคือ",
+  "c": [
+   "kinetic friction acting down the ramp",
+   "the box's weight acting straight down",
+   "the box's inertia pushing it up the ramp",
+   "static friction acting up the ramp"
+  ],
+  "ct": [
+   "แรงเสียดทานจลน์ที่มีทิศลงตามทางลาด",
+   "น้ำหนักของกล่องที่มีทิศลงตรง ๆ",
+   "ความเฉื่อยของกล่องที่ดันกล่องขึ้นทางลาด",
+   "แรงเสียดทานสถิต (static friction) ที่มีทิศขึ้นตามทางลาด"
+  ],
+  "a": 3,
+  "e": "แรงโน้มถ่วงมีส่วนที่ดึงกล่องลงตามทางลาด แรงเสียดทานสถิตจึงต้านในทิศขึ้นทางลาดและทำให้กล่องอยู่นิ่ง แรงเสียดทานจลน์ (kinetic) เกิดเมื่อวัตถุไถลแล้วเท่านั้น และความเฉื่อยไม่ใช่แรง"
+ },
+ {
+  "id": "w-mc2-019",
+  "cat": "MC",
+  "q": "A stone is dropped from rest off a cliff. Taking g = 10 m/s² and ignoring air resistance, how far has it fallen after 2 seconds?",
+  "qt": "ปล่อยก้อนหินจากหยุดนิ่งที่หน้าผา ให้ g = 10 m/s² และไม่คิดแรงต้านอากาศ หลังผ่านไป 2 วินาที ก้อนหินตกลงมาได้ระยะทางเท่าใด",
+  "c": [
+   "20 m",
+   "10 m",
+   "40 m",
+   "5 m"
+  ],
+  "ct": [
+   "20 ม.",
+   "10 ม.",
+   "40 ม.",
+   "5 ม."
+  ],
+  "a": 0,
+  "e": "ระยะตก d = ½gt² = ½ × 10 × 2² = 20 ม. หรือคิดว่าความเร็วเพิ่มจาก 0 เป็น 20 m/s ความเร็วเฉลี่ย 10 m/s × 2 s = 20 ม. คำตอบ 40 ม. ผิดเพราะใช้ความเร็วสุดท้าย 20 m/s คูณเวลาตรง ๆ"
+ },
+ {
+  "id": "w-mc2-020",
+  "cat": "MC",
+  "q": "A ball is thrown straight up. At the very top of its path, ignoring air resistance, the ball's",
+  "qt": "โยนลูกบอลขึ้นตรง ๆ ที่จุดสูงสุดของการเคลื่อนที่ (ไม่คิดแรงต้านอากาศ) ลูกบอลมี",
+  "c": [
+   "speed and acceleration both equal to zero",
+   "speed equal to zero, but its acceleration is still downward",
+   "speed at its greatest value",
+   "acceleration pointing upward"
+  ],
+  "ct": [
+   "ทั้งอัตราเร็วและความเร่งเป็นศูนย์",
+   "อัตราเร็วเป็นศูนย์ แต่ยังมีความเร่งทิศลง",
+   "อัตราเร็วมากที่สุด",
+   "ความเร่งทิศขึ้น"
+  ],
+  "a": 1,
+  "e": "ที่จุดสูงสุดลูกบอลหยุดชั่วขณะ (อัตราเร็ว = 0) แต่แรงโน้มถ่วงยังดึงอยู่ตลอด ความเร่งจึงยังเป็น g ทิศลง ถ้าความเร่งเป็นศูนย์ด้วย ลูกบอลจะลอยค้างอยู่ตรงนั้นไม่ตกลงมา"
+ },
+ {
+  "id": "w-mc2-021",
+  "cat": "MC",
+  "q": "From the same height above level ground, one ball is thrown horizontally at the same instant a second ball is simply dropped. Ignoring air resistance, which ball hits the ground first?",
+  "qt": "จากความสูงเท่ากันเหนือพื้นราบ ลูกบอลลูกหนึ่งถูกขว้างออกไปในแนวราบ พร้อมกับที่ลูกที่สองถูกปล่อยให้ตกเฉย ๆ ถ้าไม่คิดแรงต้านอากาศ ลูกใดถึงพื้นก่อน",
+  "c": [
+   "The dropped ball, because it takes the shorter path",
+   "The thrown ball, because it is moving faster",
+   "They hit the ground at the same time",
+   "It depends on how heavy each ball is"
+  ],
+  "ct": [
+   "ลูกที่ปล่อย เพราะเส้นทางสั้นกว่า",
+   "ลูกที่ขว้าง เพราะเคลื่อนที่เร็วกว่า",
+   "ถึงพื้นพร้อมกัน",
+   "ขึ้นอยู่กับน้ำหนักของแต่ละลูก"
+  ],
+  "a": 2,
+  "e": "การเคลื่อนที่แนวราบกับแนวดิ่งเป็นอิสระต่อกัน ทั้งสองลูกเริ่มด้วยความเร็วแนวดิ่งเป็นศูนย์และตกด้วยความเร่ง g เท่ากัน จึงถึงพื้นพร้อมกัน ลูกที่ขว้างแค่ไปตกไกลกว่า ไม่ได้ตกช้าหรือเร็วกว่า"
+ },
+ {
+  "id": "w-mc2-022",
+  "cat": "MC",
+  "q": "A ball is being whirled in a horizontal circle on the end of a string. If the string suddenly breaks, the ball will",
+  "qt": "ลูกบอลถูกเหวี่ยงเป็นวงกลมในแนวราบที่ปลายเชือก ถ้าเชือกขาดกะทันหัน ลูกบอลจะ",
+  "c": [
+   "fly off in a straight line along the tangent to the circle",
+   "fly straight outward, directly away from the center",
+   "keep moving in the same circle for a while",
+   "move straight toward the center of the circle"
+  ],
+  "ct": [
+   "พุ่งออกไปเป็นเส้นตรงตามแนวสัมผัส (tangent) ของวงกลม",
+   "พุ่งออกตรง ๆ ในแนวรัศมี หนีจากจุดศูนย์กลาง",
+   "เคลื่อนที่เป็นวงกลมเดิมต่อไปอีกสักพัก",
+   "เคลื่อนที่ตรงเข้าหาจุดศูนย์กลางวงกลม"
+  ],
+  "a": 0,
+  "e": "เชือกให้แรงสู่ศูนย์กลาง (centripetal force) ที่ดึงลูกบอลให้เลี้ยว เมื่อเชือกขาด ไม่มีแรงดึงแล้ว ลูกบอลจึงไปต่อเป็นเส้นตรงตามทิศที่กำลังเคลื่อนที่ขณะนั้น คือแนวสัมผัส ไม่ได้พุ่งออกตามแนวรัศมีอย่างที่หลายคนคิด"
+ },
+ {
+  "id": "w-mc2-023",
+  "cat": "MC",
+  "q": "Two identical cars travel at the same speed. Car A takes a gentle, wide curve and car B takes a tight, sharp curve. Compared with car A, car B needs",
+  "qt": "รถสองคันเหมือนกันวิ่งด้วยอัตราเร็วเท่ากัน คัน A เข้าโค้งกว้าง คัน B เข้าโค้งแคบหักศอก เมื่อเทียบกับคัน A แล้ว คัน B ต้องการ",
+  "c": [
+   "less inward force to stay on the road",
+   "more inward force to stay on the road",
+   "the same inward force, because the speeds are equal",
+   "no inward force, only an outward force"
+  ],
+  "ct": [
+   "แรงเข้าสู่ศูนย์กลางน้อยกว่าเพื่อให้อยู่บนถนน",
+   "แรงเข้าสู่ศูนย์กลางมากกว่าเพื่อให้อยู่บนถนน",
+   "แรงเข้าสู่ศูนย์กลางเท่ากัน เพราะอัตราเร็วเท่ากัน",
+   "ไม่ต้องใช้แรงเข้าสู่ศูนย์กลาง ใช้แต่แรงหนีศูนย์กลาง"
+  ],
+  "a": 1,
+  "e": "แรงสู่ศูนย์กลาง F = mv²/r ยิ่งรัศมีโค้ง r เล็ก (โค้งแคบ) ยิ่งต้องใช้แรงมาก รถจึงหลุดโค้งแคบได้ง่ายกว่า อัตราเร็วเท่ากันไม่ได้แปลว่าแรงเท่ากันเพราะรัศมีต่างกัน"
+ },
+ {
+  "id": "w-mc2-024",
+  "cat": "MC",
+  "q": "Two workers carry a 120-lb load hanging from a light 6-ft pole. Worker A holds one end and worker B holds the other. The load hangs 2 ft from worker A. How much of the load does worker A carry?",
+  "qt": "คนงานสองคนหาบของหนัก 120 ปอนด์ที่แขวนอยู่บนคานเบายาว 6 ฟุต คนงาน A จับปลายหนึ่ง คนงาน B จับอีกปลายหนึ่ง ของแขวนห่างจาก A 2 ฟุต คนงาน A รับน้ำหนักเท่าใด",
+  "c": [
+   "40 lb",
+   "60 lb",
+   "120 lb",
+   "80 lb"
+  ],
+  "ct": [
+   "40 ปอนด์",
+   "60 ปอนด์",
+   "120 ปอนด์",
+   "80 ปอนด์"
+  ],
+  "a": 3,
+  "e": "คนที่อยู่ใกล้ของมากกว่ารับน้ำหนักมากกว่า แรงของ A = 120 × (ระยะจากของถึง B ÷ ความยาวคาน) = 120 × 4/6 = 80 ปอนด์ ส่วน B รับ 40 ปอนด์ (รวมกันได้ 120) คำตอบ 40 ปอนด์คือของ B ไม่ใช่ A"
+ },
+ {
+  "id": "w-mc2-025",
+  "cat": "MC",
+  "q": "A painter stands at the middle of a plank that rests on two sawhorses, one at each end. As the painter walks toward the left sawhorse, the load on the",
+  "qt": "ช่างทาสียืนอยู่กลางไม้กระดานที่พาดบนขาตั้งสองตัวที่ปลายแต่ละข้าง เมื่อช่างเดินไปทางขาตั้งด้านซ้าย น้ำหนักที่กดลงบน",
+  "c": [
+   "left sawhorse increases and the load on the right sawhorse decreases",
+   "left sawhorse decreases and the load on the right sawhorse increases",
+   "two sawhorses stays equal",
+   "two sawhorses both increase"
+  ],
+  "ct": [
+   "ขาตั้งซ้ายเพิ่มขึ้น และขาตั้งขวาลดลง",
+   "ขาตั้งซ้ายลดลง และขาตั้งขวาเพิ่มขึ้น",
+   "ขาตั้งทั้งสองยังเท่ากัน",
+   "ขาตั้งทั้งสองเพิ่มขึ้นทั้งคู่"
+  ],
+  "a": 0,
+  "e": "ตัวรองรับที่อยู่ใกล้น้ำหนักมากกว่าจะรับน้ำหนักมากกว่า เมื่อเดินไปทางซ้าย ขาตั้งซ้ายจึงรับมากขึ้น ขาตั้งขวารับน้อยลง แต่ผลรวมยังเท่ากับน้ำหนักทั้งหมดเท่าเดิม จึงเพิ่มทั้งคู่ไม่ได้"
+ },
+ {
+  "id": "w-mc2-026",
+  "cat": "MC",
+  "q": "A light 10-ft beam rests on a support at each end. A 500-lb machine sits on the beam 2 ft from the left support. How much of the machine's weight does the RIGHT support carry?",
+  "qt": "คานเบายาว 10 ฟุตวางบนตัวรองรับที่ปลายทั้งสองข้าง เครื่องจักรหนัก 500 ปอนด์ตั้งอยู่บนคานห่างจากตัวรองรับซ้าย 2 ฟุต ตัวรองรับด้านขวารับน้ำหนักของเครื่องจักรเท่าใด",
+  "c": [
+   "400 lb",
+   "100 lb",
+   "250 lb",
+   "500 lb"
+  ],
+  "ct": [
+   "400 ปอนด์",
+   "100 ปอนด์",
+   "250 ปอนด์",
+   "500 ปอนด์"
+  ],
+  "a": 1,
+  "e": "คิดโมเมนต์รอบตัวรองรับซ้าย: แรงขวา × 10 = 500 × 2 ได้แรงขวา = 100 ปอนด์ ตัวรองรับซ้ายที่อยู่ใกล้กว่ารับ 400 ปอนด์ อย่าสลับกัน: ฝั่งที่อยู่ไกลของรับน้อยกว่าเสมอ"
+ },
+ {
+  "id": "w-mc2-027",
+  "cat": "MC",
+  "q": "A pickup truck is most likely to roll over in a sharp turn when its heavy cargo is",
+  "qt": "รถกระบะมีโอกาสพลิกคว่ำขณะเลี้ยวหักศอกมากที่สุดเมื่อบรรทุกของหนักไว้ที่ใด",
+  "c": [
+   "laid flat on the floor of the bed",
+   "placed low between the two axles",
+   "strapped high up on a roof rack",
+   "spread evenly across the floor of the bed"
+  ],
+  "ct": [
+   "วางราบบนพื้นกระบะ",
+   "วางต่ำ ๆ ระหว่างเพลาหน้าและเพลาหลัง",
+   "มัดไว้สูงบนแร็คหลังคา",
+   "กระจายสม่ำเสมอทั่วพื้นกระบะ"
+  ],
+  "a": 2,
+  "e": "ของหนักที่อยู่สูงทำให้จุดศูนย์ถ่วง (center of gravity) สูงขึ้น เมื่อรถเอียง แนวน้ำหนักจะเลยออกนอกฐานล้อได้ง่าย รถจึงพลิกง่าย การวางของต่ำทำให้จุดศูนย์ถ่วงต่ำและมั่นคงกว่า จำ: ต่ำและกว้าง = มั่นคง"
+ },
+ {
+  "id": "w-mc2-028",
+  "cat": "MC",
+  "q": "A horizontal wooden beam is supported at both ends and sags slightly under a heavy load placed at its middle. The wood fibers along the beam are",
+  "qt": "คานไม้แนวนอนถูกรองรับที่ปลายทั้งสองข้าง และแอ่นลงเล็กน้อยเพราะมีของหนักวางอยู่ตรงกลาง เส้นใยไม้ตามแนวคานอยู่ในสภาพใด",
+  "c": [
+   "stretched along both the top and the bottom",
+   "squeezed along both the top and the bottom",
+   "stretched along the top and squeezed along the bottom",
+   "squeezed along the top and stretched along the bottom"
+  ],
+  "ct": [
+   "ถูกดึงยืดทั้งด้านบนและด้านล่าง",
+   "ถูกอัดทั้งด้านบนและด้านล่าง",
+   "ด้านบนถูกดึงยืด ด้านล่างถูกอัด",
+   "ด้านบนถูกอัด (compression) ด้านล่างถูกดึง (tension)"
+  ],
+  "a": 3,
+  "e": "เมื่อคานแอ่นลง ด้านบนโค้งสั้นลงจึงถูกอัด (compression) ด้านล่างโค้งยาวขึ้นจึงถูกดึง (tension) ลองงอไม้บรรทัดดูจะเห็นด้านนอกของโค้งยืดออก ตัวเลือกที่สลับบน–ล่างคือกรณีคานยื่น (cantilever) ไม่ใช่คานที่รองรับสองปลาย"
+ },
+ {
+  "id": "w-mc2-029",
+  "cat": "MC",
+  "q": "Two overlapping steel plates are joined by a single bolt through both. The plates are pulled in opposite directions so they try to slide past each other. The bolt is loaded mainly in",
+  "qt": "แผ่นเหล็กสองแผ่นซ้อนเหลื่อมกันและยึดด้วยสลักเกลียวตัวเดียวที่ร้อยผ่านทั้งสองแผ่น แผ่นเหล็กถูกดึงในทิศตรงข้ามกันจนพยายามไถลผ่านกัน สลักเกลียวรับแรงแบบใดเป็นหลัก",
+  "c": [
+   "compression",
+   "torsion",
+   "shear",
+   "bending along its length only"
+  ],
+  "ct": [
+   "แรงอัด (compression)",
+   "แรงบิด (torsion)",
+   "แรงเฉือน (shear)",
+   "แรงดัดตามความยาวเท่านั้น"
+  ],
+  "a": 2,
+  "e": "แรงเฉือน (shear) คือแรงที่พยายามทำให้ส่วนหนึ่งของวัสดุไถลผ่านอีกส่วนหนึ่ง เหมือนกรรไกรตัดกระดาษ แผ่นเหล็กสองแผ่นพยายามตัดสลักขาดตามขวาง ไม่ได้อัดสลักให้สั้นลง (compression) และไม่ได้บิดมัน (torsion)"
+ },
+ {
+  "id": "w-mc2-030",
+  "cat": "MC",
+  "q": "Which of these structural members can carry a load in tension but is useless in compression?",
+  "qt": "ชิ้นส่วนโครงสร้างใดต่อไปนี้รับแรงดึง (tension) ได้ แต่รับแรงอัด (compression) ไม่ได้เลย",
+  "c": [
+   "A concrete column",
+   "A brick pier",
+   "A steel I-beam",
+   "A steel cable"
+  ],
+  "ct": [
+   "เสาคอนกรีต",
+   "ตอม่ออิฐ",
+   "คานเหล็กรูปตัวไอ (I-beam)",
+   "สายเคเบิลเหล็ก"
+  ],
+  "a": 3,
+  "e": "สายเคเบิลหรือเชือกอ่อนตัวได้ ดึงแล้วตึงรับแรงได้มาก แต่ถ้าดันหรืออัดจะหย่อนพับทันที เสาคอนกรีตและอิฐตรงกันข้ามคือเก่งรับแรงอัด ส่วน I-beam รับได้ทั้งแรงดึงและแรงอัด"
+ },
+ {
+  "id": "w-mc2-031",
+  "cat": "MC",
+  "q": "A steel rod and a flexible rope of equal strength are each used to connect two parts of a machine. Which statement is correct?",
+  "qt": "ใช้แท่งเหล็ก (rod) กับเชือกอ่อน (rope) ที่แข็งแรงเท่ากันต่อชิ้นส่วนสองชิ้นของเครื่องจักร ข้อใดถูกต้อง",
+  "c": [
+   "Both can push and pull equally well",
+   "The rope can only pull; the rod can push or pull",
+   "The rope can only push; the rod can only pull",
+   "Neither can transmit a pulling force"
+  ],
+  "ct": [
+   "ทั้งคู่ส่งแรงดันและแรงดึงได้ดีเท่ากัน",
+   "เชือกส่งได้แต่แรงดึง ส่วนแท่งเหล็กส่งได้ทั้งแรงดันและแรงดึง",
+   "เชือกส่งได้แต่แรงดัน ส่วนแท่งเหล็กส่งได้แต่แรงดึง",
+   "ทั้งคู่ส่งแรงดึงไม่ได้"
+  ],
+  "a": 1,
+  "e": "เชือก โซ่ และสายเคเบิลรับได้เฉพาะแรงดึง (tension) ถ้าออกแรงดันมันจะหย่อน ส่วนแท่งแข็งรับได้ทั้งแรงดึงและแรงอัด (compression) จึงเป็นเหตุผลที่สะพานแขวนใช้สายเคเบิลรับแรงดึง และใช้เสารับแรงอัด"
+ },
+ {
+  "id": "w-mc2-032",
+  "cat": "MC",
+  "q": "A long 2-by-10 wooden board is used as a floor joist. It bends far less when it is set on its narrow edge than when it is laid flat, because on edge",
+  "qt": "ใช้ไม้กระดานยาวขนาด 2×10 นิ้วเป็นตงพื้น ไม้จะแอ่นน้อยกว่ามากเมื่อตั้งสันขึ้น เมื่อเทียบกับวางนอนราบ เพราะเมื่อตั้งสัน",
+  "c": [
+   "the board weighs less",
+   "the board is much deeper in the direction of the load",
+   "more of the board's surface touches the supports",
+   "the wood becomes harder"
+  ],
+  "ct": [
+   "ไม้มีน้ำหนักน้อยลง",
+   "ไม้มีความลึกมากกว่ามากในทิศทางที่รับน้ำหนัก",
+   "ผิวไม้สัมผัสกับตัวรองรับมากขึ้น",
+   "เนื้อไม้แข็งขึ้น"
+  ],
+  "a": 1,
+  "e": "ความแข็งแรงต่อการดัดของคานขึ้นกับความลึกในแนวรับน้ำหนักอย่างมาก ยิ่งลึกยิ่งแอ่นยาก ตั้งสันได้ความลึก 10 นิ้วแทน 2 นิ้ว น้ำหนักและเนื้อไม้เท่าเดิม และพื้นที่สัมผัสตัวรองรับกลับน้อยลงด้วยซ้ำ"
+ },
+ {
+  "id": "w-mc2-033",
+  "cat": "MC",
+  "q": "The drive shaft that carries engine power from a truck's transmission to its rear axle is loaded mainly in",
+  "qt": "เพลาขับที่ส่งกำลังเครื่องยนต์จากเกียร์ของรถบรรทุกไปยังเพลาหลัง รับแรงแบบใดเป็นหลัก",
+  "c": [
+   "tension",
+   "compression",
+   "torsion",
+   "buoyancy"
+  ],
+  "ct": [
+   "แรงดึง (tension)",
+   "แรงอัด (compression)",
+   "แรงบิด (torsion)",
+   "แรงลอยตัว (buoyancy)"
+  ],
+  "a": 2,
+  "e": "เพลาขับหมุนเพื่อส่งแรงบิด ปลายหนึ่งถูกเครื่องยนต์บิด อีกปลายหนึ่งถูกล้อต้าน เพลาจึงถูกบิดตัว เรียกว่า torsion ไม่ได้ถูกดึงให้ยาวขึ้นหรืออัดให้สั้นลง"
+ },
+ {
+  "id": "w-mc2-034",
+  "cat": "MC",
+  "q": "A weight hung from a single spring stretches it 3 inches. If a second identical spring is hooked to the end of the first (end to end, in series) and the same weight is hung from the pair, the total stretch is about",
+  "qt": "แขวนตุ้มน้ำหนักกับสปริงตัวเดียว สปริงยืด 3 นิ้ว ถ้านำสปริงแบบเดียวกันอีกตัวมาเกี่ยวต่อปลายกัน (ต่อแบบอนุกรม) แล้วแขวนตุ้มน้ำหนักเดิม ระยะยืดรวมประมาณเท่าใด",
+  "c": [
+   "1.5 inches",
+   "3 inches",
+   "9 inches",
+   "6 inches"
+  ],
+  "ct": [
+   "1.5 นิ้ว",
+   "3 นิ้ว",
+   "9 นิ้ว",
+   "6 นิ้ว"
+  ],
+  "a": 3,
+  "e": "ต่ออนุกรม สปริงแต่ละตัวรับน้ำหนักเต็ม ๆ เท่ากัน จึงยืดตัวละ 3 นิ้ว รวม 3 + 3 = 6 นิ้ว ค่า 1.5 นิ้วเป็นกรณีต่อขนาน (วางเคียงกัน) ที่สปริงช่วยกันแบ่งน้ำหนัก จำ: อนุกรม = นิ่มลง, ขนาน = แข็งขึ้น"
+ },
+ {
+  "id": "w-mc2-035",
+  "cat": "MC",
+  "q": "A steel spring is stretched far beyond its elastic limit and then released. The spring will",
+  "qt": "สปริงเหล็กถูกดึงยืดเกินขีดจำกัดความยืดหยุ่น (elastic limit) ไปมากแล้วปล่อย สปริงจะ",
+  "c": [
+   "stay permanently longer than it was",
+   "return exactly to its original length",
+   "become shorter than its original length",
+   "become stiffer and stronger than before"
+  ],
+  "ct": [
+   "ยาวกว่าเดิมอย่างถาวร",
+   "กลับมายาวเท่าเดิมพอดี",
+   "สั้นกว่าความยาวเดิม",
+   "แข็งและแข็งแรงกว่าเดิม"
+  ],
+  "a": 0,
+  "e": "ภายในขีดจำกัดความยืดหยุ่น สปริงจะคืนรูปเดิม แต่ถ้าดึงเกินขีดนี้ วัสดุจะเสียรูปถาวร (permanent deformation) ไม่กลับมายาวเท่าเดิมอีก กฎของฮุก (ยืดตามสัดส่วนของแรง) ก็ใช้ได้เฉพาะก่อนถึงขีดนี้"
+ },
+ {
+  "id": "w-mc2-036",
+  "cat": "MC",
+  "q": "A roller-coaster car starts from rest at the top of a 30-m hill and coasts with no motor. Ignoring friction, what is the tallest second hill it could just reach the top of?",
+  "qt": "รถไฟเหาะเริ่มจากหยุดนิ่งที่ยอดเนินสูง 30 ม. และไหลไปโดยไม่มีมอเตอร์ ถ้าไม่คิดแรงเสียดทาน เนินลูกที่สองสูงได้มากที่สุดเท่าใดที่รถยังขึ้นถึงยอดได้พอดี",
+  "c": [
+   "15 m",
+   "60 m",
+   "30 m",
+   "45 m"
+  ],
+  "ct": [
+   "15 ม.",
+   "60 ม.",
+   "30 ม.",
+   "45 ม."
+  ],
+  "a": 2,
+  "e": "พลังงานศักย์ที่ยอดเนินแรกเปลี่ยนเป็นพลังงานจลน์ตอนลง แล้วเปลี่ยนกลับเป็นพลังงานศักย์ตอนขึ้น (อนุรักษ์พลังงาน) รถจึงขึ้นได้สูงสุดเท่าความสูงเริ่มต้นคือ 30 ม. ไม่มีทางสูงกว่านั้นเพราะไม่มีพลังงานเพิ่มเข้ามา ในความเป็นจริงมีแรงเสียดทาน เนินถัดไปจึงต้องเตี้ยกว่า"
+ },
+ {
+  "id": "w-mc2-037",
+  "cat": "MC",
+  "q": "A car speeds up from 20 mph to 40 mph. Compared with before, its kinetic energy is now",
+  "qt": "รถเร่งความเร็วจาก 20 ไมล์/ชม. เป็น 40 ไมล์/ชม. เมื่อเทียบกับตอนแรก พลังงานจลน์ของรถตอนนี้เป็น",
+  "c": [
+   "the same",
+   "twice as great",
+   "three times as great",
+   "four times as great"
+  ],
+  "ct": [
+   "เท่าเดิม",
+   "2 เท่า",
+   "3 เท่า",
+   "4 เท่า"
+  ],
+  "a": 3,
+  "e": "KE = ½mv² พลังงานจลน์แปรตามความเร็วยกกำลังสอง ความเร็วเป็น 2 เท่า พลังงานจลน์จึงเป็น 2² = 4 เท่า ไม่ใช่ 2 เท่า นี่คือเหตุผลที่ขับเร็วขึ้นนิดเดียวระยะเบรกก็ยาวขึ้นมาก"
+ },
+ {
+  "id": "w-mc2-038",
+  "cat": "MC",
+  "q": "A 2-kg brick sits on a ledge 5 m above the ground. Taking g = 10 m/s² and ignoring air resistance, how much kinetic energy does the brick have just before it hits the ground after falling off?",
+  "qt": "อิฐมวล 2 กก. วางบนขอบสูงจากพื้น 5 ม. ให้ g = 10 m/s² และไม่คิดแรงต้านอากาศ ถ้าอิฐตกลงมา ก่อนถึงพื้นพอดีอิฐมีพลังงานจลน์เท่าใด",
+  "c": [
+   "100 J",
+   "10 J",
+   "20 J",
+   "50 J"
+  ],
+  "ct": [
+   "100 J",
+   "10 J",
+   "20 J",
+   "50 J"
+  ],
+  "a": 0,
+  "e": "พลังงานศักย์ตอนเริ่ม PE = mgh = 2 × 10 × 5 = 100 J เมื่อตกลงมาพลังงานศักย์ทั้งหมดเปลี่ยนเป็นพลังงานจลน์ จึงได้ KE = 100 J คำตอบ 10 J ผิดเพราะคูณแค่มวลกับความสูงแล้วลืม g"
+ },
+ {
+  "id": "w-mc2-039",
+  "cat": "MC",
+  "q": "A rubber ball dropped on a hard floor bounces a little lower each time. The best explanation is that",
+  "qt": "ลูกบอลยางที่ปล่อยลงบนพื้นแข็งจะกระดอนต่ำลงทีละน้อยทุกครั้ง คำอธิบายที่ดีที่สุดคือ",
+  "c": [
+   "gravity gets stronger with every bounce",
+   "some of its energy is changed into heat and sound at each bounce",
+   "the ball's mass increases each time it hits the floor",
+   "energy is destroyed whenever the ball touches the floor"
+  ],
+  "ct": [
+   "แรงโน้มถ่วงแรงขึ้นทุกครั้งที่กระดอน",
+   "พลังงานบางส่วนเปลี่ยนเป็นความร้อนและเสียงทุกครั้งที่กระดอน",
+   "มวลของลูกบอลเพิ่มขึ้นทุกครั้งที่กระทบพื้น",
+   "พลังงานถูกทำลายทุกครั้งที่ลูกบอลแตะพื้น"
+  ],
+  "a": 1,
+  "e": "พลังงานไม่สูญหายและไม่ถูกทำลาย (กฎอนุรักษ์พลังงาน) แต่ทุกครั้งที่กระทบพื้น พลังงานกลบางส่วนเปลี่ยนเป็นความร้อนและเสียง พลังงานที่เหลือให้กระดอนจึงน้อยลง ลูกบอลจึงขึ้นได้ต่ำลง"
+ },
+ {
+  "id": "w-mc2-040",
+  "cat": "MC",
+  "q": "A pendulum clock is running too fast. To make it keep correct time, the pendulum should be",
+  "qt": "นาฬิกาลูกตุ้มเดินเร็วเกินไป เพื่อให้เดินตรงเวลา ควรปรับลูกตุ้มอย่างไร",
+  "c": [
+   "made heavier",
+   "made shorter",
+   "made longer",
+   "given a bigger push"
+  ],
+  "ct": [
+   "ทำให้หนักขึ้น",
+   "ทำให้สั้นลง",
+   "ทำให้ยาวขึ้น",
+   "ผลักให้แรงขึ้น"
+  ],
+  "a": 2,
+  "e": "คาบการแกว่งของลูกตุ้มขึ้นกับความยาว ยิ่งยาวยิ่งแกว่งช้า นาฬิกาเดินเร็วแปลว่าแกว่งเร็วเกินไป จึงต้องเลื่อนตุ้มลงให้ยาวขึ้น การทำให้สั้นลงจะยิ่งเร็วขึ้น ส่วนน้ำหนักตุ้มไม่มีผลต่อคาบ"
+ },
+ {
+  "id": "w-mc2-041",
+  "cat": "MC",
+  "q": "Two pendulums have strings of exactly the same length, but one bob is a light wooden ball and the other is a heavy steel ball. Both are released from the same small angle. Ignoring air resistance, the steel pendulum",
+  "qt": "ลูกตุ้มสองอันมีเชือกยาวเท่ากันพอดี แต่อันหนึ่งเป็นลูกไม้เบา อีกอันเป็นลูกเหล็กหนัก ปล่อยจากมุมเล็ก ๆ เท่ากัน ถ้าไม่คิดแรงต้านอากาศ ลูกตุ้มเหล็กจะ",
+  "c": [
+   "swings back and forth faster",
+   "swings back and forth more slowly",
+   "stops at the bottom of its swing",
+   "takes the same time for each swing as the wooden one"
+  ],
+  "ct": [
+   "แกว่งไปมาเร็วกว่า",
+   "แกว่งไปมาช้ากว่า",
+   "หยุดที่จุดต่ำสุดของการแกว่ง",
+   "ใช้เวลาแกว่งแต่ละรอบเท่ากับลูกไม้"
+  ],
+  "a": 3,
+  "e": "คาบของลูกตุ้มขึ้นกับความยาวเชือก (และ g) เท่านั้น ไม่ขึ้นกับมวลของตุ้ม เชือกยาวเท่ากันจึงแกว่งรอบละเท่ากัน เหมือนกับที่วัตถุหนักและเบาตกด้วยความเร่งเท่ากันเมื่อไม่คิดแรงต้านอากาศ"
+ },
+ {
+  "id": "w-mc2-042",
+  "cat": "MC",
+  "q": "A sharpened knife cuts more easily than a dull one when pressed down with the same force because the sharp edge",
+  "qt": "มีดที่ลับคมแล้วตัดได้ง่ายกว่ามีดทื่อเมื่อกดด้วยแรงเท่ากัน เพราะคมมีดที่คม",
+  "c": [
+   "puts the force on a smaller area, so the pressure is higher",
+   "spreads the force over a larger area, so the pressure is higher",
+   "increases the total force the hand applies",
+   "reduces the weight of the knife"
+  ],
+  "ct": [
+   "ทำให้แรงกระทำบนพื้นที่เล็กลง ความดันจึงสูงขึ้น",
+   "กระจายแรงบนพื้นที่ใหญ่ขึ้น ความดันจึงสูงขึ้น",
+   "เพิ่มแรงทั้งหมดที่มือออก",
+   "ลดน้ำหนักของมีด"
+  ],
+  "a": 0,
+  "e": "ความดัน P = F/A แรงเท่าเดิมแต่พื้นที่สัมผัสเล็กลงมาก ความดันจึงสูงมากจนตัดเนื้อวัสดุได้ คมมีดไม่ได้เพิ่มแรงของมือ และการกระจายแรงบนพื้นที่ใหญ่จะทำให้ความดันลดลง ไม่ใช่เพิ่ม"
+ },
+ {
+  "id": "w-mc2-043",
+  "cat": "MC",
+  "q": "A 600-lb safe stands on four feet. Each foot touches the floor over an area of 3 square inches. What pressure does the safe put on the floor under its feet?",
+  "qt": "ตู้เซฟหนัก 600 ปอนด์ตั้งอยู่บนขา 4 ขา แต่ละขาสัมผัสพื้นเป็นพื้นที่ 3 ตารางนิ้ว ตู้เซฟกดพื้นใต้ขาด้วยความดันเท่าใด",
+  "c": [
+   "200 psi",
+   "50 psi",
+   "150 psi",
+   "1,800 psi"
+  ],
+  "ct": [
+   "200 psi",
+   "50 psi",
+   "150 psi",
+   "1,800 psi"
+  ],
+  "a": 1,
+  "e": "ต้องใช้พื้นที่รวมของทั้ง 4 ขา: 4 × 3 = 12 ตารางนิ้ว แล้ว P = F/A = 600 ÷ 12 = 50 psi คำตอบ 200 psi ผิดเพราะหารด้วยพื้นที่ของขาเดียว (600 ÷ 3)"
+ },
+ {
+  "id": "w-mc2-044",
+  "cat": "MC",
+  "q": "In a hydraulic press, the round output piston has twice the DIAMETER of the round input piston. Ignoring losses, the force on the output piston is how many times the input force?",
+  "qt": "ในเครื่องอัดไฮดรอลิก ลูกสูบกลมด้านออกมีเส้นผ่านศูนย์กลางเป็น 2 เท่าของลูกสูบกลมด้านเข้า ถ้าไม่คิดการสูญเสีย แรงที่ลูกสูบด้านออกเป็นกี่เท่าของแรงด้านเข้า",
+  "c": [
+   "The same",
+   "2 times",
+   "4 times",
+   "8 times"
+  ],
+  "ct": [
+   "เท่ากัน",
+   "2 เท่า",
+   "4 เท่า",
+   "8 เท่า"
+  ],
+  "a": 2,
+  "e": "ความดันเท่ากันทั้งระบบ (หลักของปาสคาล) แรงจึงแปรตามพื้นที่ลูกสูบ พื้นที่วงกลมแปรตามเส้นผ่านศูนย์กลางยกกำลังสอง เส้นผ่านศูนย์กลาง 2 เท่า พื้นที่จึงเป็น 4 เท่า แรงก็ 4 เท่า ไม่ใช่ 2 เท่า กับดัก: ต้องดูพื้นที่ ไม่ใช่เส้นผ่านศูนย์กลาง"
+ },
+ {
+  "id": "w-mc2-045",
+  "cat": "MC",
+  "q": "If air bubbles get into the brake fluid of a hydraulic brake system, the brake pedal feels soft and spongy. This happens because",
+  "qt": "ถ้ามีฟองอากาศเข้าไปในน้ำมันเบรกของระบบเบรกไฮดรอลิก แป้นเบรกจะรู้สึกนิ่มและยวบ ที่เป็นเช่นนี้เพราะ",
+  "c": [
+   "air is much heavier than brake fluid",
+   "air makes the brake fluid thicker",
+   "air increases the pressure in the brake lines",
+   "air can be compressed, but brake fluid practically cannot"
+  ],
+  "ct": [
+   "อากาศหนักกว่าน้ำมันเบรกมาก",
+   "อากาศทำให้น้ำมันเบรกข้นขึ้น",
+   "อากาศเพิ่มความดันในท่อเบรก",
+   "อากาศถูกอัดให้ยุบตัวได้ แต่น้ำมันเบรกแทบอัดไม่ได้"
+  ],
+  "a": 3,
+  "e": "ระบบไฮดรอลิกส่งแรงได้เพราะของเหลวแทบอัดไม่ได้ (incompressible) ถ้ามีอากาศ แรงเหยียบจะเสียไปกับการอัดฟองอากาศก่อน แป้นจึงยวบและแรงไปถึงล้อน้อยลง นี่คือเหตุที่ต้อง \"ไล่ลมเบรก\""
+ },
+ {
+  "id": "w-mc2-046",
+  "cat": "MC",
+  "q": "In a hydraulic jack, the small piston has an area of 1 square inch and the large piston has an area of 5 square inches. If the small piston is pushed down 10 inches, how far does the large piston rise?",
+  "qt": "ในแม่แรงไฮดรอลิก ลูกสูบเล็กมีพื้นที่ 1 ตารางนิ้ว ลูกสูบใหญ่มีพื้นที่ 5 ตารางนิ้ว ถ้ากดลูกสูบเล็กลง 10 นิ้ว ลูกสูบใหญ่จะยกขึ้นเท่าใด",
+  "c": [
+   "2 inches",
+   "5 inches",
+   "10 inches",
+   "50 inches"
+  ],
+  "ct": [
+   "2 นิ้ว",
+   "5 นิ้ว",
+   "10 นิ้ว",
+   "50 นิ้ว"
+  ],
+  "a": 0,
+  "e": "ปริมาตรของเหลวที่ถูกดันออกเท่ากับที่เข้าอีกฝั่ง: 1 × 10 = 5 × d ได้ d = 2 นิ้ว ได้แรงเพิ่ม 5 เท่าแต่ระยะเหลือ 1/5 คำตอบ 50 นิ้วผิดเพราะคูณแทนที่จะหาร ได้แรงมากต้องเสียระยะทางเสมอ"
+ },
+ {
+  "id": "w-mc2-047",
+  "cat": "MC",
+  "q": "The concrete wall of a dam is built much thicker at the bottom than at the top because",
+  "qt": "กำแพงคอนกรีตของเขื่อนสร้างให้ด้านล่างหนากว่าด้านบนมาก เพราะ",
+  "c": [
+   "water flows faster near the surface",
+   "water pressure increases with depth",
+   "concrete is weaker when it is wet",
+   "the water at the bottom is colder"
+  ],
+  "ct": [
+   "น้ำใกล้ผิวไหลเร็วกว่า",
+   "ความดันน้ำเพิ่มขึ้นตามความลึก",
+   "คอนกรีตอ่อนลงเมื่อเปียก",
+   "น้ำที่ก้นเขื่อนเย็นกว่า"
+  ],
+  "a": 1,
+  "e": "ยิ่งลึก น้ำที่อยู่ข้างบนยิ่งมากและกดทับมากขึ้น ความดันน้ำจึงเพิ่มตามความลึก ฐานเขื่อนต้องรับแรงดันมากที่สุดจึงต้องหนาที่สุด อุณหภูมิหรือความเร็วของน้ำไม่ใช่เหตุผลหลัก"
+ },
+ {
+  "id": "w-mc2-048",
+  "cat": "MC",
+  "q": "A town's water tower holds its tank high above the ground mainly so that",
+  "qt": "หอถังน้ำประปาของเมืองยกถังไว้สูงจากพื้นดินมาก เพื่ออะไรเป็นหลัก",
+  "c": [
+   "the water stays cooler",
+   "the tank is easier to refill with rainwater",
+   "the height of the water gives pressure to the taps below",
+   "the water is lighter at that height"
+  ],
+  "ct": [
+   "ให้น้ำเย็นอยู่เสมอ",
+   "ให้เติมน้ำฝนลงถังได้ง่ายขึ้น",
+   "ความสูงของน้ำสร้างแรงดันให้ก๊อกน้ำที่อยู่ต่ำกว่า",
+   "น้ำเบาลงเมื่ออยู่ที่สูง"
+  ],
+  "a": 2,
+  "e": "ความดันน้ำขึ้นกับความสูงของระดับน้ำเหนือจุดที่ใช้น้ำ ยิ่งถังอยู่สูง ความดันที่ก๊อกน้ำในบ้านยิ่งมาก โดยไม่ต้องเดินปั๊มตลอดเวลา บ้านที่อยู่สูงเกือบเท่าระดับน้ำในถังจึงมีแรงดันน้ำอ่อน"
+ },
+ {
+  "id": "w-mc2-049",
+  "cat": "MC",
+  "q": "Water pressure rises about 0.43 psi for every foot of depth. A gauge at the base of an open standpipe reads 43 psi. About how high does the water stand above the gauge?",
+  "qt": "ความดันน้ำเพิ่มขึ้นประมาณ 0.43 psi ต่อความลึก 1 ฟุต มาตรวัดที่ฐานของท่อยืนปลายเปิดอ่านได้ 43 psi ระดับน้ำสูงจากมาตรวัดประมาณเท่าใด",
+  "c": [
+   "43 ft",
+   "18.5 ft",
+   "430 ft",
+   "100 ft"
+  ],
+  "ct": [
+   "43 ฟุต",
+   "18.5 ฟุต",
+   "430 ฟุต",
+   "100 ฟุต"
+  ],
+  "a": 3,
+  "e": "ความสูง = ความดัน ÷ ความดันต่อฟุต = 43 ÷ 0.43 = 100 ฟุต คำตอบ 18.5 ฟุตผิดเพราะคูณ (43 × 0.43) แทนที่จะหาร ตรวจหน่วย: psi ÷ (psi/ฟุต) = ฟุต"
+ },
+ {
+  "id": "w-mc2-050",
+  "cat": "MC",
+  "q": "A clear U-shaped tube is open at both ends and partly filled with water. One arm is much wider than the other. When the water comes to rest, the water level in the wide arm is",
+  "qt": "ท่อใสรูปตัวยูเปิดปลายทั้งสองข้างและมีน้ำอยู่บางส่วน แขนข้างหนึ่งกว้างกว่าอีกข้างมาก เมื่อน้ำนิ่งแล้ว ระดับน้ำในแขนข้างกว้างจะ",
+  "c": [
+   "the same height as in the narrow arm",
+   "lower than in the narrow arm, because the wide arm holds more weight",
+   "higher than in the narrow arm, because it holds more water",
+   "impossible to predict without knowing the widths"
+  ],
+  "ct": [
+   "สูงเท่ากับในแขนข้างแคบ",
+   "ต่ำกว่าในแขนข้างแคบ เพราะข้างกว้างมีน้ำหนักมากกว่า",
+   "สูงกว่าในแขนข้างแคบ เพราะมีน้ำมากกว่า",
+   "บอกไม่ได้ถ้าไม่รู้ความกว้าง"
+  ],
+  "a": 0,
+  "e": "ความดันของเหลวขึ้นกับความลึกเท่านั้น ไม่ขึ้นกับรูปร่างหรือความกว้างของภาชนะ น้ำจะนิ่งเมื่อความดันที่ก้นท่อจากสองฝั่งเท่ากัน คือเมื่อระดับสูงเท่ากัน จำ: \"น้ำหาระดับของมันเอง\""
+ },
+ {
+  "id": "w-mc2-051",
+  "cat": "MC",
+  "q": "A metal block weighs 50 lb in air. When it is lowered completely under water, it pushes aside 30 lb of water. What does the block seem to weigh while it is under water?",
+  "qt": "ก้อนโลหะหนัก 50 ปอนด์เมื่อชั่งในอากาศ เมื่อหย่อนลงจมน้ำทั้งก้อน มันแทนที่น้ำหนัก 30 ปอนด์ ขณะอยู่ใต้น้ำก้อนโลหะดูเหมือนหนักเท่าใด",
+  "c": [
+   "30 lb",
+   "20 lb",
+   "50 lb",
+   "80 lb"
+  ],
+  "ct": [
+   "30 ปอนด์",
+   "20 ปอนด์",
+   "50 ปอนด์",
+   "80 ปอนด์"
+  ],
+  "a": 1,
+  "e": "แรงลอยตัว (buoyant force) เท่ากับน้ำหนักของน้ำที่ถูกแทนที่ = 30 ปอนด์ (หลักของอาร์คิมิดีส) น้ำหนักปรากฏ = 50 − 30 = 20 ปอนด์ คำตอบ 30 ปอนด์คือแรงลอยตัว ไม่ใช่น้ำหนักที่เหลือ และเพราะ 50 > 30 ก้อนนี้จึงจม"
+ },
+ {
+  "id": "w-mc2-052",
+  "cat": "MC",
+  "q": "A boat and everything in it weigh 2,000 lb, and the boat is floating at rest on a lake. What is the weight of the water the boat displaces?",
+  "qt": "เรือพร้อมของทั้งหมดในเรือหนัก 2,000 ปอนด์ และลอยนิ่งอยู่ในทะเลสาบ น้ำที่เรือแทนที่มีน้ำหนักเท่าใด",
+  "c": [
+   "Less than 2,000 lb, because the boat is floating",
+   "More than 2,000 lb, because the hull is hollow",
+   "Exactly 2,000 lb",
+   "Zero, because the boat is not sinking"
+  ],
+  "ct": [
+   "น้อยกว่า 2,000 ปอนด์ เพราะเรือลอยอยู่",
+   "มากกว่า 2,000 ปอนด์ เพราะตัวเรือกลวง",
+   "2,000 ปอนด์พอดี",
+   "ศูนย์ เพราะเรือไม่จม"
+  ],
+  "a": 2,
+  "e": "วัตถุที่ลอยนิ่งอยู่ในสมดุล แรงลอยตัวต้องเท่ากับน้ำหนักของวัตถุ และแรงลอยตัวเท่ากับน้ำหนักของน้ำที่ถูกแทนที่ เรือ 2,000 ปอนด์จึงแทนที่น้ำ 2,000 ปอนด์พอดี ถ้าบรรทุกเพิ่ม เรือจะจมลึกลงเพื่อแทนที่น้ำมากขึ้น"
+ },
+ {
+  "id": "w-mc2-053",
+  "cat": "MC",
+  "q": "A loaded cargo ship sails from a freshwater river out into the salty ocean. Because salt water is denser than fresh water, the ship will",
+  "qt": "เรือสินค้าบรรทุกเต็มลำแล่นจากแม่น้ำน้ำจืดออกสู่มหาสมุทรน้ำเค็ม เนื่องจากน้ำเค็มมีความหนาแน่นมากกว่าน้ำจืด เรือจะ",
+  "c": [
+   "sink deeper into the water",
+   "float at exactly the same level",
+   "become heavier",
+   "float a little higher in the water"
+  ],
+  "ct": [
+   "จมลึกลงในน้ำ",
+   "ลอยที่ระดับเดิมพอดี",
+   "หนักขึ้น",
+   "ลอยสูงขึ้นเล็กน้อย"
+  ],
+  "a": 3,
+  "e": "เรือต้องแทนที่น้ำที่มีน้ำหนักเท่ากับน้ำหนักเรือเสมอ น้ำเค็มหนาแน่นกว่า จึงใช้ปริมาตรน้อยกว่าก็ได้น้ำหนักเท่าเดิม เรือจึงจมน้อยลงและลอยสูงขึ้น น้ำหนักของเรือเองไม่ได้เปลี่ยน"
+ },
+ {
+  "id": "w-mc2-054",
+  "cat": "MC",
+  "q": "A solid block has a volume of 2 cubic feet and weighs 100 lb. Fresh water weighs about 62.4 lb per cubic foot. When placed in fresh water, the block will",
+  "qt": "ก้อนวัตถุตันมีปริมาตร 2 ลูกบาศก์ฟุตและหนัก 100 ปอนด์ น้ำจืดหนักประมาณ 62.4 ปอนด์ต่อลูกบาศก์ฟุต เมื่อวางลงในน้ำจืด ก้อนวัตถุจะ",
+  "c": [
+   "float, because its density is 50 lb per cubic foot",
+   "sink, because it weighs more than 62.4 lb",
+   "sink, because its density is 200 lb per cubic foot",
+   "hover in the middle, because its density equals that of water"
+  ],
+  "ct": [
+   "ลอย เพราะมีความหนาแน่น 50 ปอนด์/ลบ.ฟุต",
+   "จม เพราะหนักกว่า 62.4 ปอนด์",
+   "จม เพราะมีความหนาแน่น 200 ปอนด์/ลบ.ฟุต",
+   "ลอยปริ่มอยู่กลางน้ำ เพราะความหนาแน่นเท่ากับน้ำ"
+  ],
+  "a": 0,
+  "e": "ความหนาแน่น = น้ำหนัก ÷ ปริมาตร = 100 ÷ 2 = 50 ปอนด์/ลบ.ฟุต ซึ่งน้อยกว่าน้ำ (62.4) จึงลอย การเทียบน้ำหนักรวม 100 กับ 62.4 ตรง ๆ นั้นผิด ต้องเทียบความหนาแน่น (density) ไม่ใช่น้ำหนัก"
+ },
+ {
+  "id": "w-mc2-055",
+  "cat": "MC",
+  "q": "A submarine floating at the surface makes itself dive by",
+  "qt": "เรือดำน้ำที่ลอยอยู่ที่ผิวน้ำทำให้ตัวเองดำลงได้โดย",
+  "c": [
+   "pumping air into its ballast tanks to push the water out",
+   "letting water into its ballast tanks so that its overall density increases",
+   "shrinking the size of its hull",
+   "heating the water around it"
+  ],
+  "ct": [
+   "อัดอากาศเข้าถังอับเฉาเพื่อไล่น้ำออก",
+   "ปล่อยน้ำเข้าถังอับเฉา (ballast tank) เพื่อให้ความหนาแน่นรวมเพิ่มขึ้น",
+   "ลดขนาดตัวเรือให้เล็กลง",
+   "ทำให้น้ำรอบ ๆ ร้อนขึ้น"
+  ],
+  "a": 1,
+  "e": "ปริมาตรตัวเรือคงที่ เมื่อปล่อยน้ำเข้าถังอับเฉา น้ำหนักเพิ่มขึ้น ความหนาแน่นเฉลี่ยจึงมากกว่าน้ำและเรือจมลง การอัดอากาศไล่น้ำออกเป็นวิธีทำให้เรือลอยขึ้น ซึ่งตรงกันข้าม"
+ },
+ {
+  "id": "w-mc2-056",
+  "cat": "MC",
+  "q": "Water flows steadily at 3 ft/s through a full pipe with a cross-sectional area of 4 square inches. The pipe then narrows to 2 square inches. How fast does the water move in the narrow part?",
+  "qt": "น้ำไหลสม่ำเสมอด้วยความเร็ว 3 ฟุต/วินาทีในท่อที่เต็มและมีพื้นที่หน้าตัด 4 ตารางนิ้ว จากนั้นท่อแคบลงเหลือ 2 ตารางนิ้ว ในส่วนที่แคบน้ำไหลเร็วเท่าใด",
+  "c": [
+   "1.5 ft/s",
+   "3 ft/s",
+   "6 ft/s",
+   "12 ft/s"
+  ],
+  "ct": [
+   "1.5 ฟุต/วินาที",
+   "3 ฟุต/วินาที",
+   "6 ฟุต/วินาที",
+   "12 ฟุต/วินาที"
+  ],
+  "a": 2,
+  "e": "ปริมาณน้ำที่ไหลผ่านต่อวินาทีต้องเท่ากันทุกจุด: A₁v₁ = A₂v₂ ดังนั้น 4 × 3 = 2 × v ได้ v = 6 ฟุต/วินาที พื้นที่เหลือครึ่ง ความเร็วจึงเป็นสองเท่า คำตอบ 1.5 ผิดเพราะคิดกลับด้านว่าท่อแคบทำให้น้ำช้าลง"
+ },
+ {
+  "id": "w-mc2-057",
+  "cat": "MC",
+  "q": "A person holds one end of a strip of paper just below the lips so the rest droops downward, then blows hard across the top of the strip. The strip rises because the fast-moving air above it",
+  "qt": "คนหนึ่งถือปลายแถบกระดาษไว้ใต้ริมฝีปากเล็กน้อยให้ส่วนที่เหลือห้อยลง แล้วเป่าลมแรง ๆ ผ่านด้านบนของแถบกระดาษ แถบกระดาษยกตัวขึ้นเพราะอากาศที่เคลื่อนที่เร็วด้านบน",
+  "c": [
+   "is warmer than the air below it",
+   "pushes down harder on the paper",
+   "makes the paper lighter",
+   "has lower pressure than the still air below it"
+  ],
+  "ct": [
+   "อุ่นกว่าอากาศด้านล่าง",
+   "กดกระดาษลงแรงขึ้น",
+   "ทำให้กระดาษเบาลง",
+   "มีความดันต่ำกว่าอากาศนิ่งที่อยู่ด้านล่าง"
+  ],
+  "a": 3,
+  "e": "หลักของแบร์นูลลี (Bernoulli): ของไหลที่เคลื่อนที่เร็วขึ้นมีความดันต่ำลง อากาศนิ่งด้านล่างซึ่งมีความดันสูงกว่าจึงดันกระดาษขึ้น เป็นหลักเดียวกับแรงยกของปีกเครื่องบิน จำ: เร็ว = ความดันต่ำ"
+ },
+ {
+  "id": "w-mc2-058",
+  "cat": "MC",
+  "q": "When a person drinks through a straw, the liquid rises in the straw because",
+  "qt": "เมื่อคนดูดน้ำผ่านหลอด ของเหลวขึ้นมาในหลอดได้เพราะ",
+  "c": [
+   "atmospheric pressure on the liquid in the glass pushes it up into the low-pressure straw",
+   "the vacuum in the mouth pulls the liquid upward",
+   "the liquid becomes lighter inside the straw",
+   "the liquid is attracted to the walls of the straw"
+  ],
+  "ct": [
+   "ความดันบรรยากาศที่กดผิวของเหลวในแก้วดันของเหลวขึ้นไปในหลอดที่มีความดันต่ำ",
+   "สุญญากาศในปากดึงของเหลวขึ้นมา",
+   "ของเหลวในหลอดเบาลง",
+   "ของเหลวถูกดูดติดกับผนังหลอด"
+  ],
+  "a": 0,
+  "e": "การดูดแค่ลดความดันอากาศในหลอด ความดันบรรยากาศภายนอกซึ่งสูงกว่าจึงดันของเหลวขึ้นไป สุญญากาศไม่มีแรง \"ดึง\" ของไหลเคลื่อนที่เพราะถูกดันจากด้านความดันสูงไปด้านความดันต่ำเสมอ ปั๊มดูดน้ำก็ทำงานด้วยหลักเดียวกัน"
+ },
+ {
+  "id": "w-mc2-059",
+  "cat": "MC",
+  "q": "After a bicycle tire is pumped up quickly with a hand pump, the barrel of the pump feels warm. The main reason is that",
+  "qt": "หลังจากสูบลมยางจักรยานอย่างรวดเร็วด้วยสูบมือ กระบอกสูบจะรู้สึกอุ่น เหตุผลหลักคือ",
+  "c": [
+   "the tire sends heat back up the hose",
+   "compressing a gas raises its temperature",
+   "air becomes a liquid inside the pump",
+   "the metal barrel is under tension"
+  ],
+  "ct": [
+   "ยางส่งความร้อนย้อนกลับขึ้นมาตามสาย",
+   "การอัดแก๊สทำให้อุณหภูมิของแก๊สสูงขึ้น",
+   "อากาศกลายเป็นของเหลวในสูบ",
+   "กระบอกโลหะอยู่ภายใต้แรงดึง"
+  ],
+  "a": 1,
+  "e": "เมื่ออัดแก๊สให้มีปริมาตรเล็กลง งานที่ทำกับแก๊สจะเปลี่ยนเป็นพลังงานของโมเลกุล อุณหภูมิและความดันจึงสูงขึ้น (แรงเสียดทานของลูกสูบมีส่วนเล็กน้อยเท่านั้น) เครื่องยนต์ดีเซลใช้หลักนี้จุดระเบิดเชื้อเพลิง ตรงกันข้าม แก๊สที่ขยายตัวเร็วจะเย็นลง"
+ },
+ {
+  "id": "w-mc2-060",
+  "cat": "MC",
+  "q": "A tied-off party balloon filled with air is put into a freezer. After a while the balloon",
+  "qt": "นำลูกโป่งที่เป่าลมแล้วมัดปากไว้ใส่ในช่องแช่แข็ง ผ่านไปสักพักลูกโป่งจะ",
+  "c": [
+   "shrinks, because the cooled air inside takes up less space",
+   "swells, because cold air expands",
+   "stays the same size, because no air has escaped",
+   "bursts, because the pressure inside rises"
+  ],
+  "ct": [
+   "หดเล็กลง เพราะอากาศข้างในที่เย็นลงใช้พื้นที่น้อยลง",
+   "พองขึ้น เพราะอากาศเย็นขยายตัว",
+   "ขนาดเท่าเดิม เพราะไม่มีอากาศรั่วออก",
+   "แตก เพราะความดันข้างในสูงขึ้น"
+  ],
+  "a": 0,
+  "e": "เมื่ออุณหภูมิลดลง โมเลกุลแก๊สเคลื่อนที่ช้าลง ชนผนังเบาลง ปริมาตรของแก๊สจึงลดลง (กฎของชาร์ล: ปริมาตรแปรตามอุณหภูมิ) จำนวนอากาศเท่าเดิมก็จริง แต่ปริมาตรเปลี่ยนตามอุณหภูมิได้"
+ },
+ {
+  "id": "w-mc2-061",
+  "cat": "MC",
+  "q": "A metal lid is stuck tight on a glass jar. Holding the lid under hot running water often frees it because",
+  "qt": "ฝาโลหะติดแน่นอยู่บนขวดโหลแก้ว การเอาฝาไปรองใต้น้ำร้อนที่ไหลอยู่มักทำให้เปิดออกได้ เพราะ",
+  "c": [
+   "the hot water makes the glass shrink",
+   "the hot water acts as a strong lubricant on the threads",
+   "the metal lid expands more than the glass does",
+   "the heat lowers the air pressure outside the jar"
+  ],
+  "ct": [
+   "น้ำร้อนทำให้แก้วหดตัว",
+   "น้ำร้อนทำหน้าที่เป็นสารหล่อลื่นอย่างดีที่เกลียว",
+   "ฝาโลหะขยายตัวมากกว่าแก้ว",
+   "ความร้อนทำให้ความดันอากาศนอกขวดลดลง"
+  ],
+  "a": 2,
+  "e": "วัสดุส่วนใหญ่ขยายตัวเมื่อร้อน (thermal expansion) และโลหะขยายตัวมากกว่าแก้ว ทั้งยังร้อนเร็วกว่า ฝาจึงหลวมขึ้นเล็กน้อยและบิดออกได้ แก้วไม่ได้หดตัวเมื่อโดนความร้อน"
+ },
+ {
+  "id": "w-mc2-062",
+  "cat": "MC",
+  "q": "A vacuum (thermos) bottle keeps coffee hot for hours. The empty space between its inner and outer walls mainly cuts down heat loss by",
+  "qt": "กระติกสุญญากาศ (thermos) เก็บกาแฟให้ร้อนได้หลายชั่วโมง ช่องว่างสุญญากาศระหว่างผนังชั้นในกับชั้นนอกช่วยลดการสูญเสียความร้อนแบบใดเป็นหลัก",
+  "c": [
+   "radiation only",
+   "evaporation and friction",
+   "compression of the liquid",
+   "conduction and convection"
+  ],
+  "ct": [
+   "การแผ่รังสีอย่างเดียว",
+   "การระเหยและแรงเสียดทาน",
+   "การอัดตัวของของเหลว",
+   "การนำความร้อน (conduction) และการพาความร้อน (convection)"
+  ],
+  "a": 3,
+  "e": "การนำและการพาความร้อนต้องอาศัยตัวกลาง (อนุภาคของสสาร) ในสุญญากาศไม่มีตัวกลาง ความร้อนจึงผ่านด้วยสองวิธีนี้ไม่ได้ ส่วนการแผ่รังสี (radiation) ผ่านสุญญากาศได้ จึงต้องเคลือบผนังให้มันวาวเพื่อสะท้อนรังสีกลับอีกชั้นหนึ่ง"
+ },
+ {
+  "id": "w-mc2-063",
+  "cat": "MC",
+  "q": "A glass rod snaps suddenly when bent, while a copper wire of the same size bends and stays bent without breaking. Compared with copper, glass is more",
+  "qt": "แท่งแก้วหักทันทีเมื่อถูกงอ ขณะที่ลวดทองแดงขนาดเดียวกันงอแล้วคงรูปงอโดยไม่ขาด เมื่อเทียบกับทองแดง แก้วมีสมบัติใดมากกว่า",
+  "c": [
+   "ductile",
+   "brittle",
+   "elastic",
+   "malleable"
+  ],
+  "ct": [
+   "เหนียวดึงเป็นเส้นได้ (ductile)",
+   "เปราะ (brittle)",
+   "ยืดหยุ่น (elastic)",
+   "ตีแผ่เป็นแผ่นได้ (malleable)"
+  ],
+  "a": 1,
+  "e": "วัสดุเปราะ (brittle) จะแตกหักทันทีโดยแทบไม่เสียรูปก่อน เช่น แก้ว เซรามิก เหล็กหล่อ ส่วนทองแดงเป็นวัสดุเหนียว (ductile) ที่งอหรือดึงยืดได้มากก่อนขาด ระวัง: ductile กับ malleable เป็นสมบัติของทองแดง ไม่ใช่แก้ว"
+ },
+ {
+  "id": "w-mc2-064",
+  "cat": "MC",
+  "q": "An electric bell is ringing inside a sealed glass jar. As a pump removes the air from the jar, the bell can still be seen working but its sound fades away. This shows that sound",
+  "qt": "กระดิ่งไฟฟ้ากำลังดังอยู่ในโหลแก้วที่ปิดสนิท เมื่อปั๊มดูดอากาศออกจากโหล ยังมองเห็นกระดิ่งทำงานอยู่แต่เสียงค่อย ๆ หายไป เรื่องนี้แสดงว่าเสียง",
+  "c": [
+   "travels faster than light",
+   "is absorbed by glass",
+   "needs a material such as air to travel through",
+   "can only travel upward"
+  ],
+  "ct": [
+   "เดินทางเร็วกว่าแสง",
+   "ถูกแก้วดูดกลืน",
+   "ต้องอาศัยตัวกลาง เช่น อากาศ ในการเดินทาง",
+   "เดินทางขึ้นข้างบนได้อย่างเดียว"
+  ],
+  "a": 2,
+  "e": "เสียงคือการสั่นสะเทือนที่ส่งต่อผ่านอนุภาคของตัวกลาง (ของแข็ง ของเหลว หรือแก๊ส) เมื่อไม่มีอากาศก็ไม่มีอะไรพาการสั่นไป เสียงจึงเดินทางในสุญญากาศไม่ได้ ส่วนแสงผ่านสุญญากาศได้ จึงยังมองเห็นกระดิ่ง และตอนมีอากาศเสียงก็ผ่านแก้วออกมาได้ แก้วจึงไม่ใช่สาเหตุ"
+ },
+ {
+  "id": "w-mc2-065",
+  "cat": "MC",
+  "q": "A guitar player tightens a string and then plucks it again. Compared with before, the string now vibrates",
+  "qt": "นักกีตาร์ขึ้นสายให้ตึงขึ้นแล้วดีดอีกครั้ง เมื่อเทียบกับตอนแรก สายกีตาร์ตอนนี้สั่น",
+  "c": [
+   "more slowly, giving a lower pitch",
+   "more slowly, giving a higher pitch",
+   "at the same rate, but louder",
+   "faster, giving a higher pitch"
+  ],
+  "ct": [
+   "ช้าลง ให้เสียงต่ำลง",
+   "ช้าลง ให้เสียงสูงขึ้น",
+   "ด้วยอัตราเท่าเดิม แต่ดังขึ้น",
+   "เร็วขึ้น ให้เสียงสูงขึ้น"
+  ],
+  "a": 3,
+  "e": "สายที่ตึงขึ้นจะสั่นด้วยความถี่ (frequency) สูงขึ้น และความถี่สูง = ระดับเสียง (pitch) สูง ความดังขึ้นกับว่าดีดแรงแค่ไหน (แอมพลิจูด) ไม่ได้ขึ้นกับความตึง จำ: ตึง สั้น บาง = เสียงสูง"
+ }
+]

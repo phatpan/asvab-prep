@@ -36,6 +36,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   display: flex; align-items: center; gap: 14px; width: 100%; text-align: left;
   background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; min-height: 68px;
 }
+a.item { text-decoration: none; color: inherit; }
+.item .txt small { overflow-wrap: anywhere; }
 .item:active { transform: scale(.985); }
 .item .ico { font-size: 1.6rem; width: 36px; text-align: center; flex: none; }
 .item .txt { flex: 1; min-width: 0; }

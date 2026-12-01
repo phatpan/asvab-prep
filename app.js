@@ -11,6 +11,7 @@
   const KEY = 'asvab-prep.v1';
 
   let ALL = [];
+  let REFS = [];
   let store = { stats: {}, showTh: true };
   try { store = Object.assign(store, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* ignore */ }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { /* ignore */ } };
@@ -40,6 +41,7 @@
   const POOLS = {
     real: () => ({ title: 'ข้อสอบจริง 50 ข้อ', pool: ALL.filter((q) => q.src === 'real'), ordered: true }),
     practice: () => ({ title: 'แบบฝึกหัดจาก PDF 22 ข้อ', pool: ALL.filter((q) => q.src === 'practice'), ordered: true }),
+    web: () => ({ title: 'แนวข้อสอบจากเว็บติว', pool: ALL.filter((q) => q.src === 'web') }),
     all: () => ({ title: 'สุ่มรวมทุกหมวด', pool: ALL }),
     wrong: () => ({ title: 'ทบทวนข้อที่เคยผิด', pool: ALL.filter(missed) }),
     EI: () => ({ title: CAT.EI.name, pool: ALL.filter((q) => q.cat === 'EI') }),
@@ -88,8 +90,9 @@
         ${item('study', '📖', 'สรุปเนื้อหา (ติวก่อนสอบ)', 'สูตร คำศัพท์ และเทคนิคทั้ง 5 หมวด')}
         ${item('setup/real', '⭐', 'ข้อสอบจริง 50 ข้อ', 'ข้อที่เคยออกสอบจริง พร้อมเหตุผลทุกข้อ', 'star')}
         ${item('setup/practice', '📝', 'แบบฝึกหัดจาก PDF 22 ข้อ', 'ชุดฝึกในเอกสารทบทวน')}
+        ${ALL.some((q) => q.src === 'web') ? item('setup/web', '🌐', `แนวข้อสอบจากเว็บติว ${ALL.filter((q) => q.src === 'web').length} ข้อ`, 'หัวข้อที่เว็บติว ASVAB บอกว่าออกสอบบ่อย') : ''}
       </div>
-      <h2>ฝึกตามหมวด (ข้อสอบใหม่ 500 ข้อ + ข้อสอบจริง)</h2>
+      <h2>ฝึกตามหมวด (รวมทุกชุด)</h2>
       <div class="menu">${Object.keys(CAT).map(catItem).join('')}</div>
       <h2>ทดสอบตัวเอง</h2>
       <div class="menu">
@@ -101,8 +104,9 @@
       <div class="menu">
         <button class="item" data-act="toggleTh"><span class="ico">🇹🇭</span><span class="txt"><b>คำแปลภาษาไทย: ${store.showTh ? 'แสดงเสมอ' : 'ซ่อนไว้ (แตะเพื่อดู)'}</b><small>ซ่อนไว้เพื่อฝึกอ่านโจทย์อังกฤษเหมือนสอบจริง</small></span></button>
         <button class="item" data-act="reset"><span class="ico">🗑</span><span class="txt"><b>ล้างสถิติทั้งหมด</b><small>เริ่มนับใหม่ตั้งแต่ต้น</small></span></button>
+        ${REFS.length ? item('sources', '🔗', 'แหล่งอ้างอิงแนวข้อสอบ', `${REFS.length} หน้าเว็บที่ใช้ดูหัวข้อที่ออกสอบบ่อย`) : ''}
       </div>
-      <p class="note">ข้อสอบชุดใหม่ 500 ข้อเขียนขึ้นตามแนวข้อสอบจริงเพื่อใช้ฝึก ไม่ใช่ข้อสอบ ASVAB ของจริง · สถิติเก็บไว้ในเครื่องนี้เท่านั้น</p>`;
+      <p class="note">นอกจากข้อสอบจริง 50 ข้อ ข้อสอบที่เหลือเขียนขึ้นใหม่ตามแนวเพื่อใช้ฝึก ไม่ใช่ข้อสอบ ASVAB ของจริง · สถิติเก็บไว้ในเครื่องนี้เท่านั้น</p>`;
   }
 
   function viewStudy() {
@@ -118,6 +122,13 @@
           ${CAT[s.id] ? `<div class="menu" style="margin-top:12px"><button class="item" data-go="setup/${s.id}"><span class="ico">✏️</span><span class="txt"><b>ฝึกทำข้อสอบหมวดนี้</b></span><span class="go">›</span></button></div>` : ''}
         `).join('')}
       </div>`;
+  }
+
+  function viewSources() {
+    $app.innerHTML = `
+      <div class="top"><button class="back" data-go="home">‹</button><div class="ttl">แหล่งอ้างอิงแนวข้อสอบ</div></div>
+      <p class="note" style="margin-top:4px">หน้าเว็บเหล่านี้ใช้ดูว่าหัวข้อใดออกสอบบ่อย ข้อสอบในแอปเขียนขึ้นใหม่ทั้งหมด ไม่ได้คัดลอกโจทย์จากเว็บ</p>
+      <div class="menu">${REFS.map((r) => `<a class="item" href="${esc(r.url)}" target="_blank" rel="noopener"><span class="ico">🔗</span><span class="txt"><b>${esc(r.title)}</b><small>${esc(r.url.replace(/^https?:\/\/(www\.)?/, '').split('/')[0])}</small></span><span class="go">↗</span></a>`).join('')}</div>`;
   }
 
   function viewSetup(key) {
@@ -161,7 +172,7 @@
 
   function qHead(q, showTh) {
     return `
-      <div><span class="tag">${CAT[q.cat].icon} ${CAT[q.cat].en}</span>${q.src === 'real' ? '<span class="tag real">⭐ ข้อสอบจริง</span>' : ''}</div>
+      <div><span class="tag">${CAT[q.cat].icon} ${CAT[q.cat].en}</span>${q.src === 'real' ? '<span class="tag real">⭐ ข้อสอบจริง</span>' : q.src === 'web' ? '<span class="tag">🌐 แนวจากเว็บติว</span>' : ''}</div>
       <div class="q-en">${esc(q.q)}</div>
       ${showTh ? `<p class="q-th">${esc(q.qt)}</p>` : `<button class="link" data-act="peek">ดูคำแปลภาษาไทย</button>`}`;
   }
@@ -263,7 +274,7 @@
   function render() {
     clearInterval(timerId);
     const [view, arg] = (location.hash.slice(1) || 'home').split('/');
-    ({ home: viewHome, study: viewStudy, setup: () => viewSetup(arg), exam: viewExam, quiz: viewQuiz, result: viewResult }[view] || viewHome)();
+    ({ home: viewHome, study: viewStudy, setup: () => viewSetup(arg), exam: viewExam, sources: viewSources, quiz: viewQuiz, result: viewResult }[view] || viewHome)();
     if (view !== 'quiz') window.scrollTo(0, 0);
   }
 
@@ -324,6 +335,7 @@
   });
   window.addEventListener('hashchange', render);
 
+  fetch('data/sources.json').then((r) => (r.ok ? r.json() : [])).catch(() => []).then((refs) => { REFS = refs; if (ALL.length) render(); });
   fetch('data/all.json')
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((data) => { ALL = data; render(); })

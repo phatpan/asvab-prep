@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "w-ai1-001",
+    "cat": "AI",
+    "q": "In a four-stroke engine, how many power strokes does one cylinder produce during two complete crankshaft revolutions?",
+    "qt": "ในเครื่องยนต์ 4 จังหวะ เมื่อเพลาข้อเหวี่ยง (crankshaft) หมุนครบ 2 รอบ กระบอกสูบหนึ่งสูบจะมีจังหวะระเบิด/จังหวะกำลัง (power stroke) กี่ครั้ง?",
+    "c": [
+      "Two",
+      "One",
+      "Four",
+      "Eight"
+    ],
+    "ct": [
+      "2 ครั้ง",
+      "1 ครั้ง",
+      "4 ครั้ง",
+      "8 ครั้ง"
+    ],
+    "a": 1,
+    "e": "ครบ 4 จังหวะ (ดูด-อัด-ระเบิด-คาย) ต้องใช้เพลาข้อเหวี่ยงหมุน 2 รอบ และมีจังหวะระเบิดเพียง 1 ครั้งเท่านั้น ตัวเลือก 2 ครั้งหลอกให้คิดว่าหมุน 1 รอบได้กำลัง 1 ครั้ง ซึ่งเป็นลักษณะของเครื่อง 2 จังหวะ"
+  },
+  {
+    "id": "w-ai1-002",
+    "cat": "AI",
+    "q": "In a gasoline engine, the spark plug normally fires",
+    "qt": "ในเครื่องยนต์เบนซิน ปกติหัวเทียน (spark plug) จะจุดประกายไฟเมื่อใด?",
+    "c": [
+      "at the start of the intake stroke",
+      "halfway through the exhaust stroke",
+      "near the end of the compression stroke",
+      "at the bottom of the power stroke"
+    ],
+    "ct": [
+      "ตอนเริ่มจังหวะดูด (intake stroke)",
+      "กลางจังหวะคาย (exhaust stroke)",
+      "ช่วงปลายจังหวะอัด (compression stroke)",
+      "ตอนลูกสูบอยู่ล่างสุดของจังหวะระเบิด (power stroke)"
+    ],
+    "a": 2,
+    "e": "หัวเทียนจุดระเบิดก่อนลูกสูบถึงศูนย์ตายบนเล็กน้อยในช่วงปลายจังหวะอัด เพื่อให้แรงระเบิดดันลูกสูบลงพอดีในจังหวะระเบิด ถ้าจุดตอนลูกสูบอยู่ล่างสุดแล้วก็ไม่เหลือระยะให้ดันลูกสูบ"
+  },
+  {
+    "id": "w-ai1-003",
+    "cat": "AI",
+    "q": "During which two strokes of the four-stroke cycle does the piston travel downward?",
+    "qt": "ในวัฏจักร 4 จังหวะ ลูกสูบ (piston) เคลื่อนที่ลงในสองจังหวะใด?",
+    "c": [
+      "Intake and power",
+      "Compression and exhaust",
+      "Intake and compression",
+      "Power and exhaust"
+    ],
+    "ct": [
+      "จังหวะดูด (intake) และจังหวะระเบิด (power)",
+      "จังหวะอัด (compression) และจังหวะคาย (exhaust)",
+      "จังหวะดูด (intake) และจังหวะอัด (compression)",
+      "จังหวะระเบิด (power) และจังหวะคาย (exhaust)"
+    ],
+    "a": 0,
+    "e": "ลูกสูบเลื่อนลงตอนดูดไอดีเข้า และตอนถูกแรงระเบิดดันลง ส่วนจังหวะอัดกับจังหวะคายลูกสูบเลื่อนขึ้น จำง่าย ๆ: ดูด-ลง, อัด-ขึ้น, ระเบิด-ลง, คาย-ขึ้น"
+  },
+  {
+    "id": "w-ai1-004",
+    "cat": "AI",
+    "q": "In engine specifications, the term \"bore\" refers to the",
+    "qt": "ในสเปกเครื่องยนต์ คำว่า \"bore\" (กระบอกสูบ/ความโตกระบอกสูบ) หมายถึงอะไร?",
+    "c": [
+      "distance the piston travels from top to bottom",
+      "number of cylinders in the engine",
+      "thickness of the cylinder head",
+      "diameter of the cylinder"
+    ],
+    "ct": [
+      "ระยะที่ลูกสูบเคลื่อนที่จากบนสุดถึงล่างสุด",
+      "จำนวนกระบอกสูบของเครื่องยนต์",
+      "ความหนาของฝาสูบ",
+      "เส้นผ่านศูนย์กลางของกระบอกสูบ"
+    ],
+    "a": 3,
+    "e": "Bore คือความโต (เส้นผ่านศูนย์กลาง) ของกระบอกสูบ ส่วนระยะที่ลูกสูบวิ่งขึ้นลงเรียกว่า stroke (ช่วงชัก) สองค่านี้มักมาคู่กันเป็น bore × stroke จึงสลับกันง่าย"
+  },
+  {
+    "id": "w-ai1-005",
+    "cat": "AI",
+    "q": "A six-cylinder engine has cylinders that each displace 500 cubic centimeters. What is the engine's total displacement?",
+    "qt": "เครื่องยนต์ 6 สูบ แต่ละสูบมีปริมาตรกระบอกสูบ (displacement) 500 ลูกบาศก์เซนติเมตร (ซีซี) เครื่องยนต์นี้มีความจุรวมเท่าใด?",
+    "c": [
+      "0.5 liter",
+      "1.2 liters",
+      "3.0 liters",
+      "5.6 liters"
+    ],
+    "ct": [
+      "0.5 ลิตร",
+      "1.2 ลิตร",
+      "3.0 ลิตร",
+      "5.6 ลิตร"
+    ],
+    "a": 2,
+    "e": "ความจุเครื่องยนต์ = ปริมาตรต่อสูบ × จำนวนสูบ = 500 × 6 = 3,000 ซีซี = 3.0 ลิตร ตัวเลือก 0.5 ลิตรคือความจุของสูบเดียว ไม่ใช่ทั้งเครื่อง"
+  },
+  {
+    "id": "w-ai1-006",
+    "cat": "AI",
+    "q": "With the piston at bottom dead center, a cylinder holds 600 cm³. With the piston at top dead center, 60 cm³ remains. What is the compression ratio?",
+    "qt": "เมื่อลูกสูบอยู่ที่ศูนย์ตายล่าง (BDC) กระบอกสูบมีปริมาตร 600 ซม.³ และเมื่อลูกสูบอยู่ที่ศูนย์ตายบน (TDC) เหลือปริมาตร 60 ซม.³ อัตราส่วนกำลังอัด (compression ratio) เท่ากับเท่าใด?",
+    "c": [
+      "10:1",
+      "9:1",
+      "6:1",
+      "60:1"
+    ],
+    "ct": [
+      "10:1",
+      "9:1",
+      "6:1",
+      "60:1"
+    ],
+    "a": 0,
+    "e": "อัตราส่วนกำลังอัด = ปริมาตรที่ BDC ÷ ปริมาตรที่ TDC = 600 ÷ 60 = 10:1 ตัวเลือก 9:1 ผิดเพราะเอา 540 (ส่วนต่าง) มาหารแทนปริมาตรทั้งหมด"
+  },
+  {
+    "id": "w-ai1-007",
+    "cat": "AI",
+    "q": "Compared with a low-compression gasoline engine, a high-compression gasoline engine generally requires",
+    "qt": "เมื่อเทียบกับเครื่องยนต์เบนซินกำลังอัดต่ำ เครื่องยนต์เบนซินกำลังอัดสูงโดยทั่วไปต้องใช้อะไร?",
+    "c": [
+      "fuel with a lower octane rating",
+      "thinner coolant",
+      "a larger muffler",
+      "fuel with a higher octane rating"
+    ],
+    "ct": [
+      "น้ำมันที่มีค่าออกเทนต่ำกว่า",
+      "น้ำยาหล่อเย็นที่เจือจางกว่า",
+      "หม้อพักไอเสียที่ใหญ่กว่า",
+      "น้ำมันที่มีค่าออกเทน (octane) สูงกว่า"
+    ],
+    "a": 3,
+    "e": "กำลังอัดสูงทำให้ไอดีร้อนและมีแรงดันมากขึ้น จึงชิงจุดระเบิดเองได้ง่าย ต้องใช้น้ำมันออกเทนสูงซึ่งทนการน็อกได้ดีกว่า ถ้าใช้ออกเทนต่ำเครื่องจะน็อก (เขก)"
+  },
+  {
+    "id": "w-ai1-008",
+    "cat": "AI",
+    "q": "The combustion chamber of a typical piston engine is the space enclosed by the",
+    "qt": "ห้องเผาไหม้ (combustion chamber) ของเครื่องยนต์ลูกสูบทั่วไปคือพื้นที่ที่ถูกปิดล้อมด้วยอะไร?",
+    "c": [
+      "oil pan and the crankshaft",
+      "top of the piston and the cylinder head",
+      "intake manifold and the air filter",
+      "flywheel and the bell housing"
+    ],
+    "ct": [
+      "อ่างน้ำมันเครื่องกับเพลาข้อเหวี่ยง",
+      "หัวลูกสูบกับฝาสูบ (cylinder head)",
+      "ท่อร่วมไอดีกับกรองอากาศ",
+      "ล้อช่วยแรง (flywheel) กับหัวหมูเกียร์"
+    ],
+    "a": 1,
+    "e": "เมื่อลูกสูบขึ้นถึงบนสุด พื้นที่เล็ก ๆ ระหว่างหัวลูกสูบกับฝาสูบคือห้องเผาไหม้ ซึ่งมีวาล์วและหัวเทียนอยู่ ส่วนอ่างน้ำมันเครื่องอยู่ด้านล่างสุดของเครื่องและไม่มีการเผาไหม้เกิดขึ้น"
+  },
+  {
+    "id": "w-ai1-009",
+    "cat": "AI",
+    "q": "What is the job of the intake manifold?",
+    "qt": "ท่อร่วมไอดี (intake manifold) มีหน้าที่อะไร?",
+    "c": [
+      "To distribute incoming air (or air-fuel mixture) to each cylinder",
+      "To collect burned gases leaving the cylinders",
+      "To hold the engine's supply of oil",
+      "To connect the crankshaft to the camshaft"
+    ],
+    "ct": [
+      "กระจายอากาศ (หรือไอดี) ที่เข้ามาไปยังแต่ละกระบอกสูบ",
+      "รวบรวมแก๊สที่เผาไหม้แล้วออกจากกระบอกสูบ",
+      "เก็บน้ำมันเครื่องของเครื่องยนต์",
+      "เชื่อมเพลาข้อเหวี่ยงกับเพลาลูกเบี้ยว"
+    ],
+    "a": 0,
+    "e": "ท่อร่วมไอดีแบ่งอากาศจากลิ้นปีกผีเสื้อไปเข้าทุกสูบเท่า ๆ กัน ส่วนที่รวบรวมแก๊สเผาไหม้แล้วคือท่อร่วมไอเสีย (exhaust manifold) จำ: intake = ขาเข้า, exhaust = ขาออก"
+  },
+  {
+    "id": "w-ai1-010",
+    "cat": "AI",
+    "q": "How are the cylinders arranged in a V8 engine?",
+    "qt": "กระบอกสูบของเครื่องยนต์ V8 จัดเรียงอย่างไร?",
+    "c": [
+      "In one straight row of eight",
+      "In a circle around the crankshaft",
+      "In two flat rows, each with its own crankshaft",
+      "In two banks of four set at an angle, sharing one crankshaft"
+    ],
+    "ct": [
+      "เรียงเป็นแถวตรงแถวเดียว 8 สูบ",
+      "เรียงเป็นวงกลมรอบเพลาข้อเหวี่ยง",
+      "เป็นสองแถวนอนราบ แต่ละแถวมีเพลาข้อเหวี่ยงของตัวเอง",
+      "เป็นสองแถว แถวละ 4 สูบ ทำมุมกัน ใช้เพลาข้อเหวี่ยงร่วมกันอันเดียว"
+    ],
+    "a": 3,
+    "e": "เครื่องรูปตัว V แบ่งสูบเป็นสองแถว (bank) เอียงทำมุมกันเป็นรูปตัว V และต่อกับเพลาข้อเหวี่ยงเดียวกัน ทำให้เครื่องสั้นกว่าแบบเรียงแถวเดียว (inline) ซึ่งเป็นตัวเลือกที่หลอกบ่อยที่สุด"
+  },
+  {
+    "id": "w-ai1-011",
+    "cat": "AI",
+    "q": "An engine labeled DOHC has",
+    "qt": "เครื่องยนต์ที่ระบุว่า DOHC มีลักษณะอย่างไร?",
+    "c": [
+      "two crankshafts in the block",
+      "two camshafts in each cylinder head",
+      "one camshaft located in the block",
+      "two spark plugs for every valve"
+    ],
+    "ct": [
+      "มีเพลาข้อเหวี่ยง 2 เพลาในเสื้อสูบ",
+      "มีเพลาลูกเบี้ยว (camshaft) 2 เพลาต่อหนึ่งฝาสูบ",
+      "มีเพลาลูกเบี้ยว 1 เพลาอยู่ในเสื้อสูบ",
+      "มีหัวเทียน 2 หัวต่อวาล์วหนึ่งตัว"
+    ],
+    "a": 1,
+    "e": "DOHC = Dual Overhead Camshaft หรือ \"ทวินแคม\" มีเพลาลูกเบี้ยวสองเพลาบนฝาสูบ โดยทั่วไปเพลาหนึ่งคุมวาล์วไอดี อีกเพลาคุมวาล์วไอเสีย ส่วนเพลาลูกเบี้ยวเดียวในเสื้อสูบคือเครื่องแบบ OHV (ก้านกระทุ้ง)"
+  },
+  {
+    "id": "w-ai1-012",
+    "cat": "AI",
+    "q": "In an overhead-valve (OHV) pushrod engine, where is the camshaft located?",
+    "qt": "ในเครื่องยนต์แบบ OHV (ใช้ก้านกระทุ้ง/pushrod) เพลาลูกเบี้ยว (camshaft) อยู่ที่ใด?",
+    "c": [
+      "On top of the cylinder head",
+      "Inside the oil pan",
+      "In the engine block",
+      "Inside the intake manifold"
+    ],
+    "ct": [
+      "บนฝาสูบ",
+      "ในอ่างน้ำมันเครื่อง",
+      "ในเสื้อสูบ (engine block)",
+      "ในท่อร่วมไอดี"
+    ],
+    "a": 2,
+    "e": "เครื่อง OHV วางเพลาลูกเบี้ยวไว้ในเสื้อสูบ แล้วส่งแรงผ่านลูกกระทุ้ง ก้านกระทุ้ง และกระเดื่องวาล์วขึ้นไปเปิดวาล์วบนฝาสูบ ถ้าเพลาลูกเบี้ยวอยู่บนฝาสูบจะเรียกว่า OHC"
+  },
+  {
+    "id": "w-ai1-013",
+    "cat": "AI",
+    "q": "A compression test shows one cylinder much lower than the others. After a small amount of oil is squirted into that cylinder, its reading rises sharply. The most likely problem is",
+    "qt": "ผลวัดกำลังอัด (compression test) พบว่าสูบหนึ่งต่ำกว่าสูบอื่นมาก เมื่อหยอดน้ำมันเครื่องลงในสูบนั้นเล็กน้อยแล้ววัดใหม่ ค่ากลับสูงขึ้นชัดเจน ปัญหาที่เป็นไปได้มากที่สุดคืออะไร?",
+    "c": [
+      "a burned exhaust valve",
+      "a fouled spark plug",
+      "a clogged fuel injector",
+      "worn piston rings"
+    ],
+    "ct": [
+      "วาล์วไอเสียไหม้",
+      "หัวเทียนบอด",
+      "หัวฉีดอุดตัน",
+      "แหวนลูกสูบ (piston rings) สึก"
+    ],
+    "a": 3,
+    "e": "น้ำมันที่หยอดลงไปช่วยอุดช่องว่างระหว่างแหวนกับผนังสูบชั่วคราว ถ้ากำลังอัดดีขึ้นแสดงว่ารั่วที่แหวนลูกสูบ ถ้าเป็นวาล์วไหม้ น้ำมันจะไม่ช่วย ค่าจะยังต่ำเท่าเดิม"
+  },
+  {
+    "id": "w-ai1-014",
+    "cat": "AI",
+    "q": "Why is a radiator cap designed to hold the cooling system under pressure?",
+    "qt": "เหตุใดฝาหม้อน้ำ (radiator cap) จึงถูกออกแบบให้รักษาแรงดันในระบบหล่อเย็น?",
+    "c": [
+      "Pressure lowers the freezing point of the coolant",
+      "Pressure raises the boiling point of the coolant",
+      "Pressure makes the water pump unnecessary",
+      "Pressure keeps oil from mixing with the coolant"
+    ],
+    "ct": [
+      "แรงดันทำให้จุดเยือกแข็งของน้ำหล่อเย็นต่ำลง",
+      "แรงดันทำให้จุดเดือดของน้ำหล่อเย็นสูงขึ้น",
+      "แรงดันทำให้ไม่ต้องใช้ปั๊มน้ำ",
+      "แรงดันป้องกันน้ำมันเครื่องปนกับน้ำหล่อเย็น"
+    ],
+    "a": 1,
+    "e": "ของเหลวที่อยู่ใต้แรงดันจะเดือดที่อุณหภูมิสูงขึ้น ระบบจึงทำงานที่อุณหภูมิเกิน 100°C ได้โดยน้ำไม่เดือด ส่วนการลดจุดเยือกแข็งเป็นหน้าที่ของน้ำยาแอนตี้ฟรีซ ไม่ใช่แรงดัน"
+  },
+  {
+    "id": "w-ai1-015",
+    "cat": "AI",
+    "q": "For most vehicles, the recommended coolant mixture is approximately",
+    "qt": "สำหรับรถส่วนใหญ่ อัตราส่วนผสมน้ำหล่อเย็นที่แนะนำคือประมาณเท่าใด?",
+    "c": [
+      "100% antifreeze",
+      "10% antifreeze and 90% water",
+      "50% antifreeze and 50% water",
+      "100% plain water"
+    ],
+    "ct": [
+      "น้ำยาแอนตี้ฟรีซ 100%",
+      "น้ำยาแอนตี้ฟรีซ 10% กับน้ำ 90%",
+      "น้ำยาแอนตี้ฟรีซ (antifreeze) 50% กับน้ำ 50%",
+      "น้ำเปล่า 100%"
+    ],
+    "a": 2,
+    "e": "ส่วนผสม 50/50 ให้ทั้งการป้องกันการแข็งตัว การเดือด และสนิมที่สมดุล น้ำยาล้วน 100% ฟังดูดีกว่าแต่กลับพาความร้อนได้แย่กว่าและจุดเยือกแข็งไม่ได้ดีขึ้น"
+  },
+  {
+    "id": "w-ai1-016",
+    "cat": "AI",
+    "q": "A thermostat that is stuck in the open position will most likely cause",
+    "qt": "วาล์วน้ำ (thermostat) ที่ค้างในตำแหน่งเปิด มีแนวโน้มทำให้เกิดอาการใดมากที่สุด?",
+    "c": [
+      "slow engine warm-up and a weak heater",
+      "rapid overheating",
+      "loss of oil pressure",
+      "a dead battery"
+    ],
+    "ct": [
+      "เครื่องยนต์อุ่นช้าและฮีตเตอร์ไม่ค่อยร้อน",
+      "เครื่องร้อนจัด (overheat) อย่างรวดเร็ว",
+      "แรงดันน้ำมันเครื่องตก",
+      "แบตเตอรี่หมด"
+    ],
+    "a": 0,
+    "e": "วาล์วน้ำค้างเปิดทำให้น้ำไหลผ่านหม้อน้ำตลอดเวลา เครื่องจึงไม่ถึงอุณหภูมิทำงานและฮีตเตอร์ไม่ร้อน ส่วนโอเวอร์ฮีตเร็วเป็นอาการของวาล์วน้ำค้าง \"ปิด\" จำ: ค้างเปิด = เย็นเกิน, ค้างปิด = ร้อนเกิน"
+  },
+  {
+    "id": "w-ai1-017",
+    "cat": "AI",
+    "q": "Why should the radiator cap never be removed while the engine is hot?",
+    "qt": "เหตุใดจึงไม่ควรเปิดฝาหม้อน้ำ (radiator cap) ขณะเครื่องยนต์ยังร้อน?",
+    "c": [
+      "Cold air entering the radiator will crack the engine block",
+      "The pressurized coolant can spray out and cause severe burns",
+      "The engine oil will drain into the radiator",
+      "The battery will discharge through the coolant"
+    ],
+    "ct": [
+      "อากาศเย็นที่เข้าหม้อน้ำจะทำให้เสื้อสูบร้าว",
+      "น้ำหล่อเย็นที่มีแรงดันอาจพุ่งออกมาลวกจนบาดเจ็บรุนแรง",
+      "น้ำมันเครื่องจะไหลลงหม้อน้ำ",
+      "แบตเตอรี่จะคายประจุผ่านน้ำหล่อเย็น"
+    ],
+    "a": 1,
+    "e": "ระบบหล่อเย็นที่ร้อนมีแรงดันสูงและน้ำร้อนเกินจุดเดือดปกติ เมื่อเปิดฝาแรงดันจะหายทันที น้ำจะเดือดพุ่งเป็นไอลวกผู้เปิด ต้องรอให้เครื่องเย็นก่อนเสมอ"
+  },
+  {
+    "id": "w-ai1-018",
+    "cat": "AI",
+    "q": "A car's temperature gauge climbs toward hot in stop-and-go traffic but returns to normal at highway speed. The coolant level is correct. What is the most likely cause?",
+    "qt": "เกจวัดอุณหภูมิของรถขึ้นสูงเมื่อรถติดเคลื่อนตัวช้า แต่กลับเป็นปกติเมื่อวิ่งเร็วบนทางหลวง ระดับน้ำหล่อเย็นปกติ สาเหตุที่เป็นไปได้มากที่สุดคืออะไร?",
+    "c": [
+      "The thermostat is stuck open",
+      "The fuel has too high an octane rating",
+      "The radiator cooling fan is not working",
+      "The oil filter is new"
+    ],
+    "ct": [
+      "วาล์วน้ำค้างเปิด",
+      "น้ำมันเชื้อเพลิงมีค่าออกเทนสูงเกินไป",
+      "พัดลมหม้อน้ำ (cooling fan) ไม่ทำงาน",
+      "กรองน้ำมันเครื่องเป็นของใหม่"
+    ],
+    "a": 2,
+    "e": "ตอนวิ่งเร็วลมปะทะผ่านหม้อน้ำเองได้ แต่ตอนรถติดต้องอาศัยพัดลมดึงลม ถ้าพัดลมเสียจึงร้อนเฉพาะตอนจอดหรือวิ่งช้า ส่วนวาล์วน้ำค้างเปิดจะทำให้เครื่องเย็นเกิน ไม่ใช่ร้อน"
+  },
+  {
+    "id": "w-ai1-019",
+    "cat": "AI",
+    "q": "What is the main purpose of the engine oil filter?",
+    "qt": "กรองน้ำมันเครื่อง (oil filter) มีหน้าที่หลักอะไร?",
+    "c": [
+      "To trap dirt and metal particles circulating in the oil",
+      "To raise the oil's viscosity",
+      "To cool the oil before it reaches the radiator",
+      "To separate fuel from the oil"
+    ],
+    "ct": [
+      "ดักจับสิ่งสกปรกและเศษโลหะที่ไหลเวียนอยู่ในน้ำมันเครื่อง",
+      "เพิ่มความหนืดของน้ำมันเครื่อง",
+      "ทำให้น้ำมันเครื่องเย็นลงก่อนเข้าหม้อน้ำ",
+      "แยกน้ำมันเชื้อเพลิงออกจากน้ำมันเครื่อง"
+    ],
+    "a": 0,
+    "e": "กรองน้ำมันเครื่องกรองเศษโลหะ เขม่า และสิ่งสกปรกออกก่อนน้ำมันจะไปหล่อลื่นชาร์ปและชิ้นส่วนต่าง ๆ มันไม่ได้เปลี่ยนความหนืด และน้ำมันเครื่องไม่ได้ไหลเข้าหม้อน้ำ"
+  },
+  {
+    "id": "w-ai1-020",
+    "cat": "AI",
+    "q": "The red oil pressure warning light comes on while you are driving. What should you do?",
+    "qt": "ไฟเตือนแรงดันน้ำมันเครื่อง (oil pressure warning light) สีแดงติดขึ้นขณะขับรถ ควรทำอย่างไร?",
+    "c": [
+      "Keep driving until the next scheduled oil change",
+      "Speed up so the oil pump turns faster",
+      "Turn on the heater to cool the oil",
+      "Pull over safely and shut the engine off as soon as possible"
+    ],
+    "ct": [
+      "ขับต่อไปจนถึงรอบเปลี่ยนถ่ายน้ำมันเครื่องครั้งถัดไป",
+      "เร่งความเร็วเพื่อให้ปั๊มน้ำมันเครื่องหมุนเร็วขึ้น",
+      "เปิดฮีตเตอร์เพื่อระบายความร้อนของน้ำมันเครื่อง",
+      "จอดในที่ปลอดภัยและดับเครื่องให้เร็วที่สุด"
+    ],
+    "a": 3,
+    "e": "ไม่มีแรงดันน้ำมันเครื่องแปลว่าชาร์ปและชิ้นส่วนเคลื่อนไหวไม่ได้รับการหล่อลื่น เครื่องพังได้ภายในไม่กี่นาที จึงต้องดับเครื่องทันที การเปิดฮีตเตอร์เป็นวิธีช่วยตอนเครื่องร้อนจัด ไม่เกี่ยวกับแรงดันน้ำมันเครื่อง"
+  },
+  {
+    "id": "w-ai1-021",
+    "cat": "AI",
+    "q": "A high-mileage engine has a full oil pan, but its oil pressure is low when the engine is hot and idling. The most likely cause is",
+    "qt": "เครื่องยนต์ที่ใช้งานมานาน มีน้ำมันเครื่องเต็มระดับ แต่แรงดันน้ำมันเครื่องต่ำเมื่อเครื่องร้อนและเดินเบา สาเหตุที่เป็นไปได้มากที่สุดคืออะไร?",
+    "c": [
+      "oil that is too thick",
+      "a clogged air filter",
+      "worn crankshaft bearings with too much clearance",
+      "a thermostat stuck closed"
+    ],
+    "ct": [
+      "น้ำมันเครื่องข้นเกินไป",
+      "กรองอากาศอุดตัน",
+      "ชาร์ปเพลาข้อเหวี่ยง (bearings) สึกจนช่องว่างมากเกินไป",
+      "วาล์วน้ำค้างปิด"
+    ],
+    "a": 2,
+    "e": "เมื่อชาร์ปสึก ช่องว่างกว้างขึ้น น้ำมันจึงรั่วไหลผ่านง่ายและแรงดันตก โดยเฉพาะตอนน้ำมันร้อนและใส ส่วนน้ำมันที่ข้นเกินจะทำให้แรงดัน \"สูง\" ขึ้น ไม่ใช่ต่ำลง"
+  },
+  {
+    "id": "w-ai1-022",
+    "cat": "AI",
+    "q": "Which motor oil flows most easily during a cold start?",
+    "qt": "น้ำมันเครื่องชนิดใดไหลได้ง่ายที่สุดตอนสตาร์ตเครื่องขณะอากาศเย็น?",
+    "c": [
+      "5W-30",
+      "10W-30",
+      "15W-40",
+      "20W-50"
+    ],
+    "ct": [
+      "5W-30",
+      "10W-30",
+      "15W-40",
+      "20W-50"
+    ],
+    "a": 0,
+    "e": "ตัวเลขหน้า W (Winter) บอกความหนืดตอนเย็น ยิ่งเลขน้อยยิ่งใสและไหลง่ายเมื่อเครื่องเย็น 5W จึงไหลดีที่สุด ส่วน 20W-50 ข้นที่สุดในกลุ่มนี้"
+  },
+  {
+    "id": "w-ai1-023",
+    "cat": "AI",
+    "q": "Besides reducing friction, engine oil also helps to",
+    "qt": "นอกจากลดแรงเสียดทานแล้ว น้ำมันเครื่อง (engine oil) ยังช่วยทำหน้าที่ใดอีก?",
+    "c": [
+      "ignite the air-fuel mixture",
+      "raise the octane rating of the fuel",
+      "recharge the battery",
+      "carry heat and contaminants away from engine parts"
+    ],
+    "ct": [
+      "จุดระเบิดส่วนผสมอากาศกับเชื้อเพลิง",
+      "เพิ่มค่าออกเทนของน้ำมันเชื้อเพลิง",
+      "ชาร์จแบตเตอรี่",
+      "พาความร้อนและสิ่งสกปรกออกจากชิ้นส่วนเครื่องยนต์"
+    ],
+    "a": 3,
+    "e": "น้ำมันเครื่องมีหน้าที่หลักคือ หล่อลื่น ระบายความร้อน ชะล้างสิ่งสกปรก และช่วยซีลระหว่างแหวนลูกสูบกับผนังสูบ มันไม่เกี่ยวกับการจุดระเบิดหรือค่าออกเทนเลย"
+  },
+  {
+    "id": "w-ai1-024",
+    "cat": "AI",
+    "q": "The chemically ideal (stoichiometric) air-fuel ratio for a gasoline engine is about",
+    "qt": "อัตราส่วนอากาศต่อเชื้อเพลิงที่พอดีทางเคมี (stoichiometric) ของเครื่องยนต์เบนซินคือประมาณเท่าใด?",
+    "c": [
+      "1 part air to 14.7 parts fuel",
+      "14.7 parts air to 1 part fuel",
+      "5 parts air to 1 part fuel",
+      "50 parts air to 1 part fuel"
+    ],
+    "ct": [
+      "อากาศ 1 ส่วน ต่อเชื้อเพลิง 14.7 ส่วน",
+      "อากาศ 14.7 ส่วน ต่อเชื้อเพลิง 1 ส่วน",
+      "อากาศ 5 ส่วน ต่อเชื้อเพลิง 1 ส่วน",
+      "อากาศ 50 ส่วน ต่อเชื้อเพลิง 1 ส่วน"
+    ],
+    "a": 1,
+    "e": "ส่วนผสมที่เผาไหม้หมดพอดีคืออากาศ 14.7 ต่อเชื้อเพลิง 1 โดยน้ำหนัก ระวังตัวเลือกที่กลับด้านเป็นเชื้อเพลิง 14.7 ส่วน จำว่า \"อากาศต้องมากกว่าเสมอ\""
+  },
+  {
+    "id": "w-ai1-025",
+    "cat": "AI",
+    "q": "An engine that is running \"lean\" is receiving",
+    "qt": "เครื่องยนต์ที่ส่วนผสม \"บาง\" (lean) คือเครื่องที่ได้รับอะไร?",
+    "c": [
+      "too much air for the amount of fuel",
+      "too much fuel for the amount of air",
+      "too much oil in the cylinders",
+      "too much coolant in the radiator"
+    ],
+    "ct": [
+      "อากาศมากเกินไปเมื่อเทียบกับปริมาณเชื้อเพลิง",
+      "เชื้อเพลิงมากเกินไปเมื่อเทียบกับปริมาณอากาศ",
+      "น้ำมันเครื่องในกระบอกสูบมากเกินไป",
+      "น้ำหล่อเย็นในหม้อน้ำมากเกินไป"
+    ],
+    "a": 0,
+    "e": "Lean (บาง) = อากาศมาก เชื้อเพลิงน้อย ทำให้เครื่องร้อน สะดุด และกำลังตก ส่วนเชื้อเพลิงมากเกินไปเรียกว่า rich (หนา) ซึ่งเป็นคำตรงข้ามที่ชอบออกคู่กัน"
+  },
+  {
+    "id": "w-ai1-026",
+    "cat": "AI",
+    "q": "A gasoline's octane rating indicates its",
+    "qt": "ค่าออกเทน (octane rating) ของน้ำมันเบนซินบ่งบอกถึงอะไร?",
+    "c": [
+      "energy content per gallon",
+      "ability to clean fuel injectors",
+      "thickness at low temperatures",
+      "resistance to engine knock"
+    ],
+    "ct": [
+      "ปริมาณพลังงานต่อแกลลอน",
+      "ความสามารถในการล้างหัวฉีด",
+      "ความข้นที่อุณหภูมิต่ำ",
+      "ความต้านทานต่อการน็อกของเครื่องยนต์"
+    ],
+    "a": 3,
+    "e": "ออกเทนบอกว่าน้ำมันทนต่อการชิงจุดระเบิด/น็อก (knock) ได้ดีแค่ไหน ไม่ได้แปลว่ามีพลังงานมากกว่า น้ำมันออกเทนสูงจึงไม่ได้ทำให้รถที่ออกแบบมาใช้ออกเทนธรรมดาแรงขึ้น"
+  },
+  {
+    "id": "w-ai1-027",
+    "cat": "AI",
+    "q": "A driver fills an engine designed for premium fuel with low-octane gasoline. Under hard acceleration, the engine will most likely",
+    "qt": "ผู้ขับเติมน้ำมันออกเทนต่ำในเครื่องยนต์ที่ออกแบบมาให้ใช้น้ำมันพรีเมียม (ออกเทนสูง) เมื่อเร่งหนัก ๆ เครื่องยนต์มีแนวโน้มจะเกิดอาการใด?",
+    "c": [
+      "produce thick blue smoke",
+      "make a pinging or knocking sound",
+      "lose oil pressure",
+      "overcharge the battery"
+    ],
+    "ct": [
+      "มีควันสีฟ้าหนา",
+      "มีเสียงเขกหรือน็อก (ping/knock)",
+      "แรงดันน้ำมันเครื่องตก",
+      "ชาร์จไฟเข้าแบตเตอรี่มากเกิน"
+    ],
+    "a": 1,
+    "e": "น้ำมันออกเทนต่ำทนกำลังอัดสูงไม่ได้ จึงระเบิดเองผิดจังหวะ เกิดเสียงเขกโลหะเวลาเร่ง ส่วนควันสีฟ้าเกิดจากน้ำมันเครื่องเข้าไปเผาไหม้ ไม่เกี่ยวกับออกเทน"
+  },
+  {
+    "id": "w-ai1-028",
+    "cat": "AI",
+    "q": "A modern gasoline fuel injector is best described as",
+    "qt": "หัวฉีดน้ำมันเบนซิน (fuel injector) รุ่นใหม่อธิบายได้ดีที่สุดว่าเป็นอะไร?",
+    "c": [
+      "a mechanical pump that pulls fuel from the tank",
+      "a filter that removes water from the fuel",
+      "an electrically controlled valve that sprays a fine mist of fuel",
+      "a sensor that measures fuel level"
+    ],
+    "ct": [
+      "ปั๊มกลไกที่ดูดเชื้อเพลิงจากถัง",
+      "ตัวกรองที่แยกน้ำออกจากเชื้อเพลิง",
+      "วาล์วควบคุมด้วยไฟฟ้าที่ฉีดเชื้อเพลิงเป็นละอองฝอย",
+      "เซ็นเซอร์วัดระดับเชื้อเพลิง"
+    ],
+    "a": 2,
+    "e": "หัวฉีดคือวาล์วโซลินอยด์ที่กล่องควบคุมเครื่องยนต์สั่งเปิด-ปิดเพื่อฉีดน้ำมันเป็นฝอยละเอียด ตัวที่ดูดน้ำมันจากถังคือปั๊มเชื้อเพลิง (ปั๊มติ๊ก) ไม่ใช่หัวฉีด"
+  },
+  {
+    "id": "w-ai1-029",
+    "cat": "AI",
+    "q": "On a fuel-injected gasoline engine, pressing the accelerator pedal opens the throttle plate, which directly controls the",
+    "qt": "ในเครื่องยนต์เบนซินหัวฉีด การเหยียบคันเร่งจะเปิดลิ้นปีกผีเสื้อ (throttle plate) ซึ่งควบคุมสิ่งใดโดยตรง?",
+    "c": [
+      "voltage at the spark plugs",
+      "pressure in the cooling system",
+      "flow of oil to the bearings",
+      "amount of air entering the engine"
+    ],
+    "ct": [
+      "แรงดันไฟฟ้าที่หัวเทียน",
+      "แรงดันในระบบหล่อเย็น",
+      "การไหลของน้ำมันเครื่องไปยังชาร์ป",
+      "ปริมาณอากาศที่เข้าเครื่องยนต์"
+    ],
+    "a": 3,
+    "e": "ลิ้นปีกผีเสื้อเป็นประตูอากาศ ยิ่งเปิดมากอากาศยิ่งเข้ามาก แล้วกล่องควบคุมจึงสั่งฉีดเชื้อเพลิงเพิ่มให้พอดีกัน คันเร่งไม่ได้ไปเพิ่มไฟหัวเทียนโดยตรง"
+  },
+  {
+    "id": "w-ai1-030",
+    "cat": "AI",
+    "q": "On a carbureted engine, the choke helps a cold engine start by",
+    "qt": "ในเครื่องยนต์คาร์บูเรเตอร์ โช้ค (choke) ช่วยให้เครื่องเย็นสตาร์ตติดง่ายขึ้นด้วยวิธีใด?",
+    "c": [
+      "adding extra air to make the mixture leaner",
+      "restricting airflow to make the mixture richer",
+      "heating the spark plugs",
+      "raising the engine's compression ratio"
+    ],
+    "ct": [
+      "เพิ่มอากาศเพื่อให้ส่วนผสมบางลง",
+      "จำกัดการไหลของอากาศเพื่อให้ส่วนผสมหนาขึ้น",
+      "ให้ความร้อนแก่หัวเทียน",
+      "เพิ่มอัตราส่วนกำลังอัดของเครื่องยนต์"
+    ],
+    "a": 1,
+    "e": "โช้คปิดกั้นอากาศบางส่วน ทำให้ส่วนผสมมีเชื้อเพลิงมากขึ้น (หนา) ซึ่งเครื่องเย็นต้องการเพราะน้ำมันระเหยยาก คำว่า choke แปลว่า \"บีบคอ\" คือบีบอากาศ ไม่ใช่เพิ่มอากาศ"
+  },
+  {
+    "id": "w-ai1-031",
+    "cat": "AI",
+    "q": "A badly clogged engine air filter will most likely cause",
+    "qt": "กรองอากาศ (air filter) ของเครื่องยนต์ที่อุดตันมาก มีแนวโน้มทำให้เกิดอะไรมากที่สุด?",
+    "c": [
+      "higher oil pressure",
+      "a lean mixture and coolant loss",
+      "reduced power and poorer fuel economy",
+      "a faster battery charging rate"
+    ],
+    "ct": [
+      "แรงดันน้ำมันเครื่องสูงขึ้น",
+      "ส่วนผสมบางและน้ำหล่อเย็นหาย",
+      "กำลังเครื่องตกและสิ้นเปลืองเชื้อเพลิงมากขึ้น",
+      "แบตเตอรี่ชาร์จเร็วขึ้น"
+    ],
+    "a": 2,
+    "e": "กรองอากาศตันทำให้อากาศเข้าน้อย เครื่องหายใจไม่ออก กำลังจึงตกและกินน้ำมัน อากาศน้อยทำให้ส่วนผสมมีแนวโน้ม \"หนา\" ไม่ใช่บาง และไม่เกี่ยวกับน้ำหล่อเย็น"
+  },
+  {
+    "id": "w-ai1-032",
+    "cat": "AI",
+    "q": "An engine's \"firing order\" is the",
+    "qt": "\"ลำดับการจุดระเบิด (firing order)\" ของเครื่องยนต์คืออะไร?",
+    "c": [
+      "sequence in which the cylinders receive their spark",
+      "order in which the four strokes occur",
+      "number of sparks produced each minute",
+      "order in which the valves are adjusted"
+    ],
+    "ct": [
+      "ลำดับที่แต่ละกระบอกสูบได้รับประกายไฟ",
+      "ลำดับการเกิดของสี่จังหวะ",
+      "จำนวนประกายไฟที่เกิดขึ้นต่อนาที",
+      "ลำดับการตั้งวาล์ว"
+    ],
+    "a": 0,
+    "e": "Firing order คือลำดับสูบที่จุดระเบิด เช่น 1-3-4-2 ในเครื่อง 4 สูบ เพื่อให้เครื่องเดินเรียบ ส่วนลำดับดูด-อัด-ระเบิด-คายคือวัฏจักร 4 จังหวะ ซึ่งเป็นคนละเรื่องกัน"
+  },
+  {
+    "id": "w-ai1-033",
+    "cat": "AI",
+    "q": "\"Advancing\" the ignition timing means the spark occurs",
+    "qt": "การตั้ง \"ไฟแก่\" (advancing the ignition timing) หมายความว่าประกายไฟเกิดขึ้นอย่างไร?",
+    "c": [
+      "later, after the piston has passed top dead center",
+      "earlier, farther before the piston reaches top dead center",
+      "with a higher voltage",
+      "in a different cylinder order"
+    ],
+    "ct": [
+      "ช้าลง คือหลังลูกสูบผ่านศูนย์ตายบนไปแล้ว",
+      "เร็วขึ้น คือก่อนลูกสูบถึงศูนย์ตายบนมากขึ้น",
+      "ด้วยแรงดันไฟฟ้าที่สูงขึ้น",
+      "ในลำดับสูบที่ต่างไปจากเดิม"
+    ],
+    "a": 1,
+    "e": "Advance (ไฟแก่) = จุดระเบิดเร็วขึ้นก่อนถึงศูนย์ตายบน (BTDC) ส่วนจุดช้าลงเรียกว่า retard (ไฟอ่อน) ไฟแก่เกินไปจะทำให้เครื่องน็อก"
+  },
+  {
+    "id": "w-ai1-034",
+    "cat": "AI",
+    "q": "In a coil-on-plug ignition system,",
+    "qt": "ในระบบจุดระเบิดแบบคอยล์ออนปลั๊ก (coil-on-plug) มีลักษณะอย่างไร?",
+    "c": [
+      "one coil feeds all cylinders through a distributor cap",
+      "the spark plugs are replaced by glow plugs",
+      "each spark plug has its own ignition coil mounted directly on it",
+      "the coil is driven by a belt from the crankshaft"
+    ],
+    "ct": [
+      "คอยล์ตัวเดียวจ่ายไฟให้ทุกสูบผ่านฝาจานจ่าย",
+      "ใช้หัวเผา (glow plug) แทนหัวเทียน",
+      "หัวเทียนแต่ละหัวมีคอยล์จุดระเบิดของตัวเองติดตั้งอยู่บนหัวเทียนโดยตรง",
+      "คอยล์ถูกขับด้วยสายพานจากเพลาข้อเหวี่ยง"
+    ],
+    "a": 2,
+    "e": "คอยล์ออนปลั๊กมีคอยล์หนึ่งตัวต่อหนึ่งหัวเทียน จึงไม่ต้องมีจานจ่ายและสายหัวเทียน ส่วนคอยล์ตัวเดียวจ่ายผ่านจานจ่ายเป็นระบบรุ่นเก่า"
+  },
+  {
+    "id": "w-ai1-035",
+    "cat": "AI",
+    "q": "The engine computer uses the crankshaft position sensor mainly to determine",
+    "qt": "กล่องควบคุมเครื่องยนต์ใช้เซ็นเซอร์ตำแหน่งเพลาข้อเหวี่ยง (crankshaft position sensor) เพื่อทราบอะไรเป็นหลัก?",
+    "c": [
+      "engine speed and piston position for timing the spark",
+      "the temperature of the coolant",
+      "the amount of oxygen in the exhaust",
+      "the level of fuel in the tank"
+    ],
+    "ct": [
+      "ความเร็วรอบเครื่องและตำแหน่งลูกสูบ เพื่อกำหนดจังหวะจุดระเบิด",
+      "อุณหภูมิของน้ำหล่อเย็น",
+      "ปริมาณออกซิเจนในไอเสีย",
+      "ระดับเชื้อเพลิงในถัง"
+    ],
+    "a": 0,
+    "e": "เซ็นเซอร์นี้บอกกล่องว่าเพลาข้อเหวี่ยงหมุนเร็วเท่าใดและลูกสูบอยู่ตำแหน่งไหน กล่องจึงสั่งจุดระเบิดและฉีดน้ำมันได้ถูกจังหวะ ถ้าเซ็นเซอร์นี้เสียเครื่องมักสตาร์ตไม่ติด ส่วนออกซิเจนในไอเสียวัดด้วย O2 sensor"
+  },
+  {
+    "id": "w-ai1-036",
+    "cat": "AI",
+    "q": "A spark plug removed from an engine is coated with dry, black, sooty carbon. This most likely indicates",
+    "qt": "ถอดหัวเทียนออกมาพบว่ามีเขม่าคาร์บอนสีดำแห้งเกาะอยู่ อาการนี้บ่งบอกถึงอะไรมากที่สุด?",
+    "c": [
+      "coolant leaking into the cylinder",
+      "ignition timing that is too far advanced",
+      "a normal, healthy engine",
+      "an air-fuel mixture that is too rich"
+    ],
+    "ct": [
+      "น้ำหล่อเย็นรั่วเข้ากระบอกสูบ",
+      "จังหวะจุดระเบิดแก่เกินไป",
+      "เครื่องยนต์ปกติสมบูรณ์ดี",
+      "ส่วนผสมอากาศกับเชื้อเพลิงหนาเกินไป"
+    ],
+    "a": 3,
+    "e": "เขม่าดำแห้งคือเชื้อเพลิงที่เผาไหม้ไม่หมดจากส่วนผสมหนา หัวเทียนของเครื่องปกติจะเป็นสีน้ำตาลอ่อนหรือเทาอมน้ำตาล ถ้าดำเปียกมันจะเป็นน้ำมันเครื่องเข้าห้องเผาไหม้"
+  },
+  {
+    "id": "w-ai1-037",
+    "cat": "AI",
+    "q": "Why can driving for a long time with a severe engine misfire damage the catalytic converter?",
+    "qt": "เหตุใดการขับรถนาน ๆ ทั้งที่เครื่องยนต์จุดระเบิดไม่ครบสูบ (misfire) อย่างรุนแรงจึงทำให้แคตตาไลติกคอนเวอร์เตอร์ (catalytic converter) เสียหายได้?",
+    "c": [
+      "Extra oil pressure cracks the converter",
+      "The converter fills with coolant",
+      "Unburned fuel enters the converter and overheats it",
+      "The converter stops receiving battery voltage"
+    ],
+    "ct": [
+      "แรงดันน้ำมันเครื่องส่วนเกินทำให้แคตตาไลติกร้าว",
+      "แคตตาไลติกมีน้ำหล่อเย็นเข้าไปจนเต็ม",
+      "เชื้อเพลิงที่ไม่เผาไหม้เข้าไปในแคตตาไลติกและทำให้มันร้อนจัด",
+      "แคตตาไลติกไม่ได้รับไฟจากแบตเตอรี่"
+    ],
+    "a": 2,
+    "e": "สูบที่ไม่จุดระเบิดจะปล่อยน้ำมันดิบออกไปทางไอเสีย แล้วไปลุกไหม้ในแคตตาไลติกจนร้อนจัดและหลอมละลาย ไฟ check engine กะพริบจึงเป็นสัญญาณให้รีบแก้ไข แคตตาไลติกไม่ได้ใช้ไฟแบตเตอรี่ในการทำงาน"
+  },
+  {
+    "id": "w-ai1-038",
+    "cat": "AI",
+    "q": "In a typical exhaust system, burned gases leaving the cylinders pass through components in which order?",
+    "qt": "ในระบบไอเสียทั่วไป แก๊สที่เผาไหม้แล้วออกจากกระบอกสูบจะไหลผ่านชิ้นส่วนตามลำดับใด?",
+    "c": [
+      "Exhaust manifold, catalytic converter, muffler, tailpipe",
+      "Muffler, exhaust manifold, tailpipe, catalytic converter",
+      "Catalytic converter, exhaust manifold, tailpipe, muffler",
+      "Tailpipe, muffler, catalytic converter, exhaust manifold"
+    ],
+    "ct": [
+      "ท่อร่วมไอเสีย → แคตตาไลติกคอนเวอร์เตอร์ → หม้อพัก → ปลายท่อไอเสีย",
+      "หม้อพัก → ท่อร่วมไอเสีย → ปลายท่อไอเสีย → แคตตาไลติกคอนเวอร์เตอร์",
+      "แคตตาไลติกคอนเวอร์เตอร์ → ท่อร่วมไอเสีย → ปลายท่อไอเสีย → หม้อพัก",
+      "ปลายท่อไอเสีย → หม้อพัก → แคตตาไลติกคอนเวอร์เตอร์ → ท่อร่วมไอเสีย"
+    ],
+    "a": 0,
+    "e": "ไอเสียออกจากเครื่องเข้าท่อร่วมไอเสีย (manifold) ก่อน แล้วผ่านแคตตาไลติกซึ่งต้องอยู่ใกล้เครื่องเพื่อให้ร้อนพอทำงาน จากนั้นจึงเข้าหม้อพัก (muffler) เก็บเสียง และออกปลายท่อ (tailpipe) เป็นลำดับสุดท้าย"
+  },
+  {
+    "id": "w-ai1-039",
+    "cat": "AI",
+    "q": "In the evaporative emission (EVAP) system, the charcoal canister",
+    "qt": "ในระบบควบคุมไอระเหยน้ำมัน (EVAP) กระป๋องถ่าน (charcoal canister) ทำหน้าที่อะไร?",
+    "c": [
+      "filters soot out of the exhaust",
+      "cools exhaust gas before it re-enters the intake",
+      "removes moisture from the brake lines",
+      "stores fuel vapors from the tank until the engine can burn them"
+    ],
+    "ct": [
+      "กรองเขม่าออกจากไอเสีย",
+      "ทำให้ไอเสียเย็นลงก่อนวนกลับเข้าท่อไอดี",
+      "กำจัดความชื้นออกจากท่อเบรก",
+      "เก็บไอระเหยน้ำมันจากถังไว้จนกว่าเครื่องยนต์จะดูดไปเผาไหม้"
+    ],
+    "a": 3,
+    "e": "ถ่านกัมมันต์ในกระป๋องดูดซับไอน้ำมันจากถังไม่ให้ระเหยสู่อากาศ แล้วปล่อยให้เครื่องดูดไปเผาเมื่อเครื่องทำงาน ส่วนการวนไอเสียกลับเข้าไอดีเป็นหน้าที่ของระบบ EGR"
+  },
+  {
+    "id": "w-ai1-040",
+    "cat": "AI",
+    "q": "On an OBD-II vehicle, the oxygen sensor located after (downstream of) the catalytic converter is used mainly to",
+    "qt": "ในรถระบบ OBD-II ออกซิเจนเซ็นเซอร์ (O2 sensor) ตัวที่อยู่หลังแคตตาไลติกคอนเวอร์เตอร์ ใช้เพื่ออะไรเป็นหลัก?",
+    "c": [
+      "measure the engine's oil pressure",
+      "monitor how well the catalytic converter is working",
+      "set the idle speed",
+      "detect engine knock"
+    ],
+    "ct": [
+      "วัดแรงดันน้ำมันเครื่อง",
+      "ตรวจสอบว่าแคตตาไลติกคอนเวอร์เตอร์ทำงานได้ดีเพียงใด",
+      "ตั้งรอบเดินเบา",
+      "ตรวจจับการน็อกของเครื่องยนต์"
+    ],
+    "a": 1,
+    "e": "กล่องเปรียบเทียบค่าจากเซ็นเซอร์ตัวหน้ากับตัวหลังแคตตาไลติก ถ้าค่าเหมือนกันแสดงว่าแคตตาไลติกเสื่อม ส่วนการตรวจจับการน็อกเป็นหน้าที่ของ knock sensor ที่ติดอยู่กับเสื้อสูบ"
+  },
+  {
+    "id": "w-ai1-041",
+    "cat": "AI",
+    "q": "A leaking exhaust system is dangerous to people inside the vehicle mainly because exhaust contains",
+    "qt": "ระบบไอเสียที่รั่วเป็นอันตรายต่อผู้ที่อยู่ในรถ เพราะในไอเสียมีสิ่งใดเป็นหลัก?",
+    "c": [
+      "carbon monoxide",
+      "nitrogen",
+      "water vapor",
+      "helium"
+    ],
+    "ct": [
+      "คาร์บอนมอนอกไซด์ (carbon monoxide)",
+      "ไนโตรเจน",
+      "ไอน้ำ",
+      "ฮีเลียม"
+    ],
+    "a": 0,
+    "e": "คาร์บอนมอนอกไซด์ (CO) เป็นแก๊สพิษไม่มีสีไม่มีกลิ่น สูดเข้าไปมากทำให้หมดสติและเสียชีวิตได้ ไนโตรเจนและไอน้ำก็มีในไอเสียจริงแต่ไม่เป็นพิษ"
+  },
+  {
+    "id": "w-ai1-042",
+    "cat": "AI",
+    "q": "If the PCV valve and its hose become completely clogged, the engine will most likely",
+    "qt": "ถ้าวาล์ว PCV และท่อของมันอุดตันสนิท เครื่องยนต์มีแนวโน้มจะเกิดอะไรขึ้นมากที่สุด?",
+    "c": [
+      "lose all of its coolant",
+      "run with no spark",
+      "produce a higher charging voltage",
+      "build up crankcase pressure, causing oil leaks and sludge"
+    ],
+    "ct": [
+      "สูญเสียน้ำหล่อเย็นทั้งหมด",
+      "ไม่มีประกายไฟจุดระเบิด",
+      "ผลิตแรงดันไฟชาร์จสูงขึ้น",
+      "เกิดแรงดันสะสมในห้องข้อเหวี่ยง ทำให้น้ำมันเครื่องรั่วซึมและเกิดโคลนน้ำมัน (sludge)"
+    ],
+    "a": 3,
+    "e": "PCV ระบายไอและแก๊สที่รั่วผ่านแหวนลูกสูบ (blow-by) ออกจากห้องข้อเหวี่ยงไปเผาใหม่ ถ้าตัน แรงดันจะดันน้ำมันออกตามซีลและปะเก็น และไอสกปรกจะทำให้เกิดโคลนน้ำมัน ไม่เกี่ยวกับน้ำหล่อเย็นหรือไฟจุดระเบิด"
+  },
+  {
+    "id": "w-ai1-043",
+    "cat": "AI",
+    "q": "An EGR valve that is stuck open while the engine idles will most likely cause",
+    "qt": "วาล์ว EGR ที่ค้างเปิดขณะเครื่องยนต์เดินเบา มีแนวโน้มทำให้เกิดอาการใดมากที่สุด?",
+    "c": [
+      "blue smoke on start-up only",
+      "a rough idle or stalling",
+      "an overcharged battery",
+      "oil pressure that is too high"
+    ],
+    "ct": [
+      "ควันสีฟ้าเฉพาะตอนสตาร์ต",
+      "เดินเบาสะดุดหรือเครื่องดับ",
+      "แบตเตอรี่ถูกชาร์จเกิน",
+      "แรงดันน้ำมันเครื่องสูงเกินไป"
+    ],
+    "a": 1,
+    "e": "ตอนเดินเบาเครื่องต้องการไอดีสด ถ้า EGR ค้างเปิด ไอเสียซึ่งเผาไหม้ไม่ได้จะเข้าไปเจือจางไอดีมากเกิน เครื่องจึงสั่นหรือดับ EGR ควรเปิดเฉพาะตอนเครื่องร้อนและวิ่งรอบปานกลาง"
+  },
+  {
+    "id": "w-ai1-044",
+    "cat": "AI",
+    "q": "A strong \"rotten egg\" (sulfur) smell from the tailpipe most often points to a problem with the",
+    "qt": "กลิ่นคล้าย \"ไข่เน่า\" (กำมะถัน) แรง ๆ จากปลายท่อไอเสีย มักชี้ไปที่ปัญหาของชิ้นส่วนใด?",
+    "c": [
+      "radiator cap",
+      "oil filter",
+      "catalytic converter",
+      "thermostat"
+    ],
+    "ct": [
+      "ฝาหม้อน้ำ",
+      "กรองน้ำมันเครื่อง",
+      "แคตตาไลติกคอนเวอร์เตอร์ (catalytic converter)",
+      "วาล์วน้ำ"
+    ],
+    "a": 2,
+    "e": "กลิ่นไข่เน่าคือสารประกอบกำมะถันในไอเสีย เกิดเมื่อแคตตาไลติกเสื่อมหรือรับส่วนผสมที่หนาเกินไป ส่วนน้ำหล่อเย็นรั่วจะมีกลิ่นหวาน ไม่ใช่กลิ่นไข่เน่า"
+  },
+  {
+    "id": "w-ai1-045",
+    "cat": "AI",
+    "q": "When the \"check engine\" light is on, a technician connects a scan tool to the vehicle's OBD-II connector mainly to",
+    "qt": "เมื่อไฟ \"check engine\" ติด ช่างจะต่อเครื่องสแกน (scan tool) เข้ากับขั้วต่อ OBD-II ของรถเพื่ออะไรเป็นหลัก?",
+    "c": [
+      "recharge the battery",
+      "measure cylinder compression directly",
+      "bleed air from the cooling system",
+      "read the stored diagnostic trouble codes"
+    ],
+    "ct": [
+      "ชาร์จแบตเตอรี่",
+      "วัดกำลังอัดในกระบอกสูบโดยตรง",
+      "ไล่ลมออกจากระบบหล่อเย็น",
+      "อ่านรหัสปัญหา (diagnostic trouble codes) ที่บันทึกไว้"
+    ],
+    "a": 3,
+    "e": "เมื่อกล่องควบคุมพบความผิดปกติจะเปิดไฟเตือนและบันทึกรหัส DTC ไว้ เครื่องสแกนอ่านรหัสนี้ผ่านขั้วต่อใต้แผงหน้าปัดเพื่อบอกว่าระบบใดมีปัญหา การวัดกำลังอัดต้องใช้เกจวัดกำลังอัดขันเข้าที่รูหัวเทียน"
+  },
+  {
+    "id": "w-ai1-046",
+    "cat": "AI",
+    "q": "The engine coolant temperature sensor reports a cold engine. How does the engine computer respond?",
+    "qt": "เซ็นเซอร์อุณหภูมิน้ำหล่อเย็น (coolant temperature sensor) รายงานว่าเครื่องยนต์ยังเย็น กล่องควบคุมเครื่องยนต์จะตอบสนองอย่างไร?",
+    "c": [
+      "It shuts off the fuel injectors",
+      "It delivers a richer fuel mixture",
+      "It opens the EGR valve fully",
+      "It turns the radiator fan on at high speed"
+    ],
+    "ct": [
+      "ตัดการทำงานของหัวฉีด",
+      "จ่ายส่วนผสมเชื้อเพลิงให้หนาขึ้น",
+      "เปิดวาล์ว EGR สุด",
+      "เปิดพัดลมหม้อน้ำที่ความเร็วสูง"
+    ],
+    "a": 1,
+    "e": "เครื่องเย็นน้ำมันระเหยยาก กล่องจึงฉีดน้ำมันเพิ่ม (หนาขึ้น) และยกรอบเดินเบา คล้ายหน้าที่ของโช้คในเครื่องคาร์บูเรเตอร์ ส่วนพัดลมหม้อน้ำจะทำงานตอนเครื่อง \"ร้อน\""
+  },
+  {
+    "id": "w-ai1-047",
+    "cat": "AI",
+    "q": "When the knock sensor detects detonation, the engine computer typically responds by",
+    "qt": "เมื่อเซ็นเซอร์น็อก (knock sensor) ตรวจพบการน็อก (detonation) กล่องควบคุมเครื่องยนต์มักตอบสนองอย่างไร?",
+    "c": [
+      "advancing the ignition timing",
+      "turning off the alternator",
+      "retarding the ignition timing",
+      "increasing the coolant pressure"
+    ],
+    "ct": [
+      "เพิ่มองศาจุดระเบิดให้เร็วขึ้น (advance / ไฟแก่ขึ้น)",
+      "ปิดการทำงานของอัลเทอร์เนเตอร์",
+      "ลดองศาจุดระเบิดให้ช้าลง (retard / ไฟอ่อนลง)",
+      "เพิ่มแรงดันน้ำหล่อเย็น"
+    ],
+    "a": 2,
+    "e": "การจุดระเบิดช้าลงช่วยลดแรงดันและความร้อนสูงสุดในห้องเผาไหม้ การน็อกจึงหยุด ถ้าเพิ่มองศาให้แก่ขึ้นอีกจะยิ่งน็อกหนักกว่าเดิม"
+  },
+  {
+    "id": "w-ai1-048",
+    "cat": "AI",
+    "q": "What is the purpose of glow plugs in a diesel engine?",
+    "qt": "หัวเผา (glow plugs) ในเครื่องยนต์ดีเซลมีไว้เพื่ออะไร?",
+    "c": [
+      "To warm the combustion chambers to help a cold engine start",
+      "To ignite the fuel with a spark on every power stroke",
+      "To burn soot out of the muffler",
+      "To heat the engine oil while driving"
+    ],
+    "ct": [
+      "อุ่นห้องเผาไหม้เพื่อช่วยให้เครื่องเย็นสตาร์ตติด",
+      "จุดระเบิดเชื้อเพลิงด้วยประกายไฟทุกจังหวะระเบิด",
+      "เผาเขม่าออกจากหม้อพัก",
+      "อุ่นน้ำมันเครื่องขณะขับ"
+    ],
+    "a": 0,
+    "e": "หัวเผาเป็นตัวทำความร้อนช่วยตอนสตาร์ตเครื่องเย็นเท่านั้น เมื่อเครื่องติดแล้วดีเซลจุดระเบิดเองด้วยความร้อนจากการอัดอากาศ มันไม่ได้สร้างประกายไฟเหมือนหัวเทียน"
+  },
+  {
+    "id": "w-ai1-049",
+    "cat": "AI",
+    "q": "During the intake stroke of a conventional diesel engine, what is drawn into the cylinder?",
+    "qt": "ในจังหวะดูดของเครื่องยนต์ดีเซลทั่วไป สิ่งใดถูกดูดเข้ากระบอกสูบ?",
+    "c": [
+      "A mixture of air and diesel fuel",
+      "Air only",
+      "Diesel fuel only",
+      "A mixture of air and engine oil"
+    ],
+    "ct": [
+      "ส่วนผสมของอากาศกับน้ำมันดีเซล",
+      "อากาศอย่างเดียว",
+      "น้ำมันดีเซลอย่างเดียว",
+      "ส่วนผสมของอากาศกับน้ำมันเครื่อง"
+    ],
+    "a": 1,
+    "e": "ดีเซลดูดเฉพาะอากาศเข้าไปอัดจนร้อนจัด แล้วจึงฉีดน้ำมันเข้าไปตอนปลายจังหวะอัดให้ลุกไหม้เอง ส่วนการดูดส่วนผสมอากาศกับเชื้อเพลิงเป็นลักษณะของเครื่องเบนซินแบบดั้งเดิม"
+  },
+  {
+    "id": "w-ai1-050",
+    "cat": "AI",
+    "q": "Why do diesel engines use much higher compression ratios than gasoline engines?",
+    "qt": "เหตุใดเครื่องยนต์ดีเซลจึงใช้อัตราส่วนกำลังอัดสูงกว่าเครื่องยนต์เบนซินมาก?",
+    "c": [
+      "Diesel fuel is thinner than gasoline and leaks past the rings",
+      "Diesel engines have no cooling system",
+      "The air must be compressed enough to become hot enough to ignite the fuel",
+      "High compression makes the spark plugs last longer"
+    ],
+    "ct": [
+      "น้ำมันดีเซลใสกว่าเบนซินและรั่วผ่านแหวนลูกสูบ",
+      "เครื่องยนต์ดีเซลไม่มีระบบหล่อเย็น",
+      "ต้องอัดอากาศให้มากพอจนร้อนถึงระดับที่จุดเชื้อเพลิงให้ติดได้",
+      "กำลังอัดสูงช่วยให้หัวเทียนใช้ได้นานขึ้น"
+    ],
+    "a": 2,
+    "e": "ดีเซลจุดระเบิดด้วยการอัด (compression ignition) จึงต้องอัดอากาศแรงมาก (ราว 16:1 ถึง 22:1) เพื่อให้ร้อนพอจุดน้ำมัน ดีเซลไม่มีหัวเทียน ตัวเลือกเรื่องหัวเทียนจึงผิดแน่นอน"
+  },
+  {
+    "id": "w-ai1-051",
+    "cat": "AI",
+    "q": "The ignition quality of diesel fuel is expressed by its",
+    "qt": "คุณภาพการจุดติดไฟของน้ำมันดีเซลแสดงด้วยค่าใด?",
+    "c": [
+      "cetane number",
+      "octane number",
+      "viscosity grade",
+      "flash rating"
+    ],
+    "ct": [
+      "ค่าซีเทน (cetane number)",
+      "ค่าออกเทน (octane number)",
+      "เกรดความหนืด",
+      "ค่าจุดวาบไฟ"
+    ],
+    "a": 0,
+    "e": "ซีเทนบอกว่าน้ำมันดีเซลจุดติดเองได้ง่ายและเร็วเพียงใด ยิ่งสูงยิ่งติดง่าย ส่วนออกเทนใช้กับเบนซินและบอกความต้านทานการน็อก จำ: เบนซิน-ออกเทน, ดีเซล-ซีเทน"
+  },
+  {
+    "id": "w-ai1-052",
+    "cat": "AI",
+    "q": "What drives the turbine of a turbocharger?",
+    "qt": "กังหัน (turbine) ของเทอร์โบชาร์จเจอร์ (turbocharger) ถูกขับด้วยอะไร?",
+    "c": [
+      "A belt from the crankshaft",
+      "An electric motor powered by the starter",
+      "Coolant flowing from the water pump",
+      "The flow of exhaust gases"
+    ],
+    "ct": [
+      "สายพานจากเพลาข้อเหวี่ยง",
+      "มอเตอร์ไฟฟ้าที่ใช้ไฟจากมอเตอร์สตาร์ต",
+      "น้ำหล่อเย็นที่ไหลจากปั๊มน้ำ",
+      "การไหลของแก๊สไอเสีย"
+    ],
+    "a": 3,
+    "e": "เทอร์โบใช้พลังงานจากไอเสียที่ปกติทิ้งไปเปล่า ๆ มาหมุนกังหัน ซึ่งต่อแกนเดียวกับคอมเพรสเซอร์อัดอากาศเข้าเครื่อง ส่วนตัวที่ขับด้วยสายพานจากเพลาข้อเหวี่ยงคือซูเปอร์ชาร์จเจอร์"
+  },
+  {
+    "id": "w-ai1-053",
+    "cat": "AI",
+    "q": "How does a supercharger differ from a turbocharger?",
+    "qt": "ซูเปอร์ชาร์จเจอร์ (supercharger) ต่างจากเทอร์โบชาร์จเจอร์อย่างไร?",
+    "c": [
+      "A supercharger is driven by exhaust gas pressure",
+      "A supercharger cools the intake air instead of compressing it",
+      "A supercharger is driven mechanically by the engine, usually with a belt",
+      "A supercharger is used only on diesel engines"
+    ],
+    "ct": [
+      "ซูเปอร์ชาร์จเจอร์ถูกขับด้วยแรงดันแก๊สไอเสีย",
+      "ซูเปอร์ชาร์จเจอร์ทำให้อากาศไอดีเย็นลงแทนการอัด",
+      "ซูเปอร์ชาร์จเจอร์ถูกขับด้วยกลไกจากเครื่องยนต์ โดยทั่วไปใช้สายพาน",
+      "ซูเปอร์ชาร์จเจอร์ใช้เฉพาะกับเครื่องยนต์ดีเซล"
+    ],
+    "a": 2,
+    "e": "ทั้งสองแบบอัดอากาศเข้าเครื่องเหมือนกัน ต่างกันที่แหล่งขับ: ซูเปอร์ชาร์จใช้สายพานจากเพลาข้อเหวี่ยง (ตอบสนองทันทีแต่กินกำลังเครื่อง) ส่วนเทอร์โบใช้ไอเสีย"
+  },
+  {
+    "id": "w-ai1-054",
+    "cat": "AI",
+    "q": "On a turbocharged engine, the intercooler improves performance by",
+    "qt": "ในเครื่องยนต์เทอร์โบ อินเตอร์คูลเลอร์ (intercooler) ช่วยเพิ่มสมรรถนะด้วยวิธีใด?",
+    "c": [
+      "cooling the compressed intake air so it becomes denser",
+      "cooling the exhaust gas before it reaches the turbine",
+      "cooling the engine oil in the oil pan",
+      "heating the fuel before injection"
+    ],
+    "ct": [
+      "ทำให้อากาศไอดีที่ถูกอัดเย็นลงเพื่อให้หนาแน่นขึ้น",
+      "ทำให้แก๊สไอเสียเย็นลงก่อนถึงกังหัน",
+      "ทำให้น้ำมันเครื่องในอ่างเย็นลง",
+      "อุ่นเชื้อเพลิงก่อนฉีด"
+    ],
+    "a": 0,
+    "e": "อากาศที่ถูกอัดจะร้อนและขยายตัว อินเตอร์คูลเลอร์ระบายความร้อนให้อากาศหนาแน่นขึ้น มีออกซิเจนมากขึ้น และลดโอกาสน็อก มันอยู่ฝั่งไอดี ไม่ใช่ฝั่งไอเสีย"
+  },
+  {
+    "id": "w-ai1-055",
+    "cat": "AI",
+    "q": "What does a turbocharger's wastegate do?",
+    "qt": "เวสต์เกต (wastegate) ของเทอร์โบชาร์จเจอร์ทำหน้าที่อะไร?",
+    "c": [
+      "It filters dirt from the air entering the compressor",
+      "It stores compressed air for later use",
+      "It lubricates the turbocharger shaft",
+      "It limits boost pressure by letting some exhaust bypass the turbine"
+    ],
+    "ct": [
+      "กรองฝุ่นจากอากาศที่เข้าคอมเพรสเซอร์",
+      "เก็บอากาศอัดไว้ใช้ภายหลัง",
+      "หล่อลื่นแกนเทอร์โบ",
+      "จำกัดแรงดันบูสต์โดยปล่อยไอเสียบางส่วนอ้อมผ่านกังหัน"
+    ],
+    "a": 3,
+    "e": "เมื่อบูสต์ถึงค่าที่ตั้งไว้ เวสต์เกตจะเปิดให้ไอเสียบางส่วนไม่ต้องผ่านกังหัน เทอร์โบจึงไม่หมุนเร็วเกินและบูสต์ไม่สูงจนเครื่องเสียหาย แกนเทอร์โบหล่อลื่นด้วยน้ำมันเครื่องจากเครื่องยนต์"
+  },
+  {
+    "id": "w-ai1-056",
+    "cat": "AI",
+    "q": "A deep, heavy knocking from the lower part of the engine that gets louder as engine speed and load increase is most likely caused by",
+    "qt": "เสียงเคาะทุ้มหนักจากส่วนล่างของเครื่องยนต์ ซึ่งดังขึ้นเมื่อรอบเครื่องและภาระเพิ่มขึ้น น่าจะเกิดจากอะไรมากที่สุด?",
+    "c": [
+      "a loose gas cap",
+      "worn connecting rod bearings",
+      "a dirty air filter",
+      "a stuck-open thermostat"
+    ],
+    "ct": [
+      "ฝาถังน้ำมันหลวม",
+      "ชาร์ปก้านสูบ (connecting rod bearings) สึก",
+      "กรองอากาศสกปรก",
+      "วาล์วน้ำค้างเปิด"
+    ],
+    "a": 1,
+    "e": "ชาร์ปก้านสูบที่หลวมทำให้ก้านสูบกระแทกกับเพลาข้อเหวี่ยงทุกรอบ เกิดเสียงทุ้มหนักจากด้านล่างเครื่อง (rod knock) ซึ่งร้ายแรงมาก ตัวเลือกอื่นไม่ทำให้เกิดเสียงเคาะโลหะ"
+  },
+  {
+    "id": "w-ai1-057",
+    "cat": "AI",
+    "q": "An engine cranks at normal speed but will not start. Which two things should be checked first?",
+    "qt": "เครื่องยนต์หมุนสตาร์ตด้วยความเร็วปกติแต่ไม่ติด ควรตรวจสองสิ่งใดก่อน?",
+    "c": [
+      "Fuel delivery and ignition spark",
+      "Battery charge and starter motor",
+      "Coolant level and radiator cap",
+      "Engine oil level and oil filter"
+    ],
+    "ct": [
+      "การจ่ายเชื้อเพลิงและประกายไฟจุดระเบิด",
+      "ไฟแบตเตอรี่และมอเตอร์สตาร์ต",
+      "ระดับน้ำหล่อเย็นและฝาหม้อน้ำ",
+      "ระดับน้ำมันเครื่องและกรองน้ำมันเครื่อง"
+    ],
+    "a": 0,
+    "e": "เครื่องจะติดได้ต้องมีเชื้อเพลิง อากาศ ประกายไฟ และกำลังอัด เมื่อหมุนสตาร์ตได้ปกติแสดงว่าแบตเตอรี่และมอเตอร์สตาร์ตดีอยู่แล้ว จึงควรตรวจน้ำมันกับไฟจุดระเบิดก่อน"
+  },
+  {
+    "id": "w-ai1-058",
+    "cat": "AI",
+    "q": "An engine idles roughly and faster than normal, and a hissing sound comes from under the hood. The most likely cause is",
+    "qt": "เครื่องยนต์เดินเบาสะดุดและรอบสูงกว่าปกติ พร้อมมีเสียงฟู่ดังจากใต้ฝากระโปรง สาเหตุที่เป็นไปได้มากที่สุดคืออะไร?",
+    "c": [
+      "a slipping alternator belt",
+      "low coolant level",
+      "worn main bearings",
+      "a vacuum leak in an intake hose"
+    ],
+    "ct": [
+      "สายพานอัลเทอร์เนเตอร์ลื่น",
+      "ระดับน้ำหล่อเย็นต่ำ",
+      "ชาร์ปอกสึก",
+      "ท่อแวคคัมฝั่งไอดีรั่ว (vacuum leak)"
+    ],
+    "a": 3,
+    "e": "ท่อแวคคัมที่แตกหรือหลุดจะดูดอากาศส่วนเกินเข้าเครื่อง ทำให้เกิดเสียงฟู่ ส่วนผสมบาง และรอบเดินเบาผิดปกติ ส่วนสายพานลื่นจะเป็นเสียงแหลมเอี๊ยด ไม่ใช่เสียงฟู่"
+  },
+  {
+    "id": "w-ai1-059",
+    "cat": "AI",
+    "q": "On an \"interference\" engine, a timing belt that breaks while the engine is running will most likely cause",
+    "qt": "ในเครื่องยนต์แบบ \"interference\" ถ้าสายพานไทม์มิ่ง (timing belt) ขาดขณะเครื่องกำลังทำงาน จะเกิดอะไรขึ้นมากที่สุด?",
+    "c": [
+      "the engine to keep running with less power",
+      "the pistons to strike open valves and bend them",
+      "the alternator to stop charging while the engine keeps running",
+      "the radiator to lose its coolant"
+    ],
+    "ct": [
+      "เครื่องยนต์ยังทำงานต่อแต่กำลังลดลง",
+      "ลูกสูบกระแทกวาล์วที่เปิดค้างอยู่จนวาล์วคด",
+      "อัลเทอร์เนเตอร์หยุดชาร์จแต่เครื่องยังทำงานต่อ",
+      "หม้อน้ำสูญเสียน้ำหล่อเย็น"
+    ],
+    "a": 1,
+    "e": "เมื่อสายพานไทม์มิ่งขาด เพลาลูกเบี้ยวหยุดหมุน วาล์วบางตัวค้างเปิด แต่เพลาข้อเหวี่ยงยังพาลูกสูบขึ้นมาชน เครื่องดับทันทีและวาล์วคด อาการอัลเทอร์เนเตอร์ไม่ชาร์จเป็นของสายพานหน้าเครื่องขาด ไม่ใช่สายพานไทม์มิ่ง"
+  },
+  {
+    "id": "w-ai1-060",
+    "cat": "AI",
+    "q": "Compared with a four-stroke engine, a two-stroke engine",
+    "qt": "เมื่อเทียบกับเครื่องยนต์ 4 จังหวะ เครื่องยนต์ 2 จังหวะมีลักษณะอย่างไร?",
+    "c": [
+      "needs four crankshaft revolutions for each power stroke",
+      "has no piston",
+      "produces a power stroke on every crankshaft revolution",
+      "cannot run on gasoline"
+    ],
+    "ct": [
+      "ต้องให้เพลาข้อเหวี่ยงหมุน 4 รอบต่อจังหวะระเบิดหนึ่งครั้ง",
+      "ไม่มีลูกสูบ",
+      "มีจังหวะระเบิดทุกรอบการหมุนของเพลาข้อเหวี่ยง",
+      "ใช้น้ำมันเบนซินไม่ได้"
+    ],
+    "a": 2,
+    "e": "เครื่อง 2 จังหวะทำงานครบวัฏจักรในเพลาข้อเหวี่ยงหมุนรอบเดียว จึงได้กำลังทุกรอบ เบาและเรียบง่ายกว่า แต่สิ้นเปลืองและมลพิษมากกว่า ส่วน 4 จังหวะได้กำลังหนึ่งครั้งทุก 2 รอบ"
+  }
+]
